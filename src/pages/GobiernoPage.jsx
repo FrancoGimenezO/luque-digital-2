@@ -281,8 +281,8 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
   // Nómina oficial de Concejales Municipales de Luque (12 Concejales)
   const concejales = [
     {
-      id: 'arnaldo-baeza',
-      name: 'Abg. Arnaldo Baeza',
+      id: 'juan-angel-marecos',
+      name: 'Juan Ángel Marecos',
       cargo: 'Presidente',
       isMesaDirectiva: true,
       partido: 'Partido Colorado (ANR)',
@@ -407,8 +407,8 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
       twitter: 'https://twitter.com/',
     },
     {
-      id: 'juan-angel-marecos',
-      name: 'Juan Ángel Marecos',
+      id: 'arnaldo-baeza',
+      name: 'Abg. Arnaldo Baeza',
       cargo: 'Concejal Municipal',
       isMesaDirectiva: false,
       partido: 'Partido Colorado (ANR)',
