@@ -102,40 +102,18 @@ export default function Header({ onOpenSearch }) {
       {/* CABECERA PRINCIPAL Y NAVEGACIÓN */}
       <header className="main-header">
         <div className="header-container">
-          {/* Logotipo institucional con Escudo de Luque */}
+          {/* Logotipo institucional */}
           <div className="logo-area">
             <a
               href="#inicio"
               className="brand-logo-link"
-              aria-label="Somos Luque - Intendente Hugo Farías - Municipalidad de Luque"
+              aria-label="Municipalidad de Luque - Intendente Hugo Farías"
             >
               <img
-                src="/slogan_1.png"
-                alt="Somos Luque"
-                className="logo-slogan-img"
+                src="/Logo_nuevo_muni_.png"
+                alt="Municipalidad de Luque - Intendente Hugo Farías"
+                className="logo-main-img"
               />
-              <img
-                src="/escudo-luque.png"
-                alt="Escudo de la Municipalidad de Luque"
-                className="logo-escudo"
-                width="48"
-                height="56"
-              />
-              <div className="logo-text-block">
-                <div className="logo-intendente-row">
-                  <span className="logo-bar" aria-hidden="true">
-                    <i className="bar-blue" />
-                    <i className="bar-yellow" />
-                  </span>
-                  <span className="logo-intendente-label">INTENDENTE</span>
-                  <span className="logo-bar" aria-hidden="true">
-                    <i className="bar-yellow" />
-                    <i className="bar-blue" />
-                  </span>
-                </div>
-                <span className="logo-mayor-name">HUGO FARÍAS</span>
-                <span className="logo-muni-sub">MUNICIPALIDAD DE LUQUE</span>
-              </div>
             </a>
           </div>
 

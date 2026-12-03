@@ -228,81 +228,14 @@ button {
 .brand-logo-link {
   display: flex;
   align-items: center;
-  gap: 10px;
   user-select: none;
 }
-.logo-slogan-img {
-  height: 46px;
+.logo-main-img {
+  height: 60px;
   width: auto;
+  max-width: 100%;
   object-fit: contain;
   display: block;
-  flex-shrink: 0;
-}
-.logo-escudo {
-  height: 56px;
-  width: auto;
-  object-fit: contain;
-  flex-shrink: 0;
-  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.12));
-}
-.logo-text-block {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  line-height: 1;
-  white-space: nowrap;
-}
-.logo-intendente-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  width: 100%;
-  margin-bottom: 3px;
-}
-.logo-bar {
-  display: inline-flex;
-  width: 24px;
-  height: 5px;
-  flex-shrink: 0;
-}
-.logo-bar i {
-  display: block;
-  flex: 1;
-  height: 100%;
-}
-.logo-bar .bar-blue {
-  background-color: #002e8a;
-}
-.logo-bar .bar-yellow {
-  background-color: #f5c400;
-}
-.logo-intendente-label {
-  font-family: var(--font-heading);
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  color: #35373a;
-  text-transform: uppercase;
-}
-.logo-mayor-name {
-  font-family: var(--font-heading);
-  font-size: 1.14rem;
-  font-weight: 800;
-  letter-spacing: 0.01em;
-  color: #35373a;
-  line-height: 1.05;
-  text-transform: uppercase;
-}
-.logo-muni-sub {
-  font-family: var(--font-heading);
-  font-size: 0.55rem;
-  font-weight: 600;
-  letter-spacing: 0.055em;
-  color: #43464a;
-  margin-top: 2px;
-  text-transform: uppercase;
 }
 
 /* Navegación y Dropdowns */
@@ -1899,14 +1832,8 @@ button {
     padding: 1.2rem 0.65rem;
     font-size: 0.83rem;
   }
-  .logo-slogan-img {
-    height: 40px;
-  }
-  .logo-escudo {
-    height: 48px;
-  }
-  .logo-mayor-name {
-    font-size: 1rem;
+  .logo-main-img {
+    height: 50px;
   }
 }
 
@@ -1918,27 +1845,9 @@ button {
     height: 72px;
     padding: 0 1.2rem;
   }
-  .brand-logo-link {
-    gap: 8px;
-  }
-  .logo-slogan-img {
-    height: 36px;
-  }
-  .logo-escudo {
-    height: 44px;
-  }
-  .logo-bar {
-    width: 18px;
-    height: 4px;
-  }
-  .logo-intendente-label {
-    font-size: 0.55rem;
-  }
-  .logo-mayor-name {
-    font-size: 0.96rem;
-  }
-  .logo-muni-sub {
-    font-size: 0.48rem;
+  .logo-main-img {
+    height: 48px;
+    max-width: calc(100vw - 88px);
   }
   .mobile-toggle {
     display: block;
@@ -2123,31 +2032,9 @@ button {
   .header-container {
     padding: 0 0.85rem;
   }
-  .brand-logo-link {
-    gap: 6px;
-  }
-  .logo-slogan-img {
-    height: 28px;
-  }
-  .logo-escudo {
-    height: 36px;
-  }
-  .logo-intendente-row {
-    gap: 4px;
-    margin-bottom: 2px;
-  }
-  .logo-bar {
-    width: 12px;
-    height: 3.5px;
-  }
-  .logo-intendente-label {
-    font-size: 0.46rem;
-  }
-  .logo-mayor-name {
-    font-size: 0.8rem;
-  }
-  .logo-muni-sub {
-    font-size: 0.41rem;
+  .logo-main-img {
+    height: 40px;
+    max-width: calc(100vw - 76px);
   }
 }
 
