@@ -1104,7 +1104,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                         className="btn-res-action outline-gold"
                       >
                         <ExternalLink size={14} />
-                        <span>Ver en Servidor Oficial luque.gov.py</span>
+                        <span>Fuente Oficial</span>
                       </a>
                     </div>
                   </div>
@@ -1146,7 +1146,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                         className="btn-res-action outline-gold"
                       >
                         <ExternalLink size={14} />
-                        <span>Ver en Servidor Oficial luque.gov.py</span>
+                        <span>Fuente Oficial</span>
                       </a>
                     </div>
                   </div>
@@ -1654,7 +1654,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                     rel="noopener noreferrer"
                     className="btn btn-outline-navy"
                   >
-                    <ExternalLink size={15} /> Nómina Salarial Vigente (Portal Oficial luque.gov.py)
+                    <ExternalLink size={15} /> Nómina Salarial Vigente
                   </a>
                   <a
                     href="/resoluciones/altas-y-bajas-2026-ley-7089.pdf"
