@@ -281,7 +281,12 @@ export default function App() {
                       Descripciones de las actividades que desarrollan cada puesto en todas las unidades
                       misionales y de asesoramiento de la Municipalidad de Luque.
                     </p>
-                    <a className="btn-link" href="#directores">
+                    <a
+                      className="btn-link"
+                      href="https://www.luque.gov.py/wp-content/uploads/2019/09/MANUAL-DE-FUNCIONES.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <span>VER MANUAL</span>
                       <span className="arrow-sym">→</span>
                     </a>
