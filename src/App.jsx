@@ -39,6 +39,7 @@ import EventosPage from './pages/EventosPage.jsx';
 import MercadosFeriasPage from './pages/MercadosFeriasPage.jsx';
 import GobiernoPage from './pages/GobiernoPage.jsx';
 import TransparenciaPage from './pages/TransparenciaPage.jsx';
+import GestionesPage from './pages/GestionesPage.jsx';
 
 export default function App() {
   const [currentHash, setCurrentHash] = useState(() => window.location.hash || '#inicio');
@@ -95,10 +96,11 @@ export default function App() {
         '#ley-5282',
         '#informacion-publica',
         '#ley-7089',
-        '#conflicto-de-intereses'
+        '#conflicto-de-intereses',
+        '#gestiones-municipales'
       ];
 
-      if (subpages.includes(hash) || hash === '#inicio' || !hash) {
+      if (subpages.includes(hash) || hash.startsWith('#gestiones-municipales/') || hash === '#inicio' || !hash) {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       } else if (hash === '#licencia-conducir' || hash === '#registro-conducir') {
         const found = services.find((s) => s.id === 'licencia-conducir');
@@ -188,6 +190,13 @@ export default function App() {
 
   // Renderizado dinámico de la vista según la URL/Hash
   const renderViewContent = () => {
+    if (currentHash === '#gestiones-municipales' || currentHash.startsWith('#gestiones-municipales/')) {
+      const slug = currentHash.startsWith('#gestiones-municipales/')
+        ? currentHash.slice('#gestiones-municipales/'.length)
+        : '';
+      return <GestionesPage selectedItemSlug={slug} onBackToHome={navigateToHome} />;
+    }
+
     switch (currentHash) {
       // Menú CIUDAD
       case '#historia':
@@ -281,7 +290,12 @@ export default function App() {
                       Descripciones de las actividades que desarrollan cada puesto en todas las unidades
                       misionales y de asesoramiento de la Municipalidad de Luque.
                     </p>
-                    <a className="btn-link" href="#directores">
+                    <a
+                      className="btn-link"
+                      href="https://www.luque.gov.py/wp-content/uploads/2019/09/MANUAL-DE-FUNCIONES.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <span>VER MANUAL</span>
                       <span className="arrow-sym">→</span>
                     </a>
@@ -316,6 +330,13 @@ export default function App() {
                       <span className="arrow-sym">→</span>
                     </a>
                   </div>
+                </div>
+
+                <div className="services-external-cta">
+                  <a href="#gestiones-municipales" className="btn btn-navy">
+                    <span>Ver Portal Completo de Gestiones por Dirección</span>
+                    <ChevronRight size={16} />
+                  </a>
                 </div>
               </div>
             </section>
@@ -428,6 +449,13 @@ export default function App() {
                     </div>
                   ))}
                 </div>
+
+                <div className="services-external-cta">
+                  <a href="#gestiones-municipales" className="btn btn-navy">
+                    <span>Ver Portal Completo de Gestiones por Dirección</span>
+                    <ChevronRight size={16} />
+                  </a>
+                </div>
               </div>
             </section>
 
@@ -493,6 +521,13 @@ export default function App() {
                     </a>
                   </div>
                 </div>
+
+                <div className="services-external-cta">
+                  <a href="#gestiones-municipales" className="btn btn-navy">
+                    <span>Ver Portal Completo de Gestiones por Dirección</span>
+                    <ChevronRight size={16} />
+                  </a>
+                </div>
               </div>
             </section>
 
@@ -547,6 +582,13 @@ export default function App() {
                     </a>
                   </div>
                 </div>
+
+                <div className="services-external-cta">
+                  <a href="#gestiones-municipales" className="btn btn-navy">
+                    <span>Ver Portal Completo de Gestiones por Dirección</span>
+                    <ChevronRight size={16} />
+                  </a>
+                </div>
               </div>
             </section>
 
@@ -591,6 +633,13 @@ export default function App() {
                       </div>
                     </article>
                   ))}
+                </div>
+
+                <div className="services-external-cta">
+                  <a href="#gestiones-municipales" className="btn btn-navy">
+                    <span>Ver Portal Completo de Gestiones por Dirección</span>
+                    <ChevronRight size={16} />
+                  </a>
                 </div>
               </div>
             </section>
@@ -656,6 +705,13 @@ export default function App() {
                     <ArrowUpRight className="transparency-row-arrow" size={18} />
                   </a>
                 </div>
+
+                <div className="services-external-cta">
+                  <a href="#gestiones-municipales" className="btn btn-navy">
+                    <span>Ver Portal Completo de Gestiones por Dirección</span>
+                    <ChevronRight size={16} />
+                  </a>
+                </div>
               </div>
             </section>
 
@@ -717,6 +773,13 @@ export default function App() {
                       <span className="contact-note-tag">contacto@luque.gov.py</span>
                     </div>
                   </div>
+                </div>
+
+                <div className="services-external-cta">
+                  <a href="#gestiones-municipales" className="btn btn-navy">
+                    <span>Ver Portal Completo de Gestiones por Dirección</span>
+                    <ChevronRight size={16} />
+                  </a>
                 </div>
               </div>
             </section>

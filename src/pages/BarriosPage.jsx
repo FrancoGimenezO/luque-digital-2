@@ -1,5 +1,4 @@
 import { useState, useMemo } from 'react';
-import BarriosMap from '../components/BarriosMap.jsx';
 import PageHero from './PageHero.jsx';
 import {
   Search,
@@ -489,7 +488,16 @@ export default function BarriosPage({ onBackToHome }) {
                   <h3>Mapa de Barrios y Lugares Turísticos</h3>
                 </div>
 
-<BarriosMap className="barrios-map-img-frame" style={{ width: '100%', height: '420px' }} />
+                <div className="barrios-map-img-frame" style={{ cursor: 'default' }}>
+                  <iframe
+                    src="https://maps.google.com/maps?q=Luque,+Paraguay&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                    title="Mapa oficial de Barrios y Distrito de Luque"
+                    loading="lazy"
+                    allowFullScreen
+                    referrerPolicy="no-referrer-when-downgrade"
+                    style={{ width: '100%', height: '420px', border: 0, display: 'block' }}
+                  ></iframe>
+                </div>
 
                 <div style={{ padding: '0.85rem 1.25rem', background: '#f8fafc', borderTop: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', fontSize: '0.8rem', color: '#475569' }}>
                   <span>División política con límites y principales atractivos</span>

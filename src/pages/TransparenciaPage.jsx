@@ -24,15 +24,70 @@ import {
   Clock,
 } from 'lucide-react';
 
-export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToHome }) {
+const fonacideReports = [
+  {
+    year: '2024',
+    periods: [
+      { name: 'Primer cuatrimestre', documents: [
+        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ejecucion-de-Ingreso-Primer-Cuatrimestre.pdf'],
+        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ejecucion-de-Gastos-Primer-Cuatrimestre-1.pdf'],
+        ['Anexo B 01-08 al 30/04/2024', 'https://www.luque.gov.py/wp-content/uploads/2019/09/ANEXO.pdf'],
+      ] },
+      { name: 'Segundo cuatrimestre', documents: [
+        ['Ejecución de ingresos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPI_FONAE_2C.pdf'],
+        ['Ejecución de ingresos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPI_FONACIDE_2C.pdf'],
+        ['Ejecución de gastos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPG_FONAE_2C.pdf'],
+        ['Ejecución de gastos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPG_FONACIDE_2C.pdf'],
+        ['Anexo B 01-08 al 31/08/2024', 'https://www.luque.gov.py/wp-content/uploads/2019/09/LUQUE_SEGUNDO_CUATRIMESTRE_2024_B_01_08.pdf'],
+      ] },
+      { name: 'Tercer cuatrimestre', documents: [
+        ['Ejecución de ingresos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPI_FONAE.pdf'],
+        ['Ejecución de ingresos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPI_FONACIDE.pdf'],
+        ['Ejecución de gastos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPG_FONAE.pdf'],
+        ['Ejecución de gastos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPG_FONACIDE.pdf'],
+        ['Anexo B 01-08 al 31/12/2024 — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/FONAE-LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
+        ['Anexo B 01-08 al 31/12/2024 — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
+      ] },
+    ],
+  },
+  {
+    year: '2023',
+    periods: [
+      { name: 'Primer cuatrimestre', documents: [
+        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/1C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
+        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/1C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
+        ['Anexo B 01-08 al 30/04/2023', 'https://www.luque.gov.py/wp-content/uploads/2019/09/FON_LUQUE_PRIMER_CUATRIMESTRE_2023_B_01_08_.pdf'],
+      ] },
+      { name: 'Segundo cuatrimestre', documents: [
+        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/2C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
+        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/2C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
+        ['Anexo B 01-08 al 31/08/2023', 'https://www.luque.gov.py/wp-content/uploads/2019/09/2-FON_LUQUE_SEGUNDO_CUATRIMESTRE_2023_B_01_08_.pdf'],
+      ] },
+      { name: 'Tercer cuatrimestre', documents: [
+        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EJECUCIONES-PRESUPUESTARIAS-DE-INGRESOS-FONACIDE.pdf'],
+        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EJECUCIONES-PRESUPUESTARIAS-DE-GASTOS-FONACIDE.pdf'],
+        ['Anexo B 01-08 al 31/12/2023', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3-FON_LUQUE_TERCER_CUATRIMESTRE_2023_B_01_08_.pdf'],
+      ] },
+    ],
+  },
+];
+
+export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFonacideView = false, onBackToHome }) {
   const [activeTab, setActiveTab] = useState(defaultTab);
+  const [showFonacidePortal, setShowFonacidePortal] = useState(defaultFonacideView);
+  const [fonacideYear, setFonacideYear] = useState('2024');
 
   useEffect(() => {
     setActiveTab(defaultTab);
   }, [defaultTab]);
 
+  useEffect(() => {
+    setShowFonacidePortal(defaultFonacideView);
+  }, [defaultFonacideView]);
+
   const handleTabChange = (tab) => {
     setActiveTab(tab);
+    setShowFonacidePortal(false);
     const map = {
       denuncias: '#denuncias-consultas',
       ordenanzas: '#ordenanzas-municipales',
@@ -47,6 +102,12 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
     if (map[tab]) {
       window.location.hash = map[tab];
     }
+  };
+
+  const openFonacidePortal = () => {
+    setActiveTab('fonacide');
+    setShowFonacidePortal(true);
+    window.location.hash = '#fonacide/plan-obras-priorizadas';
   };
   const [docSearch, setDocSearch] = useState('');
   const [ordCategory, setOrdCategory] = useState('Todas');
@@ -1104,7 +1165,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                         className="btn-res-action outline-gold"
                       >
                         <ExternalLink size={14} />
-                        <span>Ver en Servidor Oficial luque.gov.py</span>
+                        <span>Fuente Oficial</span>
                       </a>
                     </div>
                   </div>
@@ -1146,7 +1207,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                         className="btn-res-action outline-gold"
                       >
                         <ExternalLink size={14} />
-                        <span>Ver en Servidor Oficial luque.gov.py</span>
+                        <span>Fuente Oficial</span>
                       </a>
                     </div>
                   </div>
@@ -1477,7 +1538,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                       style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}
                     >
                       <ExternalLink size={16} />
-                      <span>Abrir en Servidor Oficial luque.gov.py</span>
+                      <span>Fuente Oficial</span>
                     </a>
                     <button
                       className="btn btn-outline-navy"
@@ -1491,7 +1552,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
             )}
 
             {/* 4. CONSEJO DEL FONACIDE */}
-            {activeTab === 'fonacide' && (
+            {activeTab === 'fonacide' && !showFonacidePortal && (
               <div className="trans-panel">
                 <div className="section-header-compact">
                   <span className="eyebrow-accent">INVERSIÓN EN EDUCACIÓN PÚBLICA</span>
@@ -1536,15 +1597,76 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                       <b>Plan de Obras Priorizadas en Escuelas Públicas de Luque</b>
                       <small>Aprobado por el Consejo Comunal de Educación</small>
                     </div>
-                    <a
-                      href="https://www.luque.gov.py/consejo-de-fonacide/"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <button
+                      type="button"
                       className="btn-download-doc"
+                      onClick={openFonacidePortal}
                     >
-                      <ExternalLink size={14} /> Ver en Portal Oficial
-                    </a>
+                      <Eye size={14} /> Ver en Portal Oficial
+                    </button>
                   </div>
+                </div>
+              </div>
+            )}
+
+            {activeTab === 'fonacide' && showFonacidePortal && (
+              <div className="trans-panel fonacide-portal-panel">
+                <div className="fonacide-portal-heading">
+                  <div>
+                    <span className="eyebrow-accent">RENDICIÓN DE CUENTAS</span>
+                    <h2>Consejo del FONACIDE</h2>
+                    <p>Informes de ejecución presupuestaria y anexos de los fondos destinados a la educación pública de Luque.</p>
+                  </div>
+                  <button type="button" className="btn btn-outline-navy" onClick={() => {
+                    setShowFonacidePortal(false);
+                    window.location.hash = '#fonacide';
+                  }}>
+                    Volver a FONACIDE
+                  </button>
+                </div>
+
+                <div className="fonacide-year-tabs" role="tablist" aria-label="Seleccionar período de FONACIDE">
+                  {fonacideReports.map(({ year }) => (
+                    <button
+                      type="button"
+                      key={year}
+                      className={fonacideYear === year ? 'active' : ''}
+                      onClick={() => setFonacideYear(year)}
+                      role="tab"
+                      aria-selected={fonacideYear === year}
+                    >
+                      Período {year}
+                    </button>
+                  ))}
+                </div>
+
+                {fonacideReports.filter(({ year }) => year === fonacideYear).map(({ year, periods }) => (
+                  <div className="fonacide-period-grid" key={year}>
+                    {periods.map((period) => (
+                      <article className="fonacide-period-card" key={period.name}>
+                        <div className="fonacide-period-card-head">
+                          <Calendar size={18} />
+                          <h3>{period.name}</h3>
+                        </div>
+                        <ul>
+                          {period.documents.map(([title, url]) => (
+                            <li key={url}>
+                              <a href={url} target="_blank" rel="noopener noreferrer">
+                                <FileText size={16} />
+                                <span>{title}</span>
+                                <ExternalLink size={14} />
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </article>
+                    ))}
+                  </div>
+                ))}
+
+                <div className="fonacide-portal-note">
+                  <Info size={18} />
+                  <p>Los informes se presentan por cuatrimestre conforme a la rendición de cuentas publicada por el Consejo del FONACIDE.</p>
                 </div>
               </div>
             )}
@@ -1654,7 +1776,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                     rel="noopener noreferrer"
                     className="btn btn-outline-navy"
                   >
-                    <ExternalLink size={15} /> Nómina Salarial Vigente (Portal Oficial luque.gov.py)
+                    <ExternalLink size={15} /> Nómina Salarial Vigente
                   </a>
                   <a
                     href="/resoluciones/altas-y-bajas-2026-ley-7089.pdf"

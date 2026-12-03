@@ -1,0 +1,442 @@
+export const gestionesDirecciones = [
+  {
+    id: 'transito',
+    title: 'Dirección de Seguridad y Tránsito',
+    shortTitle: 'Seguridad y Tránsito',
+    logo: '/gestiones/direccion-transito.png',
+    address: 'Avda. Guillermo Leoz esq. Pasaje Santa Catalina',
+    schedule: 'Lun - Vie 07:00 a 13:00 hs | Sáb 07:00 a 11:00 hs',
+    phone: '+59521 642-215 int. 161',
+    accentColor: '#0b2265',
+    items: [
+      {
+        id: 'habilitaciones-vigencia-periodo-2022',
+        title: 'HABILITACIONES VIGENCIA PERIODO 2022',
+        subtitle: 'Calendario de vencimiento por terminación de chapa y aranceles',
+        badge: 'Habilitación Vehicular',
+        summary:
+          'Calendario oficial de vencimientos de habilitaciones vehiculares según la terminación numérica de la chapa del rodado.',
+        scheduleTableTitle: 'Calendario de Vencimiento (Terminación de Chapa)',
+        scheduleRows: [
+          { label: 'Números 1 - 2', value: 'FEBRERO' },
+          { label: 'Números 3 - 4', value: 'MARZO' },
+          { label: 'Números 5 - 6', value: 'ABRIL' },
+          { label: 'Números 7 - 8', value: 'MAYO' },
+          { label: 'Números 9 - 0', value: 'JUNIO' },
+        ],
+        notes: [
+          'Los rodados que aún no poseen cédula verde serán considerados con vencimiento correspondiente al dígito 1.',
+          'Observación de costos: los montos son variados de acuerdo al modelo y año del vehículo.',
+        ],
+        requirements: [
+          'Cédula verde del vehículo (o factura/título en caso de primer empadronamiento)',
+          'Cédula de Identidad vigente del propietario',
+          'Última boleta de habilitación vehicular (en caso de renovación)',
+          'Inspección técnica visual realizada en el local municipal',
+        ],
+      },
+      {
+        id: 'registros-otros',
+        title: 'Registros Otros',
+        subtitle: 'Duplicado, revalidación y cancelación de licencias de conducir',
+        badge: 'Otros Trámites',
+        summary:
+          'Gestiones complementarias para duplicados por extravío/robo, revalidación anual y cancelación de registros de conducir.',
+        requirements: [
+          'Para duplicado: Denuncia Policial vigente por extravío o sustracción',
+          'Para cancelación: Fotocopia de Cédula de Identidad Policial',
+        ],
+        costsTitle: 'Aranceles Oficiales',
+        costs: [
+          { label: 'Duplicado', amount: 'Gs. 52.317' },
+          { label: 'Revalidación', amount: 'Gs. 17.000' },
+          { label: 'Cancelación', amount: 'Gs. 26.800' },
+          { label: 'Revalidación y Cancelación', amount: 'Gs. 40.000' },
+        ],
+      },
+      {
+        id: 'renovacion-y-revalidacion-de-registros',
+        title: 'Renovación y Revalidación de Registros',
+        subtitle: 'Requisitos y costos por categoría de licencia',
+        badge: 'Renovación y Revalidación',
+        summary:
+          'Trámite conjunto de renovación quinquenal y revalidación de la licencia de conducir emitida en la Municipalidad de Luque.',
+        requirements: [
+          'Fotocopia de Cédula de Identidad Policial vigente',
+          'Certificado de Vista y Oído* (Sala de Examen en la Municipalidad — Costo examen: Gs. 50.000)',
+        ],
+        costsTitle: 'Costos de Renovación y Revalidación',
+        costs: [
+          { label: 'Particular', amount: 'Gs. 73.850' },
+          { label: 'Motociclista', amount: 'Gs. 68.850' },
+          { label: 'Profesional B', amount: 'Gs. 79.850' },
+          { label: 'Profesional C', amount: 'Gs. 73.850' },
+          { label: 'Profesional B Superior', amount: 'Gs. 85.850' },
+          { label: 'Profesional A', amount: 'Gs. 92.850' },
+        ],
+      },
+      {
+        id: 'renovacion-de-registros',
+        title: 'Renovacion de Registros',
+        subtitle: 'Requisitos completos para renovación de licencias vencidas',
+        badge: 'Renovación',
+        summary:
+          'Documentación obligatoria y tasas municipales para renovar licencias de conducir vencidas en todas las categorías.',
+        requirements: [
+          'Fotocopia de Cédula de Identidad Policial',
+          'Cédula de identidad civil paraguaya vigente',
+          'Declaración jurada de afecciones y/o adicciones',
+          'Examen médico psicofísico',
+          'Certificado de conocimientos básicos de primeros auxilios expedido por la ANTSV',
+          'Licencia de conducir anterior vencida',
+          'Certificado de vida y residencia vigente expedido por la Comisaría de su jurisdicción',
+          'Certificado de Vista y Oído* (Costo examen: Gs. 50.000 en sala municipal)',
+        ],
+        costsTitle: 'Costos de Renovación',
+        costs: [
+          { label: 'Particular', amount: 'Gs. 70.350' },
+          { label: 'Motociclista', amount: 'Gs. 65.350' },
+          { label: 'Profesional B', amount: 'Gs. 76.350' },
+          { label: 'Profesional C', amount: 'Gs. 73.350' },
+          { label: 'Profesional B Superior', amount: 'Gs. 82.350' },
+          { label: 'Profesional A', amount: 'Gs. 89.350' },
+        ],
+      },
+      {
+        id: 'expedicion-de-registros',
+        title: 'Expedición de Registros',
+        subtitle: 'Primera emisión por categoría y aranceles vigentes',
+        badge: 'Primera Vez',
+        summary:
+          'Requisitos específicos por categoría para la expedición por primera vez de licencias de conducir en la Municipalidad de Luque.',
+        categories: [
+          {
+            name: 'Particular y Motociclista',
+            items: [
+              'Fotocopia de Cédula de Identidad Policial',
+              'Declaración jurada de afecciones y/o adicciones',
+              'Examen médico psicotécnico',
+              'Examen teórico sobre conocimientos de conducción',
+              'Examen práctico de idoneidad conductiva',
+              'Certificado de conocimientos básicos de primeros auxilios',
+              'Comprobante de tipificación sanguínea',
+              'Certificado de vida y residencia',
+              'Certificado de Vista y Oído (*Sala de Examen en la Municipalidad - Sección de Registro)',
+              'Edad mínima: 18 años cumplidos',
+            ],
+          },
+          {
+            name: 'Categoría Profesional B',
+            items: [
+              'Poseer 2 (dos) años de antigüedad de registro particular',
+              'Análisis de Tipificación Sanguínea',
+              'Certificado de Vista y Oído',
+              'Constancia de Vida y Residencia Policial',
+              'Edad mínima: 20 años cumplidos',
+            ],
+          },
+          {
+            name: 'Categoría Profesional C',
+            items: [
+              'Fotocopia de Cédula de Identidad Policial',
+              'Análisis de Tipificación Sanguínea',
+              'Certificado de Vista y Oído',
+              'Constancia de Vida y Residencia Policial',
+              'Aprobar el examen teórico de Reglamento (*Sala de Examen en la Municipalidad)',
+              'Edad mínima: 20 años cumplidos',
+            ],
+          },
+          {
+            name: 'Categoría Profesional B Superior',
+            items: [
+              'Poseer 2 (dos) años de antigüedad de registro Profesional B',
+              'Análisis de Tipificación Sanguínea',
+              'Certificado de Vista y Oído',
+              'Edad mínima: 20 años cumplidos',
+              'Realizar el curso de manejo en las escuelas autorizadas “Ybera” (San Lorenzo)',
+            ],
+          },
+          {
+            name: 'Categoría Profesional A',
+            items: [
+              'Poseer 2 (dos) años de antigüedad de registro Profesional B',
+              'Presentar el carnet de registro Profesional B',
+              'Certificado de Vista y Oído',
+              'Edad mínima: 24 años cumplidos',
+              'Realizar el curso de manejo en las autoescuelas autorizadas “Ybera” (San Lorenzo)',
+            ],
+          },
+          {
+            name: 'Categoría Extranjero',
+            items: [
+              'Fotocopia de Radicación temporal o cédula paraguaya',
+              'Fotocopia de pasaporte o cédula de su país de origen',
+              'Análisis de Tipificación Sanguínea',
+              'Certificado de Vista y Oído',
+              'Constancia de Vida y Residencia Policial',
+              'Aprobar el examen teórico de Reglamento (*Sala de Examen en la Municipalidad)',
+              'Licencia de conducir de su país vigente',
+            ],
+          },
+          {
+            name: 'Categoría Extranjero CONARE',
+            items: [
+              'Fotocopia de pasaporte o cédula de su país de origen',
+              'Constancia expedida por la CONARE',
+              'Análisis de Tipificación Sanguínea',
+              'Certificado de Vista y Oído',
+              'Constancia de Vida y Residencia Policial',
+              'Edad mínima: 20 años cumplidos',
+            ],
+          },
+        ],
+        costsTitle: 'Costos de Expedición',
+        costs: [
+          { label: 'Particular', amount: 'Gs. 85.200' },
+          { label: 'Motociclista', amount: 'Gs. 80.200' },
+          { label: 'Profesional B', amount: 'Gs. 91.200' },
+          { label: 'Profesional C', amount: 'Gs. 85.800' },
+          { label: 'Profesional B Superior', amount: 'Gs. 97.200' },
+          { label: 'Profesional A', amount: 'Gs. 104.200' },
+          { label: 'Extranjero', amount: 'Gs. 91.800' },
+          { label: 'Extranjeros CONARE (Refugiados)', amount: 'Gs. 85.200' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'recaudacion',
+    title: 'Dirección de Recaudación',
+    shortTitle: 'Recaudación',
+    logo: '/gestiones/direccion-recaudacion.png',
+    address: 'Avda. Guillermo Leoz esq. Pasaje Santa Catalina',
+    schedule: 'Lun - Vie 07:00 a 13:00 hs | Sáb 07:00 a 11:00 hs',
+    phone: '+59521 642-215 int. 161',
+    accentColor: '#153896',
+    items: [
+      {
+        id: 'patentes-vendedores-ambulantes',
+        title: 'Patentes de Vendedores Ambulantes',
+        subtitle: 'Requisitos para aperturas y habilitación municipal',
+        badge: 'Apertura de Patente',
+        summary:
+          'Requisitos exigidos por la Dirección de Recaudación para la apertura y habilitación de patentes de vendedores ambulantes en Luque.',
+        requirements: [
+          'Formulario de solicitud correspondiente (retirado en Mesa de Entrada / Recaudación)',
+          'Fotocopia de Cédula de Identidad vigente del solicitante',
+          'Certificado de Vida y Residencia expedido por la comisaría jurisdiccional',
+          'Autorización escrita del frentista (propietario o frentista del lugar de parada)',
+          'Fotocopia de Cédula de Identidad del frentista autorizante',
+        ],
+      },
+      {
+        id: 'patentes-profesionales',
+        title: 'Patentes Profesionales',
+        subtitle: 'Habilitación municipal para ejercicio profesional independiente',
+        badge: 'Apertura de Patente',
+        summary:
+          'Documentación obligatoria para la inscripción y obtención de la patente municipal de profesionales universitarios y técnicos.',
+        requirements: [
+          'Formulario municipal correspondiente debidamente completado',
+          'Fotocopia de Cédula de Identidad (autenticada por escribanía)',
+          'Fotocopia de Título Universitario (autenticada por escribanía)',
+          'Fotocopia de Certificado Técnico (autenticado por escribanía, si corresponde)',
+        ],
+        notes: [
+          'Importante: En caso de profesionales que firman planos (arquitectos, ingenieros, etc.), deberán presentar dos (2) copias autenticadas de cada documento.',
+        ],
+      },
+      {
+        id: 'requisitos-para-clausura',
+        title: 'Requisitos para Clausura',
+        subtitle: 'Cese de actividades comerciales, industriales, profesionales o ambulantes',
+        badge: 'Clausura de Patente',
+        summary:
+          'Requisitos para solicitar el cierre o clausura definitiva de patentes comerciales e industriales, profesionales y de vendedores ambulantes.',
+        notes: [
+          'Aplica para: Patentes Comerciales e Industriales, Patentes Profesionales y Patentes de Vendedores Ambulantes.',
+        ],
+        requirements: [
+          'Formulario de solicitud de clausura',
+          'Fotocopia de Cédula de Identidad del titular o representante legal',
+          'Comprobante de patente municipal al día hasta la fecha de solicitud de cierre',
+        ],
+      },
+      {
+        id: 'patentes-comerciales-e-industriales',
+        title: 'Patentes comerciales e industriales',
+        subtitle: 'Requisitos completos de apertura para comercios, empresas e industrias',
+        badge: 'Apertura Comercial',
+        summary:
+          'Requisitos exigidos para la apertura y habilitación de establecimientos comerciales, industriales y de servicios en el distrito de Luque.',
+        requirements: [
+          'Formulario de solicitud de apertura municipal',
+          'Declaración jurada de capital / actividad económica',
+          'Fotocopia de Cédula de Identidad (Persona Física)',
+          'Fotocopia de Cédula de Identidad del Representante Legal (Persona Jurídica)',
+          'Constancia de inscripción de Persona Física o Jurídica (SET / DNIT)',
+          'Copia autenticada de Constitución de Sociedad (para Persona Jurídica)',
+          'Contrato de Alquiler vigente (en caso de local alquilado)',
+          'Recibo de Impuesto Inmobiliario del local al día (propio y/o alquilado)',
+          'Comprobante de pago por fumigación (Dirección de Salubridad de la Municipalidad de Luque)',
+        ],
+      },
+      {
+        id: 'conformacion-comisiones-vecinales',
+        title: 'Conformación de Comisiones Vecinales',
+        subtitle: 'Reconocimiento municipal y personería conforme a la Ordenanza 06/2024',
+        badge: 'Participación Ciudadana',
+        summary:
+          'Procedimiento y documentación requerida para la constitución, reconocimiento municipal y renovación de autoridades de comisiones vecinales dentro del municipio de Luque.',
+        requirements: [
+          'Nota de solicitud de reconocimiento municipal dirigida al Intendente Municipal',
+          'Acta de Asamblea Constitutiva con firma de los vecinos participantes y nómina de la Comisión Directiva electa',
+          'Registro de socios/vecinos del barrio o compañía con nombre completo, firma y número de Cédula de Identidad',
+          'Fotocopia de Cédula de Identidad de los integrantes de la Comisión Directiva',
+          'Croquis de delimitación territorial del barrio o sector correspondiente (conforme a la Ordenanza Municipal Nº 06/2024)',
+        ],
+        notes: [
+          'Reglamentado por la Ordenanza Municipal Nº 06/2024 ("Por la cual se reglamenta la constitución, funcionamiento y duración de las Comisiones Vecinales dentro del Municipio de Luque").',
+        ],
+        pdfUrl: '/ordenanzas/ordenanza-06-2024-comisiones-vecinales.pdf',
+        pdfLabel: 'Ordenanza Municipal Nº 06/2024 - Comisiones Vecinales (PDF)',
+      },
+    ],
+  },
+  {
+    id: 'patrimonio',
+    title: 'Dirección de Patrimonio',
+    shortTitle: 'Patrimonio',
+    logo: '/gestiones/direccion-patrimonio.png',
+    address: 'Avda. Guillermo Leoz esq. Pasaje Santa Catalina',
+    schedule: 'Lun - Vie 07:00 a 13:00 hs | Visitas Cementerio: 07:00 a 17:30 hs',
+    phone: '+59521 642-215 int. 161',
+    accentColor: '#b37402',
+    items: [
+      {
+        id: 'usufructo-cementerio-municipal',
+        title: 'Usufructo de Cementerio Municipal',
+        subtitle: 'Arrendamiento y adjudicación de lotes en Cementerio N° 1 y N° 2',
+        badge: 'Cementerios Municipales',
+        summary:
+          'Gestión presencial para la concesión de usufructo, renovación y regularización de lotes o panteones en los cementerios municipales de Luque.',
+        requirements: [
+          'Solicitud escrita ingresada por Mesa de Entrada dirigida a la Intendencia / Dirección de Patrimonio',
+          'Fotocopia de Cédula de Identidad vigente del titular solicitante',
+          'Verificación técnica de ubicación y disponibilidad de lote en la Administración de Cementerios',
+          'Liquidación y comprobante de pago de tasas municipales de usufructo y mantenimiento al día',
+        ],
+        notes: [
+          'Atención presencial en Dirección de Patrimonio y Administración de Cementerios Municipales N° 1 y N° 2.',
+        ],
+      },
+      {
+        id: 'traslado-de-feretro',
+        title: 'Traslado de Féretro',
+        subtitle: 'Autorización municipal de traslado dentro o fuera del cementerio',
+        badge: 'Cementerios Municipales',
+        summary:
+          'Autorización administrativa y sanitaria requerida para el traslado o reducción de féretros dentro del cementerio municipal o hacia otra jurisdicción.',
+        requirements: [
+          'Nota de solicitud firmada por el familiar directo o titular del usufructo',
+          'Fotocopia de Cédula de Identidad del solicitante',
+          'Copia del Certificado de Defunción o constancia de inhumación original',
+          'Comprobante de tasas de mantenimiento y derecho de traslado al día',
+          'Constancia o autorización del cementerio / panteón de destino (en caso de traslado externo)',
+        ],
+        notes: [
+          'Sujeto a verificación sanitaria y registro en la Administración de Cementerios Municipales.',
+        ],
+      },
+      {
+        id: 'requisitos-para-inhumacion',
+        title: 'Requisitos para Inhumación',
+        subtitle: 'Documentación y tasas municipales para sepultura',
+        badge: 'Cementerios Municipales',
+        summary:
+          'Requisitos administrativos indispensables para autorizar y registrar una inhumación en el Cementerio Municipal N° 1 o N° 2 de Luque.',
+        requirements: [
+          'Certificado de Defunción expedido por el Registro del Estado Civil (original y fotocopia)',
+          'Fotocopia de Cédula de Identidad del fallecido y del familiar o responsable solicitante',
+          'Título o constancia de usufructo del panteón o lote correspondiente con tasas de mantenimiento al día',
+          'Comprobante de pago de la tasa municipal de inhumación abonada en Cajas Municipales',
+        ],
+        notes: [
+          'Atención administrativa en horario municipal (07:00 a 13:00 hs) y coordinación de guardias en la Administración de Cementerios.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'obras-particulares',
+    title: 'Dirección de Obras Particulares',
+    shortTitle: 'Obras Particulares',
+    logo: '/gestiones/direccion-obras-particulares.png',
+    address: 'Avda. Guillermo Leoz esq. Pasaje Santa Catalina',
+    schedule: 'Lun - Vie 07:00 a 13:00 hs',
+    phone: '+59521 642-215 int. 116',
+    accentColor: '#0f766e',
+    items: [
+      {
+        id: 'solicitud-mesa-entrada-obras',
+        title: 'Solicitud Mesa de Entrada',
+        subtitle: 'Formulario oficial para presentación de expedientes en Obras Particulares',
+        badge: 'Documento PDF Oficial',
+        summary:
+          'Formulario oficial de Solicitud de Mesa de Entrada de la Dirección de Obras Particulares para iniciar trámites de construcción, planos y regularizaciones.',
+        pdfUrl: '/gestiones/solicitud-mesa-entrada-obras-particulares.pdf',
+        pdfLabel: 'Solicitud Mesa de Entrada - Obras Particulares (PDF)',
+        requirements: [
+          'Descargar y completar el formulario oficial de Mesa de Entrada',
+          'Adjuntar la documentación técnica exigida según la tipología de la obra',
+          'Presentar el expediente en Mesa de Entrada de la Municipalidad de Luque (Avda. Guillermo Leoz)',
+        ],
+      },
+      {
+        id: 'requisitos-aprobacion-planos-construccion',
+        title: 'Requisitos para aprobación de planos de construcción',
+        subtitle: 'Instructivo técnico oficial para presentación de planos edilicios',
+        badge: 'Documento PDF Oficial',
+        summary:
+          'Guía oficial de requisitos administrativos, legales y técnicos para la presentación y aprobación de planos de construcción en el municipio de Luque.',
+        pdfUrl: '/gestiones/requisitos-aprobacion-planos-construccion.pdf',
+        pdfLabel: 'Requisitos para aprobación de planos de construcción (PDF)',
+        requirements: [
+          'Consultar el listado completo de documentos en el instructivo PDF adjunto',
+          'Contar con firma de profesional habilitado con patente municipal al día',
+          'Impuesto inmobiliario del inmueble cancelado al ejercicio vigente',
+        ],
+      },
+      {
+        id: 'requisitos-aprobacion-planos-general',
+        title: 'Requisitos para aprobación de planos de construcción en general',
+        subtitle: 'Normativa y documentación para obras comerciales, industriales y generales',
+        badge: 'Documento PDF Oficial',
+        summary:
+          'Pliego oficial de requisitos para aprobación de planos de construcción en general (locales comerciales, industriales, ampliaciones y edificaciones especiales).',
+        pdfUrl: '/gestiones/requisitos-aprobacion-planos-general.pdf',
+        pdfLabel: 'Requisitos para aprobación de planos en general (PDF)',
+        requirements: [
+          'Revisar los requerimientos técnicos y de seguridad detallados en el PDF oficial',
+          'Presentar juegos de planos firmados por propietario y profesional responsable',
+          'Cumplir con las disposiciones de la Ordenanza Nº 08/93 y el POUT vigente',
+        ],
+      },
+      {
+        id: 'requisitos-planos-vivienda-unifamiliar-multifamiliar',
+        title: 'Req. para aprobación de planos de construcción Vivienda Unifamiliar y Multifamiliar',
+        subtitle: 'Requisitos específicos para proyectos habitacionales',
+        badge: 'Documento PDF Oficial',
+        summary:
+          'Requisitos oficiales de la Dirección de Obras Particulares para aprobación de planos de construcción de viviendas unifamiliares y multifamiliares.',
+        pdfUrl: '/gestiones/requisitos-planos-vivienda-unifamiliar-multifamiliar.pdf',
+        pdfLabel: 'Requisitos Vivienda Unifamiliar y Multifamiliar (PDF)',
+        requirements: [
+          'Consultar los requisitos específicos por tipo de vivienda en el PDF adjunto',
+          'Adjuntar título de propiedad e impuesto inmobiliario al día',
+          'Presentar planos arquitectónicos, sanitarios y estructurales según corresponda',
+        ],
+      },
+    ],
+  },
+];

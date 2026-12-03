@@ -104,21 +104,37 @@ export default function Header({ onOpenSearch }) {
         <div className="header-container">
           {/* Logotipo institucional con Escudo de Luque */}
           <div className="logo-area">
-            <a href="#inicio" className="brand-logo-link">
+            <a
+              href="#inicio"
+              className="brand-logo-link"
+              aria-label="Somos Luque - Intendente Hugo Farías - Municipalidad de Luque"
+            >
               <img
-                src="/Logo_muni_2.png"
-                alt="Municipalidad de Luque"
+                src="/slogan_1.png"
+                alt="Somos Luque"
+                className="logo-slogan-img"
+              />
+              <img
+                src="/escudo-luque.png"
+                alt="Escudo de la Municipalidad de Luque"
                 className="logo-escudo"
                 width="48"
-                height="48"
+                height="56"
               />
               <div className="logo-text-block">
-                <img
-                  src="/slogan_1.png"
-                  alt="Somos Luque"
-                  className="logo-slogan-img"
-                />
-                <span className="logo-brand-sub">Municipalidad de Luque · Paraguay</span>
+                <div className="logo-intendente-row">
+                  <span className="logo-bar" aria-hidden="true">
+                    <i className="bar-blue" />
+                    <i className="bar-yellow" />
+                  </span>
+                  <span className="logo-intendente-label">INTENDENTE</span>
+                  <span className="logo-bar" aria-hidden="true">
+                    <i className="bar-yellow" />
+                    <i className="bar-blue" />
+                  </span>
+                </div>
+                <span className="logo-mayor-name">HUGO FARÍAS</span>
+                <span className="logo-muni-sub">MUNICIPALIDAD DE LUQUE</span>
               </div>
             </a>
           </div>
@@ -445,11 +461,13 @@ export default function Header({ onOpenSearch }) {
               {/* GESTIONES MUNICIPALES ▾ */}
               <li className="nav-item has-dropdown">
                 <a
-                  href="#gestiones"
+                  href="#gestiones-municipales"
                   onClick={(e) => {
                     if (window.innerWidth <= 960) {
                       e.preventDefault();
                       toggleDropdown('gestiones');
+                    } else {
+                      handleNavClick('#gestiones-municipales');
                     }
                   }}
                 >
@@ -474,8 +492,8 @@ export default function Header({ onOpenSearch }) {
                   </li>
                   <li>
                     <a
-                      href="#gestiones"
-                      onClick={() => handleNavClick('#gestiones')}
+                      href="#gestiones-municipales"
+                      onClick={() => handleNavClick('#gestiones-municipales')}
                     >
                       Guía Completa de Trámites
                     </a>

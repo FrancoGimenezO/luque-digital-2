@@ -281,29 +281,29 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
   // Nómina oficial de Concejales Municipales de Luque (12 Concejales)
   const concejales = [
     {
-      id: 'arnaldo-baeza',
-      name: 'Abg. Arnaldo Baeza',
+      id: 'juan-angel-marecos',
+      name: 'Juan Ángel Marecos',
       cargo: 'Presidente',
       isMesaDirectiva: true,
       partido: 'Partido Colorado (ANR)',
       partidoCorto: 'ANR',
       partidoColor: '#dd3333',
       partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Colorado_(Paraguay)',
-      image: '/concejales/ABG. ARNALDO BAEZA - COLORADO.jpg',
+      image: '/concejales/ABG. JUAN ÁNGEL MARECOS - COLORADO.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
     },
     {
-      id: 'francisca-franco',
-      name: 'Francisca Franco',
-      cargo: 'Vice Presidenta',
+      id: 'javier-ortiz',
+      name: 'Javier "CHITO" Ortiz',
+      cargo: 'Vice Presidente',
       isMesaDirectiva: true,
-      partido: 'Partido Liberal Radical Auténtico (PLRA)',
-      partidoCorto: 'PLRA',
-      partidoColor: '#1d56c1',
-      partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Liberal_Radical_Aut%C3%A9ntico',
-      image: '/concejales/MAG. FRANCISCA FRANCO - LIBERAL.jpg',
+      partido: 'Partido Colorado (ANR)',
+      partidoCorto: 'ANR',
+      partidoColor: '#dd3333',
+      partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Colorado_(Paraguay)',
+      image: '/concejales/JAVIER “CHITO” ORTIZ - COLORADO.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
@@ -337,15 +337,15 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
       twitter: 'https://twitter.com/',
     },
     {
-      id: 'javier-ortiz',
-      name: 'Javier "CHITO" Ortiz',
+      id: 'francisca-franco',
+      name: 'Francisca Franco',
       cargo: 'Concejal Municipal',
       isMesaDirectiva: false,
-      partido: 'Partido Colorado (ANR)',
-      partidoCorto: 'ANR',
-      partidoColor: '#dd3333',
-      partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Colorado_(Paraguay)',
-      image: '/concejales/JAVIER “CHITO” ORTIZ - COLORADO.jpg',
+      partido: 'Partido Liberal Radical Auténtico (PLRA)',
+      partidoCorto: 'PLRA',
+      partidoColor: '#1d56c1',
+      partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Liberal_Radical_Aut%C3%A9ntico',
+      image: '/concejales/MAG. FRANCISCA FRANCO - LIBERAL.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
@@ -407,15 +407,15 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
       twitter: 'https://twitter.com/',
     },
     {
-      id: 'juan-angel-marecos',
-      name: 'Juan Ángel Marecos',
+      id: 'arnaldo-baeza',
+      name: 'Abg. Arnaldo Baeza',
       cargo: 'Concejal Municipal',
       isMesaDirectiva: false,
       partido: 'Partido Colorado (ANR)',
       partidoCorto: 'ANR',
       partidoColor: '#dd3333',
       partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Colorado_(Paraguay)',
-      image: '/concejales/ABG. JUAN ÁNGEL MARECOS - COLORADO.jpg',
+      image: '/concejales/ABG. ARNALDO BAEZA - COLORADO.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
@@ -652,7 +652,7 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
               <div className="concejales-grid">
                 {filteredConcejales.map((c) => {
                   const isPresidente = c.cargo === 'Presidente';
-                  const isVice = c.cargo === 'Vice Presidenta';
+                  const isVice = c.cargo === 'Vice Presidente' || c.cargo === 'Vice Presidenta';
 
                   return (
                     <article className="concejal-card" key={c.id}>

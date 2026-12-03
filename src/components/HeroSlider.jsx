@@ -34,7 +34,7 @@ const slidesData = [
     titleHtml: 'Gestión moderna, <br>cercana y <br>transparente',
     desc: 'Optimizamos la atención ciudadana con trámites más ágiles: habilitación de rodados, patentes comerciales y libre acceso a la información pública.',
     btnMainText: 'Gestiones Municipales',
-    btnMainHref: '#gestiones',
+    btnMainHref: '#gestiones-municipales',
     btnSecText: 'Portal de Transparencia',
     btnSecHref: '#ordenanzas-municipales',
   },
