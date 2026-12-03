@@ -289,7 +289,7 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
       partidoCorto: 'ANR',
       partidoColor: '#dd3333',
       partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Colorado_(Paraguay)',
-      image: '/concejales/JUAN ÁNGEL MARECOS - COLORADO.jpg',
+      image: '/concejales/ABG. JUAN ÁNGEL MARECOS - COLORADO.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
@@ -297,13 +297,13 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
     {
       id: 'javier-ortiz',
       name: 'Javier "CHITO" Ortiz',
-      cargo: 'Vice Presidenta',
+      cargo: 'Vice Presidente',
       isMesaDirectiva: true,
-      partido: 'Partido Liberal Radical Auténtico (PLRA)',
+      partido: 'Partido Colorado (ANR)',
       partidoCorto: 'ANR',
       partidoColor: '#dd3333',
       partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Colorado_(Paraguay)',
-      image: '/concejales/MAG. FRANCISCA FRANCO - LIBERAL.jpg',
+      image: '/concejales/JAVIER “CHITO” ORTIZ - COLORADO.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
@@ -341,11 +341,11 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
       name: 'Francisca Franco',
       cargo: 'Concejal Municipal',
       isMesaDirectiva: false,
-      partido: 'Partido Colorado (ANR)',
+      partido: 'Partido Liberal Radical Auténtico (PLRA)',
       partidoCorto: 'PLRA',
       partidoColor: '#1d56c1',
       partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Liberal_Radical_Aut%C3%A9ntico',
-      image: '/concejales/JAVIER “CHITO” ORTIZ - COLORADO.jpg',
+      image: '/concejales/MAG. FRANCISCA FRANCO - LIBERAL.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
@@ -415,7 +415,7 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
       partidoCorto: 'ANR',
       partidoColor: '#dd3333',
       partidoWiki: 'https://es.wikipedia.org/wiki/Partido_Colorado_(Paraguay)',
-      image: '/concejales/ABG. ARNALDO BAEZA - COLORADO.jpg ABG.',
+      image: '/concejales/ABG. ARNALDO BAEZA - COLORADO.jpg',
       facebook: 'https://www.facebook.com/',
       instagram: 'https://www.instagram.com/',
       twitter: 'https://twitter.com/',
@@ -652,7 +652,7 @@ export default function GobiernoPage({ defaultTab = 'intendente', onBackToHome }
               <div className="concejales-grid">
                 {filteredConcejales.map((c) => {
                   const isPresidente = c.cargo === 'Presidente';
-                  const isVice = c.cargo === 'Vice Presidenta';
+                  const isVice = c.cargo === 'Vice Presidente' || c.cargo === 'Vice Presidenta';
 
                   return (
                     <article className="concejal-card" key={c.id}>
