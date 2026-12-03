@@ -1477,7 +1477,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', onBackToH
                       style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}
                     >
                       <ExternalLink size={16} />
-                      <span>Abrir en Servidor Oficial luque.gov.py</span>
+                      <span>Fuente Oficial</span>
                     </a>
                     <button
                       className="btn btn-outline-navy"
