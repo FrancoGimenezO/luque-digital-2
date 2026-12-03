@@ -2304,6 +2304,265 @@ button {
   }
 }
 
+/* ==========================================================================
+   PORTAL LOCAL DEL CONSEJO DEL FONACIDE (PERÍODOS 2020–2024 POR CUATRIMESTRE)
+   ========================================================================== */
+.fonacide-portal-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.fonacide-hero-banner {
+  background: linear-gradient(135deg, #071946 0%, #0b2265 65%, #153896 100%);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  border-bottom: 4px solid var(--accent-yellow);
+}
+
+.fonacide-hero-brand {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex: 1 1 480px;
+}
+
+.fonacide-hero-logo-box {
+  background: #ffffff;
+  padding: 0.6rem 0.85rem;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.fonacide-hero-logo-box img {
+  height: 58px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.fonacide-hero-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--accent-yellow);
+  margin-bottom: 0.25rem;
+}
+
+.fonacide-hero-text h2 {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.fonacide-hero-text p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.86);
+  line-height: 1.45;
+}
+
+.fonacide-back-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.45);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.fonacide-back-btn:hover {
+  background: #ffffff;
+  color: var(--primary-blue);
+  border-color: #ffffff;
+}
+
+.fonacide-year-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  background: #f8fafc;
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.fonacide-year-tabs button {
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--radius-full);
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: var(--primary-blue);
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: var(--transition-fast);
+}
+
+.fonacide-year-tabs button:hover {
+  border-color: var(--primary-blue);
+  background: #eff6ff;
+}
+
+.fonacide-year-tabs button.active {
+  background: var(--primary-blue);
+  color: #ffffff;
+  border-color: var(--primary-blue);
+  box-shadow: 0 4px 10px rgba(11, 34, 101, 0.22);
+}
+
+.fonacide-year-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.fonacide-year-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.fonacide-year-heading h3 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary-blue);
+}
+
+.fonacide-year-heading span {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.fonacide-period-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.fonacide-period-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--accent-yellow);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fonacide-period-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.95rem 1.1rem;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--primary-blue);
+}
+
+.fonacide-period-card-head h4 {
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.fonacide-period-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem 0;
+  flex: 1;
+}
+
+.fonacide-period-card li + li {
+  border-top: 1px solid var(--border-light);
+}
+
+.fonacide-doc-btn {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0.72rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  text-align: left;
+  color: #1e293b;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+
+.fonacide-doc-btn:hover {
+  background: var(--accent-yellow-subtle);
+  color: var(--primary-blue);
+  padding-left: 1.2rem;
+}
+
+.fonacide-doc-btn-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  line-height: 1.35;
+}
+
+.fonacide-doc-btn-main svg {
+  color: #b91c1c;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.fonacide-portal-note {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid var(--primary-blue);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+  font-size: 0.86rem;
+  color: #1e3a8a;
+}
+
+.fonacide-portal-note svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 1020px) {
+  .fonacide-period-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .fonacide-period-grid {
+    grid-template-columns: 1fr;
+  }
+  .fonacide-hero-brand {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 
 /* ==========================================================================
    ESTILOS PARA LAS PÁGINAS INTERNAS (CIUDAD, GOBIERNO, TRANSPARENCIA)
