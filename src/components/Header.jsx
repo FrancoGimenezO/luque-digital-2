@@ -461,11 +461,13 @@ export default function Header({ onOpenSearch }) {
               {/* GESTIONES MUNICIPALES ▾ */}
               <li className="nav-item has-dropdown">
                 <a
-                  href="#gestiones"
+                  href="#gestiones-municipales"
                   onClick={(e) => {
                     if (window.innerWidth <= 960) {
                       e.preventDefault();
                       toggleDropdown('gestiones');
+                    } else {
+                      handleNavClick('#gestiones-municipales');
                     }
                   }}
                 >
@@ -490,8 +492,8 @@ export default function Header({ onOpenSearch }) {
                   </li>
                   <li>
                     <a
-                      href="#gestiones"
-                      onClick={() => handleNavClick('#gestiones')}
+                      href="#gestiones-municipales"
+                      onClick={() => handleNavClick('#gestiones-municipales')}
                     >
                       Guía Completa de Trámites
                     </a>

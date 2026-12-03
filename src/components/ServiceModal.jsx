@@ -68,12 +68,11 @@ export default function ServiceModal({ service, onClose }) {
           </button>
           <a
             className="btn btn-primary-dark"
-            href="https://www.luque.gov.py/gestiones-municipales/"
-            target="_blank"
-            rel="noreferrer"
+            href="#gestiones-municipales"
+            onClick={onClose}
           >
-            <span>Ir al trámite oficial</span>
-            <ExternalLink size={15} />
+            <span>Ver guía completa de trámites</span>
+            <ArrowRight size={15} />
           </a>
         </div>
       </div>
