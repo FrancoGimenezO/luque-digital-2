@@ -84,6 +84,7 @@ export default function App() {
         '#resoluciones-municipales',
         '#resoluciones',
         '#fonacide',
+        '#fonacide/plan-obras-priorizadas',
         '#consejo-del-fonacide',
         '#presupuesto-general',
         '#presupuesto',
@@ -246,6 +247,8 @@ export default function App() {
       case '#fonacide':
       case '#consejo-del-fonacide':
         return <TransparenciaPage key={currentHash} defaultTab="fonacide" onBackToHome={navigateToHome} />;
+      case '#fonacide/plan-obras-priorizadas':
+        return <TransparenciaPage key={currentHash} defaultTab="fonacide" defaultFonacideView={true} onBackToHome={navigateToHome} />;
       case '#presupuesto-general':
       case '#presupuesto':
         return <TransparenciaPage key={currentHash} defaultTab="presupuesto" onBackToHome={navigateToHome} />;

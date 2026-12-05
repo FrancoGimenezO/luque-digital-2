@@ -22,52 +22,159 @@ import {
   BookOpen,
   Tag,
   Clock,
+  Info,
+  ArrowLeft,
 } from 'lucide-react';
 
 const fonacideReports = [
   {
     year: '2024',
     periods: [
-      { name: 'Primer cuatrimestre', documents: [
-        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ejecucion-de-Ingreso-Primer-Cuatrimestre.pdf'],
-        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ejecucion-de-Gastos-Primer-Cuatrimestre-1.pdf'],
-        ['Anexo B 01-08 al 30/04/2024', 'https://www.luque.gov.py/wp-content/uploads/2019/09/ANEXO.pdf'],
-      ] },
-      { name: 'Segundo cuatrimestre', documents: [
-        ['Ejecución de ingresos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPI_FONAE_2C.pdf'],
-        ['Ejecución de ingresos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPI_FONACIDE_2C.pdf'],
-        ['Ejecución de gastos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPG_FONAE_2C.pdf'],
-        ['Ejecución de gastos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/EPG_FONACIDE_2C.pdf'],
-        ['Anexo B 01-08 al 31/08/2024', 'https://www.luque.gov.py/wp-content/uploads/2019/09/LUQUE_SEGUNDO_CUATRIMESTRE_2024_B_01_08.pdf'],
-      ] },
-      { name: 'Tercer cuatrimestre', documents: [
-        ['Ejecución de ingresos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPI_FONAE.pdf'],
-        ['Ejecución de ingresos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPI_FONACIDE.pdf'],
-        ['Ejecución de gastos — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPG_FONAE.pdf'],
-        ['Ejecución de gastos — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EPG_FONACIDE.pdf'],
-        ['Anexo B 01-08 al 31/12/2024 — FONAE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/FONAE-LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
-        ['Anexo B 01-08 al 31/12/2024 — FONACIDE', 'https://www.luque.gov.py/wp-content/uploads/2019/09/LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
-      ] },
+      {
+        name: 'Primer Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2024/Ejecucion-de-Ingreso-Primer-Cuatrimestre.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2024/Ejecucion-de-Gastos-Primer-Cuatrimestre-1.pdf'],
+          ['ANEXO B 01-08 al 30/04/2024', '/fonacide/2024/ANEXO.pdf'],
+        ],
+      },
+      {
+        name: 'Segundo Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre – FONAE', '/fonacide/2024/EPI_FONAE_2C.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre – FONACIDE', '/fonacide/2024/EPI_FONACIDE_2C.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre – FONAE', '/fonacide/2024/EPG_FONAE_2C.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre – FONACIDE', '/fonacide/2024/EPG_FONACIDE_2C.pdf'],
+          ['ANEXO B 01-08 al 31/08/2024', '/fonacide/2024/LUQUE_SEGUNDO_CUATRIMESTRE_2024_B_01_08.pdf'],
+        ],
+      },
+      {
+        name: 'Tercer Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre – FONAE', '/fonacide/2024/3C_EPI_FONAE.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre – FONACIDE', '/fonacide/2024/3C_EPI_FONACIDE.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre – FONAE', '/fonacide/2024/3C_EPG_FONAE.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre – FONACIDE', '/fonacide/2024/3C_EPG_FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/12/2024 FONAE', '/fonacide/2024/FONAE-LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
+          ['ANEXO B 01-08 al 31/12/2024 FONACIDE', '/fonacide/2024/LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
+        ],
+      },
     ],
   },
   {
     year: '2023',
     periods: [
-      { name: 'Primer cuatrimestre', documents: [
-        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/1C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
-        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/1C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
-        ['Anexo B 01-08 al 30/04/2023', 'https://www.luque.gov.py/wp-content/uploads/2019/09/FON_LUQUE_PRIMER_CUATRIMESTRE_2023_B_01_08_.pdf'],
-      ] },
-      { name: 'Segundo cuatrimestre', documents: [
-        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/2C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
-        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/2C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
-        ['Anexo B 01-08 al 31/08/2023', 'https://www.luque.gov.py/wp-content/uploads/2019/09/2-FON_LUQUE_SEGUNDO_CUATRIMESTRE_2023_B_01_08_.pdf'],
-      ] },
-      { name: 'Tercer cuatrimestre', documents: [
-        ['Ejecución de ingresos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EJECUCIONES-PRESUPUESTARIAS-DE-INGRESOS-FONACIDE.pdf'],
-        ['Ejecución de gastos', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3C_EJECUCIONES-PRESUPUESTARIAS-DE-GASTOS-FONACIDE.pdf'],
-        ['Anexo B 01-08 al 31/12/2023', 'https://www.luque.gov.py/wp-content/uploads/2019/09/3-FON_LUQUE_TERCER_CUATRIMESTRE_2023_B_01_08_.pdf'],
-      ] },
+      {
+        name: 'Primer Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2023/1C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2023/1C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 30/04/2023', '/fonacide/2023/FON_LUQUE_PRIMER_CUATRIMESTRE_2023_B_01_08_.pdf'],
+        ],
+      },
+      {
+        name: 'Segundo Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2023/2C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre', '/fonacide/2023/2C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/08/2023', '/fonacide/2023/2-FON_LUQUE_SEGUNDO_CUATRIMESTRE_2023_B_01_08_.pdf'],
+        ],
+      },
+      {
+        name: 'Tercer Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/12/2023', '/fonacide/2023/3-FON_LUQUE_TERCER_CUATRIMESTRE_2023_B_01_08_.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    year: '2022',
+    periods: [
+      {
+        name: 'Primer Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2022/INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2022/GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 30/04/2022', '/fonacide/2022/LUQUE_-PRIMER_CUATRIMESTRAL-_2022_B_01_08-FONACIDE.pdf'],
+        ],
+      },
+      {
+        name: 'Segundo Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2022/EJECUCION-DE-INGRESO-SEGUNDO-CUATRIMESTRE-FONACIDE.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre', '/fonacide/2022/EJECUCION-DE-GASTOS-SEGUNDO-CUATRIMESTRE-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/08/2022', '/fonacide/2022/LUQUE_SEGUNDO_CUATRIMESTRE_2022_B_01_08_FONACIDE.pdf'],
+        ],
+      },
+      {
+        name: 'Tercer Cuatrimestre',
+        documents: [
+          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2022/3C_EJECUCION-DE-GASTO-CUATRIMESTRAL-FONACIDE.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2022/3C_EJECUCION-DE-INGRESO-CUATRIMESTRAL-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/12/2022', '/fonacide/2022/LUQUE_TERCER_CUATRIMESTRE_B_01_08.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    year: '2021',
+    periods: [
+      {
+        name: 'Primer Cuatrimestre',
+        documents: [
+          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE-FIRMAR-1erCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE-FIRMAR-1erCuatrimestre.pdf'],
+          ['Anexo B-01-08 al 30/04/2021', '/fonacide/2021/2-ANEXO-B-01-08-FONACIDE.pdf'],
+        ],
+      },
+      {
+        name: 'Segundo Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Gastos Segundo Cuatrimestre', '/fonacide/2021/EGRESOS-FONACIDE_2doCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE_2doCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/08/2021', '/fonacide/2021/ANEXO-B-01-08-SegundoCuatrimestre.pdf'],
+        ],
+      },
+      {
+        name: 'Tercer Cuatrimestre',
+        documents: [
+          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2021/GASTOS-FONACIDE_TercerCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE_TercerCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/12/2021', '/fonacide/2021/ANEXO-B0108-TercerCuatrimestre.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    year: '2020',
+    periods: [
+      {
+        name: 'Primer Cuatrimestre',
+        documents: [
+          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2020/Egresos-Fonacide_PrimerCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2020/Ingresos-Fonacide_PrimerCuatrimestre.pdf'],
+          ['Anexo B-01-08 al 30/04/2020', '/fonacide/2020/ANEXO-B-01-08-FONACIDE_PrimerCuatrimestre.pdf'],
+        ],
+      },
+      {
+        name: 'Segundo Cuatrimestre',
+        documents: [
+          ['Ejecuciones de Gastos Segundo Cuatrimestre', '/fonacide/2020/EJECUCION-DE-GASTOS-FONACIDE_SegundoCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2020/EJECUCION-DE-INGRESOS-FONACIDE_SegundoCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/08/2020', '/fonacide/2020/ANEXO-B-01-08-FONACIDE_SegundoCuatrimestre.pdf'],
+        ],
+      },
+      {
+        name: 'Tercer Cuatrimestre',
+        documents: [
+          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2020/GASTOS-FONACIDE-1_TercerCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2020/INGRESOS-FONACIDE-1_TercerCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/12/2020', '/fonacide/2020/formulario-anexo-b-01-08-FONACIDE-WEB_TercerCuatrimestre.pdf'],
+        ],
+      },
     ],
   },
 ];
@@ -76,6 +183,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
   const [activeTab, setActiveTab] = useState(defaultTab);
   const [showFonacidePortal, setShowFonacidePortal] = useState(defaultFonacideView);
   const [fonacideYear, setFonacideYear] = useState('2024');
+  const [selectedFonacideDoc, setSelectedFonacideDoc] = useState(null);
 
   useEffect(() => {
     setActiveTab(defaultTab);
@@ -1602,7 +1710,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                       className="btn-download-doc"
                       onClick={openFonacidePortal}
                     >
-                      <Eye size={14} /> Ver en Portal Oficial
+                      <Eye size={14} /> Ver Rendición de Cuentas
                     </button>
                   </div>
                 </div>
@@ -1611,21 +1719,44 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
 
             {activeTab === 'fonacide' && showFonacidePortal && (
               <div className="trans-panel fonacide-portal-panel">
-                <div className="fonacide-portal-heading">
-                  <div>
-                    <span className="eyebrow-accent">RENDICIÓN DE CUENTAS</span>
-                    <h2>Consejo del FONACIDE</h2>
-                    <p>Informes de ejecución presupuestaria y anexos de los fondos destinados a la educación pública de Luque.</p>
+                <div className="fonacide-hero-banner">
+                  <div className="fonacide-hero-brand">
+                    <div className="fonacide-hero-logo-box">
+                      <img src="/fonacide/FONACIDE.png" alt="Consejo del FONACIDE Luque" />
+                    </div>
+                    <div className="fonacide-hero-text">
+                      <span className="fonacide-hero-eyebrow">CONSEJO DEL FONACIDE · RENDICIÓN DE CUENTAS</span>
+                      <h2>Plan de Obras Priorizadas en Escuelas Públicas</h2>
+                      <p>
+                        Informes cuatrimestrales de ejecución de ingresos, ejecución de gastos y Anexos B 01-08
+                        disponibles directamente dentro de nuestro portal municipal (Períodos 2020–2024).
+                      </p>
+                    </div>
                   </div>
-                  <button type="button" className="btn btn-outline-navy" onClick={() => {
-                    setShowFonacidePortal(false);
-                    window.location.hash = '#fonacide';
-                  }}>
-                    Volver a FONACIDE
+                  <button
+                    type="button"
+                    className="btn btn-outline-navy fonacide-back-btn"
+                    onClick={() => {
+                      setShowFonacidePortal(false);
+                      setSelectedFonacideDoc(null);
+                      window.location.hash = '#fonacide';
+                    }}
+                  >
+                    <ArrowLeft size={15} />
+                    <span>Volver a FONACIDE</span>
                   </button>
                 </div>
 
                 <div className="fonacide-year-tabs" role="tablist" aria-label="Seleccionar período de FONACIDE">
+                  <button
+                    type="button"
+                    className={fonacideYear === 'Todos' ? 'active' : ''}
+                    onClick={() => setFonacideYear('Todos')}
+                    role="tab"
+                    aria-selected={fonacideYear === 'Todos'}
+                  >
+                    Todos los Períodos
+                  </button>
                   {fonacideReports.map(({ year }) => (
                     <button
                       type="button"
@@ -1640,34 +1771,145 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                   ))}
                 </div>
 
-                {fonacideReports.filter(({ year }) => year === fonacideYear).map(({ year, periods }) => (
-                  <div className="fonacide-period-grid" key={year}>
-                    {periods.map((period) => (
-                      <article className="fonacide-period-card" key={period.name}>
-                        <div className="fonacide-period-card-head">
-                          <Calendar size={18} />
-                          <h3>{period.name}</h3>
-                        </div>
-                        <ul>
-                          {period.documents.map(([title, url]) => (
-                            <li key={url}>
-                              <a href={url} target="_blank" rel="noopener noreferrer">
-                                <FileText size={16} />
-                                <span>{title}</span>
-                                <ExternalLink size={14} />
-                              </a>
-                            </li>
-                          ))}
-                        </ul>
-                      </article>
-                    ))}
-                  </div>
-                ))}
+                {fonacideReports
+                  .filter(({ year }) => fonacideYear === 'Todos' || year === fonacideYear)
+                  .map(({ year, periods }) => (
+                    <div className="fonacide-year-section" key={year}>
+                      <div className="fonacide-year-heading">
+                        <h3>Período {year}</h3>
+                        <span>3 Cuatrimestres · Documentación PDF Oficial</span>
+                      </div>
+                      <div className="fonacide-period-grid">
+                        {periods.map((period) => (
+                          <article className="fonacide-period-card" key={period.name}>
+                            <div className="fonacide-period-card-head">
+                              <Calendar size={18} />
+                              <h4>{period.name}</h4>
+                            </div>
+                            <ul>
+                              {period.documents.map(([title, url], idx) => (
+                                <li key={`${year}-${period.name}-${idx}`}>
+                                  <button
+                                    type="button"
+                                    className="fonacide-doc-btn"
+                                    onClick={() =>
+                                      setSelectedFonacideDoc({
+                                        year,
+                                        periodName: period.name,
+                                        title,
+                                        url,
+                                      })
+                                    }
+                                  >
+                                    <span className="fonacide-doc-btn-main">
+                                      <FileText size={16} />
+                                      <span>{title}</span>
+                                    </span>
+                                    <span className="gestion-pdf-tag">PDF</span>
+                                  </button>
+                                </li>
+                              ))}
+                            </ul>
+                          </article>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
 
                 <div className="fonacide-portal-note">
                   <Info size={18} />
-                  <p>Los informes se presentan por cuatrimestre conforme a la rendición de cuentas publicada por el Consejo del FONACIDE.</p>
+                  <p>
+                    Todos los documentos del Consejo del FONACIDE están alojados localmente dentro de este portal para consulta
+                    directa en línea y descarga sin redireccionar a enlaces externos.
+                  </p>
                 </div>
+
+                {/* MODAL LOCAL DE VISUALIZACIÓN PDF FONACIDE */}
+                {selectedFonacideDoc && (
+                  <div
+                    className="resolucion-modal-backdrop"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="fonacide-pdf-modal-title"
+                    onClick={(e) => {
+                      if (e.target === e.currentTarget) setSelectedFonacideDoc(null);
+                    }}
+                  >
+                    <div className="resolucion-modal-container gestion-detail-modal">
+                      <div className="resolucion-modal-header">
+                        <div>
+                          <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
+                            <span style={{ background: '#f5a623', color: '#0b2265', fontWeight: '800', fontSize: '0.74rem', padding: '3px 9px', borderRadius: '4px', textTransform: 'uppercase' }}>
+                              Período {selectedFonacideDoc.year}
+                            </span>
+                            <span style={{ background: 'rgba(255,255,255,0.18)', color: '#ffffff', fontSize: '0.74rem', padding: '3px 9px', borderRadius: '4px', fontWeight: '600' }}>
+                              {selectedFonacideDoc.periodName}
+                            </span>
+                          </div>
+                          <h3 id="fonacide-pdf-modal-title">{selectedFonacideDoc.title}</h3>
+                        </div>
+                        <button
+                          type="button"
+                          className="resolucion-modal-close"
+                          onClick={() => setSelectedFonacideDoc(null)}
+                          aria-label="Cerrar visor PDF"
+                        >
+                          <X size={20} />
+                        </button>
+                      </div>
+
+                      <div className="resolucion-modal-body">
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.85rem' }}>
+                          <span style={{ fontSize: '0.86rem', color: '#475569', fontWeight: 600 }}>
+                            Rendición de Cuentas del Consejo del FONACIDE — Municipalidad de Luque
+                          </span>
+                          <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+                            <a
+                              href={selectedFonacideDoc.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn-source-doc"
+                            >
+                              <Eye size={14} />
+                              <span>Abrir PDF en pestaña</span>
+                            </a>
+                            <a
+                              href={selectedFonacideDoc.url}
+                              download
+                              className="btn-download-doc"
+                            >
+                              <Download size={14} />
+                              <span>Descargar PDF</span>
+                            </a>
+                          </div>
+                        </div>
+
+                        <div className="gestion-pdf-viewer-frame">
+                          <iframe
+                            src={selectedFonacideDoc.url}
+                            title={`${selectedFonacideDoc.title} (${selectedFonacideDoc.year})`}
+                            style={{ width: '100%', height: '500px', border: 0, display: 'block' }}
+                          />
+                        </div>
+                      </div>
+
+                      <div className="modal-footer" style={{ padding: '1rem 1.5rem', background: '#f8fafc', borderTop: '1px solid #e2e8f0', marginTop: 0 }}>
+                        <button
+                          type="button"
+                          className="btn btn-outline-dark"
+                          onClick={() => setSelectedFonacideDoc(null)}
+                        >
+                          <ArrowLeft size={15} />
+                          <span>Volver a Períodos FONACIDE</span>
+                        </button>
+                        <a href={selectedFonacideDoc.url} download className="btn btn-navy">
+                          <Download size={15} />
+                          <span>Descargar PDF Oficial</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                )}
               </div>
             )}
 
