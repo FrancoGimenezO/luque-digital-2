@@ -6148,6 +6148,65 @@ button {
   margin-top: 1rem;
 }
 
+.ley5189-documents-heading {
+  display: block;
+}
+
+.ley5189-documents-heading .ley5189-incisos-lead {
+  max-width: none;
+  margin-top: 0.55rem;
+  text-align: left;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.ley5189-subgroups {
+  display: grid;
+  gap: 1.15rem;
+  padding: 0 1rem 1rem;
+}
+
+.ley5189-subgroup-title {
+  margin: 0 0 0.65rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--primary-blue);
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.ley5189-subgroups .ley5282-document-list {
+  padding: 0;
+}
+
+.ley5189-document-list-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.ley5189-document-disabled,
+.ley5189-document-disabled:hover {
+  background: var(--bg-light);
+  color: var(--text-muted);
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+.ley5189-empty-note {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+@media (max-width: 900px) {
+  .ley5189-document-list-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 640px) {
   .ley5282-documents {
     padding: 1.2rem;

@@ -278,6 +278,7 @@ const nominaSalarialPeriods = [
           ['Ley 5189/14 Agosto 2026', './ley-5189/2026/PLANILLA-MES-DE-AGOSTO-2026-PRENSA-1.pdf'],
           ['Ley 5189/14 Septiembre', './ley-5189/2026/PLANILLA-MES-DE-SEPTIEMBRE-2026-PRENSA.pdf'],
           ['Ley 5189/14 Octubre', './ley-5189/2026/PLANILLA-MES-DE-OCTUBRE-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Noviembre', './ley-5189/2026/PLANILLA-MES-DE-NOVIEMBRE-2026-PRENSA.pdf'],
         ],
       },
     ],
@@ -372,6 +373,157 @@ const nominaSalarialPeriods = [
   },
 ];
 
+const ley5189Incisos = [
+  {
+    id: 'a',
+    title: 'a) Estructura orgánica y funciones de cada una de las dependencias',
+    documents: [
+      ['- Manual de funciones y organigrama [ Ver PDF ]', './ley-5282/MANUAL-DE-FUNCIONES.pdf'],
+    ],
+  },
+  {
+    id: 'b',
+    title: 'b) Dirección y teléfono de la entidad y de todas las dependencias que la conforman',
+    documents: [],
+  },
+  {
+    id: 'c',
+    title: 'c) Nómina completa de los funcionarios permanentes, contratados y de elección popular, incluyendo número de cédula de identidad, año de ingreso, salarios.',
+    documents: [
+      ['Ley 5189/14 Enero 2026', './ley-5189/2026/PLANILLA-MES-DE-ENERO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Febrero 2026', './ley-5189/2026/PLANILLA-MES-DE-FEBRERO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Marzo 2026', './ley-5189/2026/PLANILLA-MES-DE-MARZO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Abril 2026', './ley-5189/2026/PLANILLA-MES-DE-ABRIL-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Mayo 2026', './ley-5189/2026/PLANILLA-MES-DE-MAYO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Junio 2026', './ley-5189/2026/PLANILLA-MES-DE-JUNIO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Julio 2026', './ley-5189/2026/PLANILLA-MES-DE-JULIO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Agosto 2026', './ley-5189/2026/PLANILLA-MES-DE-AGOSTO-2026-PRENSA-1.pdf'],
+      ['Ley 5189/14 Septiembre', './ley-5189/2026/PLANILLA-MES-DE-SEPTIEMBRE-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Octubre', './ley-5189/2026/PLANILLA-MES-DE-OCTUBRE-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Noviembre', './ley-5189/2026/PLANILLA-MES-DE-NOVIEMBRE-2026-PRENSA.pdf'],
+    ],
+  },
+  {
+    id: 'd',
+    title: 'd) Presupuesto de ingresos, gastos asignados y anexo personal para cada ejercicio fiscal con su ejecución mensual',
+    subgroups: [
+      {
+        title: 'AÑO 2025',
+        documents: [
+          ['- EPG ENERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250131_EPG.pdf'],
+          ['- EPI ENERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250131_EPI.pdf'],
+          ['- EPG FEBRERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250228_EPG.pdf'],
+          ['- EPI FEBRERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250228_EPI.pdf'],
+          ['- EPG MARZO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250331_EPG.pdf'],
+          ['- EPI MARZO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250331_EPI.pdf'],
+          ['- EPG ABRIL 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250430_EPG.pdf'],
+          ['- EPI ABRIL 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250430_EPI.pdf'],
+          ['- EPG MAYO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250531_EPG.pdf'],
+          ['- EPI MAYO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250531_EPI.pdf'],
+          ['- EPG JUNIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250630_EPG.pdf'],
+          ['- EPI JUNIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250630_EPI.pdf'],
+          ['- EPG JULIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250731_EPG.pdf'],
+          ['- EPI JULIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250731_EPI.pdf'],
+          ['- EPG AGOSTO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250831_EPG.pdf'],
+          ['- EPI AGOSTO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250831_EPI.pdf'],
+          ['- EPG SETIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250930_EPG.pdf'],
+          ['- EPI SETIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250930_EPI.pdf'],
+          ['- EPG OCTUBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPG_20251031.pdf'],
+          ['- EPI OCTUBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPI_20251031.pdf'],
+          ['- EPG NOVIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPG_20251130.pdf'],
+          ['- EPI NOVIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPI_20251130.pdf'],
+          ['- EPG DICIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPG_20251231.pdf'],
+          ['- EPI DICIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPI_20251231.pdf'],
+        ],
+      },
+      {
+        title: 'AÑO 2026',
+        documents: [
+          ['- EPG ENERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260131.pdf'],
+          ['- EPI ENERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260131_EPI.pdf'],
+          ['- EPG FEBRERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260228.pdf'],
+          ['- EPI FEBRERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260228_EPI.pdf'],
+          ['- EPG MARZO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260331.pdf'],
+          ['- EPI MARZO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260331_EPI.pdf'],
+          ['- EPG ABRIL 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260430.pdf'],
+          ['- EPI ABRIL 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260430_EPI.pdf'],
+          ['- EPG MAYO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260531-1.pdf'],
+          ['- EPI MAYO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260531.pdf'],
+          ['- EPG JUNIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260630-1.pdf'],
+          ['- EPI JUNIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260630.pdf'],
+          ['- EPG JULIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260731-1.pdf'],
+          ['- EPI JULIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260731.pdf'],
+          ['- EPG AGOSTO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260831.pdf'],
+          ['- EPI AGOSTO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260831.pdf'],
+          ['- EPG SEPTIEMBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260930.pdf'],
+          ['- EPI SETIEMBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260930.pdf'],
+          ['- EPG OCTUBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20261031.pdf'],
+          ['- EPI OCTUBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20261031.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: 'e',
+    title: 'e) Detalles de viajes nacionales e internacionales, que sean financiados con fondo públicos, incluyendo beneficiarios, destino objetivos del viaje',
+    subgroups: [
+      {
+        title: 'AÑO 2024',
+        columns: 4,
+        documents: Array.from({ length: 12 }, (_, index) => [
+          `- Rendición ${index + 1} [ Ver PDF ]`,
+          `./ley-5282/Rendicion-Mensual-${index + 1}_2024.pdf`,
+        ]),
+      },
+      {
+        title: 'AÑO 2025',
+        columns: 4,
+        documents: [
+          ['- Rendición 1 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-1.pdf'],
+          ['- Rendición 2 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-2.pdf'],
+          ['- Rendición 3 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-3-2025.pdf'],
+          ['- Rendición 4 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-4-2025.pdf'],
+          ...Array.from({ length: 8 }, (_, index) => [
+            `- Rendición ${index + 5} [ Ver PDF ]`,
+            `./ley-5282/Rendicion-Mensual-${index + 5}-1.pdf`,
+          ]),
+        ],
+      },
+      {
+        title: 'AÑO 2026',
+        columns: 4,
+        documents: Array.from({ length: 10 }, (_, index) => [
+          `- Rendición ${index + 1} [ Ver PDF ]`,
+          `./ley-5282/Rendicion-Mensual-${index + 1}${index < 2 ? '-1' : ''}.pdf`,
+        ]),
+      },
+    ],
+  },
+  {
+    id: 'f',
+    title: 'f) Inventario de bienes muebles, inmuebles y vehículos con que cuenta la institución',
+    documents: [
+      ['- 2024 INVENTARIO DE BIENES DE USO FC 03', null],
+      ['-2025 FC 03 INVENTARIO DE BIENES DE USO', './ley-5189/inventario/FC-03-INVENTARIO-DE-BIENES-DE-USO_optimize.pdf'],
+    ],
+  },
+  {
+    id: 'g',
+    title: 'g) Listado completo de funcionarios comisionados a prestar servicios en otras instituciones, periodo de comisión y entidad de destino',
+    documents: [],
+  },
+  {
+    id: 'h',
+    title: 'h) Listado completo de funcionarios comisionados de otras instituciones, fecha de inicio y finalización de la comisión , entidad de origen y funciones que desempeñan.',
+    documents: [],
+  },
+  {
+    id: 'i',
+    title: 'i) Cualquier otra información que la entidad considere necesaria para dar a conocer',
+    documents: [],
+  },
+];
+
 const patipDocuments = [
   { title: 'Nota a la Contraloría General de la República', url: './patip/1-NOTA-CGR.pdf' },
   { title: 'Nota a la Contraloría General de la República 2026', url: './patip/NOTA-UTA-02-REMISION-A-CONTRALORIA-P-CATRIMESTRES.pdf' },
@@ -435,6 +587,7 @@ export default function TransparenciaPage({
   const [showNominaPortal, setShowNominaPortal] = useState(defaultNominaView);
   const [nominaPeriodFilter, setNominaPeriodFilter] = useState('Todos');
   const [selectedNominaDoc, setSelectedNominaDoc] = useState(null);
+  const [selectedLey5189Doc, setSelectedLey5189Doc] = useState(null);
   const [selectedLey5282Doc, setSelectedLey5282Doc] = useState(null);
   const [showMecipPortal, setShowMecipPortal] = useState(defaultMecipView);
 
@@ -2401,6 +2554,161 @@ export default function TransparenciaPage({
                     <ExternalLink size={15} /> Portal Unificado de Datos Abiertos
                   </a>
                 </div>
+
+                <section className="ley5282-documents" aria-labelledby="ley5189-incisos-title">
+                  <div className="ley5282-documents-heading ley5189-documents-heading">
+                    <div>
+                      <span className="eyebrow-accent">DOCUMENTACIÓN LOCAL · ARTÍCULOS E INCISOS</span>
+                      <h3 id="ley5189-incisos-title">Información Pública Obligatoria — Ley 5189/2014</h3>
+                      <p className="ley5189-incisos-lead">
+                        Que establece la obligatoriedad de la provisión de informaciones en el uso de los recursos
+                        públicos sobre remuneraciones y otras retribuciones asignadas al servidor público de la
+                        República del Paraguay.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="ley5282-documents-groups">
+                    {ley5189Incisos.map((inciso) => {
+                      const docCount = inciso.subgroups
+                        ? inciso.subgroups.reduce((acc, sg) => acc + sg.documents.length, 0)
+                        : (inciso.documents?.length || 0);
+
+                      return (
+                        <details key={inciso.id} className="ley5282-document-group">
+                          <summary>
+                            <span>{inciso.title}</span>
+                            <small>
+                              {docCount > 0
+                                ? `${docCount} documento${docCount !== 1 ? 's' : ''}`
+                                : 'Sin archivos cargados'}
+                            </small>
+                          </summary>
+
+                          {inciso.subgroups ? (
+                            <div className="ley5189-subgroups">
+                              {inciso.subgroups.map((subgroup) => (
+                                <div key={`${inciso.id}-${subgroup.title}`} className="ley5189-subgroup">
+                                  <h4 className="ley5189-subgroup-title">{subgroup.title}</h4>
+                                  <div
+                                    className={`ley5282-document-list${subgroup.columns === 4 ? ' ley5189-document-list-4' : ''}`}
+                                  >
+                                    {subgroup.documents.map(([title, url]) => (
+                                      <button
+                                        key={`${inciso.id}-${subgroup.title}-${title}`}
+                                        type="button"
+                                        className="ley5282-document-button"
+                                        onClick={() =>
+                                          setSelectedLey5189Doc({
+                                            title,
+                                            url,
+                                            group: `${inciso.title} · ${subgroup.title}`,
+                                          })
+                                        }
+                                      >
+                                        <FileText size={18} aria-hidden="true" />
+                                        <span>{title}</span>
+                                        <Eye size={17} aria-hidden="true" />
+                                      </button>
+                                    ))}
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
+                          ) : inciso.documents && inciso.documents.length > 0 ? (
+                            <div className="ley5282-document-list">
+                              {inciso.documents.map(([title, url]) =>
+                                url ? (
+                                  <button
+                                    key={`${inciso.id}-${title}`}
+                                    type="button"
+                                    className="ley5282-document-button"
+                                    onClick={() =>
+                                      setSelectedLey5189Doc({
+                                        title,
+                                        url,
+                                        group: inciso.title,
+                                      })
+                                    }
+                                  >
+                                    <FileText size={18} aria-hidden="true" />
+                                    <span>{title}</span>
+                                    <Eye size={17} aria-hidden="true" />
+                                  </button>
+                                ) : (
+                                  <button
+                                    key={`${inciso.id}-${title}`}
+                                    type="button"
+                                    className="ley5282-document-button ley5189-document-disabled"
+                                    disabled
+                                    title="Documento aún no publicado en origen"
+                                  >
+                                    <FileText size={18} aria-hidden="true" />
+                                    <span>{title}</span>
+                                  </button>
+                                ),
+                              )}
+                            </div>
+                          ) : (
+                            <p className="ley5189-empty-note">
+                              Sin documentos cargados en este inciso.
+                            </p>
+                          )}
+                        </details>
+                      );
+                    })}
+                  </div>
+                </section>
+
+                {selectedLey5189Doc && (
+                  <div
+                    className="resolucion-modal-backdrop"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="ley5189-pdf-modal-title"
+                    onClick={(event) => {
+                      if (event.target === event.currentTarget) setSelectedLey5189Doc(null);
+                    }}
+                  >
+                    <div className="resolucion-modal-container gestion-detail-modal">
+                      <div className="resolucion-modal-header">
+                        <div>
+                          <span className="document-category-badge">{selectedLey5189Doc.group}</span>
+                          <h3 id="ley5189-pdf-modal-title">{selectedLey5189Doc.title}</h3>
+                        </div>
+                        <button
+                          type="button"
+                          className="resolucion-modal-close"
+                          onClick={() => setSelectedLey5189Doc(null)}
+                          aria-label="Cerrar visor PDF"
+                        >
+                          <X size={20} />
+                        </button>
+                      </div>
+                      <div className="gestion-pdf-viewer-frame">
+                        <iframe
+                          src={selectedLey5189Doc.url}
+                          title={selectedLey5189Doc.title}
+                          style={{ width: '100%', height: '500px', border: 0, display: 'block' }}
+                        />
+                      </div>
+                      <div className="ley5282-modal-actions">
+                        <button
+                          type="button"
+                          className="btn btn-outline-dark"
+                          onClick={() => setSelectedLey5189Doc(null)}
+                        >
+                          <ArrowLeft size={15} />
+                          <span>Volver al listado</span>
+                        </button>
+                        <a href={selectedLey5189Doc.url} download className="btn btn-navy">
+                          <Download size={15} />
+                          <span>Descargar PDF</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                )}
               </div>
             )}
 
