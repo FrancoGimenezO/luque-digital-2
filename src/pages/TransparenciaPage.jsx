@@ -179,6 +179,203 @@ const ley5282DocumentGroups = [
   },
 ];
 
+const presupuestoDocumentGroups = [
+  {
+    id: '2026',
+    title: 'PERIODO 2026',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2026 Primer Cuatrimestre', './presupuesto/2026/1C_EPI-COMPLETO.pdf'],
+          ['Gastos 2026 Primer Cuatrimestre', './presupuesto/2026/1C_EPG-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2026 Segundo Cuatrimestre', './presupuesto/2026/2C-EPI_COMPLETO.pdf'],
+          ['Gastos 2026 Segundo Cuatrimestre', './presupuesto/2026/2C-EPG_COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'PRESUPUESTO GENERAL',
+        documents: [
+          ['Presupuesto General 2026', './presupuesto/2026/Presupuesto-2026.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2025',
+    title: 'PERIODO 2025',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2025 Primer Cuatrimestre', './presupuesto/2025/1C_EPI_COMPLETO.pdf'],
+          ['Gastos 2025 Primer Cuatrimestre', './presupuesto/2025/1C_EPG_COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2025 Segundo Cuatrimestre', './presupuesto/2025/2C-2025_EPI_-COMPLETO.pdf'],
+          ['Gastos 2025 Segundo Cuatrimestre', './presupuesto/2025/2C-2025_EPG_COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2025 Tercer Cuatrimestre', './presupuesto/2025/3C_EPI-COMPLETO.pdf'],
+          ['Gastos 2025 Tercer Cuatrimestre', './presupuesto/2025/3C_EPG-COMPLETO.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2024',
+    title: 'PERIODO 2024',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2024 Primer Cuatrimestre', './presupuesto/2024/Ejecucion-de-Ingresos-Primer-Cuatrimestre.pdf'],
+          ['Gastos 2024 Primer Cuatrimestre', './presupuesto/2024/Ejecucion-de-Gastos-Primer-Cuatrimestre.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2024 Segundo Cuatrimestre', './presupuesto/2024/EPI_COMPLETO_2C.pdf'],
+          ['Gastos 2024 Segundo Cuatrimestre', './presupuesto/2024/EPG_COMPLETO_2C.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRISMESTRE',
+        documents: [
+          ['Ingresos 2024 Tercer Cuatrimestre', './presupuesto/2024/3C_EPI_COMPLETO_.pdf'],
+          ['Gastos 2024 Tercer Cuatrimestre', './presupuesto/2024/3C_EPG_COMPLETO_.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2023',
+    title: 'PERIODO 2023',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2023 Primer Cuatrimestre', './presupuesto/2023/1C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-COMPLETO.pdf'],
+          ['Gastos 2023 Primer Cuatrimestre', './presupuesto/2023/1C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2023 Segundo Cuatrimestre', './presupuesto/2023/2C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-COMPLETO.pdf'],
+          ['Gastos 2023 Segundo Cuatrimestre', './presupuesto/2023/2C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2023 Tercer Cuatrimestre', './presupuesto/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-INGRESOS-COMPLETO.pdf'],
+          ['Gastos 2023 Tercer Cuatrimestre', './presupuesto/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-GASTOS-COMPLETO.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2022',
+    title: 'PERIODO 2022',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2022 Primer Cuatrimestre', './presupuesto/2022/1C_EJECUCION-DE-INGRESO-CUATRIMESTRAL-COMPLETO.pdf'],
+          ['Gastos 2022 Primer Cuatrimestre', './presupuesto/2022/1C_EJECUCION-DE-GASTO-CUATRIMESTRAL-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2022 Segundo Cuatrimestre', './presupuesto/2022/2C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO.pdf'],
+          ['Gastos 2022 Segundo Cuatrimestre', './presupuesto/2022/2C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2022 Tercer Cuatrimestre', './presupuesto/2022/3C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO.pdf'],
+          ['Gastos 2022 Tercer Cuatrimestre', './presupuesto/2022/3C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2021',
+    title: 'PERIODO 2021',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2021 Primer Cuatrimestre', './presupuesto/2021/1C_EJECUCION-DE-INGRESO-CUATRIMESTRAL-COMPLETO-1.pdf'],
+          ['Gastos 2021 Primer Cuatrimestre', './presupuesto/2021/1C_EJECUCION-DE-GASTO-CUATRIMESTRAL-COMPLETO-1.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2021 Segundo Cuatrimestre', './presupuesto/2021/2C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO-1.pdf'],
+          ['Gastos 2021 Segundo Cuatrimestre', './presupuesto/2021/2C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO-1.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2021 Tercer Cuatrimestre', './presupuesto/2021/3C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO-1.pdf'],
+          ['Gastos 2021 Tercer Cuatrimestre', './presupuesto/2021/3C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO-1.pdf'],
+        ],
+      },
+      {
+        title: 'PRESUPUESTO GENERAL',
+        documents: [
+          ['Presupuesto General 2021', './presupuesto/2021/presupuesto-gral.-2021_optimize.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2020',
+    title: 'PERIODO 2020',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2020 Primer Cuatrimestre', './presupuesto/2020/Ingresos2020-Primer-Cuatrimestre.pdf'],
+          ['Gastos 2020 Primer Cuatrimestre', './presupuesto/2020/Gastos-2020-Primer-Cuatrimestre.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2020 Segundo Cuatrimestre', './presupuesto/2020/Ingresos-2020-Segundo-Cuatrimestre.pdf'],
+          ['Gastos 2020 Segundo Cuatrimestre', './presupuesto/2020/Gastos-2020-Segundo-Cuatrimestre.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2020 Tercer Cuatrimestre', './presupuesto/2020/Ingresos-2020-Tercer-Cuatrimestre.pdf'],
+          ['Gastos 2020 Tercer Cuatrimestre', './presupuesto/2020/Gastos-2020-Tercer-Cuatrimestre.pdf'],
+        ],
+      },
+    ],
+  },
+];
+
 const emptyComplaintForm = {
   nombre: '',
   cedula: '',
@@ -2669,6 +2866,16 @@ export default function TransparenciaPage({
                     <span>Descargar Balance General y Cuadro de Ejecución Anual (PDF)</span>
                   </a>
                 </div>
+
+                {renderIncisosSection({
+                  titleId: 'presupuesto-documents-title',
+                  eyebrow: 'DOCUMENTACIÓN LOCAL · INFORME DE INGRESOS Y GASTOS',
+                  heading: 'PRESUPUESTO GENERAL',
+                  lead: 'Informes cuatrimestrales de ingresos y gastos y presupuestos generales disponibles localmente por período (2020–2026), sin redirecciones externas.',
+                  items: presupuestoDocumentGroups,
+                })}
+
+                {renderLocalPdfModal('presupuesto-pdf-modal-title')}
               </div>
             )}
 
