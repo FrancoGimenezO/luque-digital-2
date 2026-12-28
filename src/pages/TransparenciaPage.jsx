@@ -2857,39 +2857,38 @@ export default function TransparenciaPage({
                         <h3>{period}</h3>
                         <span>{subtitle}</span>
                       </div>
-                      <div className="nomina-period-grid">
+                      <div className="ley5282-documents-groups">
                         {columns.map((col) => (
-                          <article className="fonacide-period-card" key={col.name}>
-                            <div className="fonacide-period-card-head">
-                              <Calendar size={18} />
-                              <h4>{col.name}</h4>
-                            </div>
-                            <ul>
+                          <details className="ley5282-document-group" key={col.name}>
+                            <summary>
+                              <span>{col.name}</span>
+                              <small>
+                                {col.documents.length} documento{col.documents.length !== 1 ? 's' : ''}
+                              </small>
+                            </summary>
+                            <div className="ley5282-document-list">
                               {col.documents.map(([title, url], idx) => (
-                                <li key={`${period}-${col.year}-${idx}`}>
-                                  <button
-                                    type="button"
-                                    className="fonacide-doc-btn"
-                                    onClick={() =>
-                                      setSelectedNominaDoc({
-                                        period,
-                                        year: col.year,
-                                        columnName: col.name,
-                                        title,
-                                        url,
-                                      })
-                                    }
-                                  >
-                                    <span className="fonacide-doc-btn-main">
-                                      <FileText size={16} />
-                                      <span>{title}</span>
-                                    </span>
-                                    <span className="gestion-pdf-tag">PDF</span>
-                                  </button>
-                                </li>
+                                <button
+                                  key={`${period}-${col.year}-${idx}`}
+                                  type="button"
+                                  className="ley5282-document-button"
+                                  onClick={() =>
+                                    setSelectedNominaDoc({
+                                      period,
+                                      year: col.year,
+                                      columnName: col.name,
+                                      title,
+                                      url,
+                                    })
+                                  }
+                                >
+                                  <FileText size={18} aria-hidden="true" />
+                                  <span>{title}</span>
+                                  <Eye size={17} aria-hidden="true" />
+                                </button>
                               ))}
-                            </ul>
-                          </article>
+                            </div>
+                          </details>
                         ))}
                       </div>
                     </div>
