@@ -1727,17 +1727,30 @@ export default function TransparenciaPage({
           {/* CONTENIDO SEGÚN PESTAÑA */}
           <div className="trans-content-area">
             {/* 1. DENUNCIAS O CONSULTAS
-                El formulario web se retiró porque no enviaba los datos a ningún lado.
-                Volver a agregarlo solo cuando tenga un destino real. */}
+                Los formularios en línea son los del sitio anterior (WordPress), en anterior.luque.gov.py. */}
             {activeTab === 'denuncias' && (
               <div className="trans-panel">
                 <div className="section-header-compact">
                   <span className="eyebrow-accent">CANAL CIUDADANO DIRECTO</span>
                   <h2>Denuncias, Reclamos y Consultas</h2>
-                  <p>El formulario en línea todavía no está habilitado. Por ahora, comunicate por estos medios:</p>
+                  <p>Elegí el medio que te resulte más cómodo para comunicarte con la Municipalidad:</p>
                 </div>
 
                 <div className="contact-boxes-grid">
+                  <a
+                    href="https://anterior.luque.gov.py/formulario-transparencia/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-box contact-box-link"
+                  >
+                    <div className="contact-box-icon"><FileText size={22} /></div>
+                    <div className="contact-box-content">
+                      <b>Formulario en línea</b>
+                      <small>Denuncias o consultas a la Municipalidad</small>
+                      <span className="contact-link-action">Abrir formulario ↗</span>
+                    </div>
+                  </a>
+
                   <a href="tel:+59521642215" className="contact-box contact-box-link">
                     <div className="contact-box-icon"><Phone size={22} /></div>
                     <div className="contact-box-content">
@@ -1771,7 +1784,7 @@ export default function TransparenciaPage({
                   </a>
 
                   <a
-                    href="https://www.luque.gov.py/denuncia-codeni/"
+                    href="https://anterior.luque.gov.py/denuncia-codeni/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="contact-box contact-box-link"
