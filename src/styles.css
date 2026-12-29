@@ -2455,6 +2455,13 @@ button {
   align-items: stretch;
 }
 
+.nomina-period-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
 .fonacide-period-card {
   background: #ffffff;
   border: 1px solid var(--border-color);
@@ -2554,7 +2561,8 @@ button {
 }
 
 @media (max-width: 640px) {
-  .fonacide-period-grid {
+  .fonacide-period-grid,
+  .nomina-period-grid {
     grid-template-columns: 1fr;
   }
   .fonacide-hero-brand {
@@ -5100,6 +5108,10 @@ button {
   box-shadow: var(--shadow-card);
 }
 
+.ley5189-intro-panel {
+  margin-bottom: 1.5rem;
+}
+
 /* Formulario de Denuncias */
 .complaint-form-box {
   display: flex;
@@ -5866,6 +5878,111 @@ button {
   margin-bottom: 1.2rem;
 }
 
+.patip-local-badge {
+  display: inline-flex;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  background: #eaf2ff;
+  color: var(--primary-blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.patip-documents-section {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+}
+
+.patip-documents-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.patip-documents-heading h3 {
+  color: var(--primary-blue);
+  font-size: 1.2rem;
+  margin-top: 0.3rem;
+}
+
+.patip-documents-heading > span {
+  color: #64748b;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.patip-documents-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.patip-document-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  padding: 0.8rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--primary-blue);
+  background: var(--bg-light);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: var(--transition-fast);
+}
+
+.patip-document-link:hover {
+  border-color: var(--primary-blue);
+  background: #eef4ff;
+}
+
+.patip-document-link > span:nth-child(2) {
+  flex: 1;
+}
+
+.patip-document-link svg {
+  flex: 0 0 auto;
+  color: #dc2626;
+}
+
+.mecip-sections {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.mecip-section {
+  padding: 1.4rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-light);
+}
+
+.mecip-section h3 {
+  color: var(--primary-blue);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 720px) {
+  .patip-documents-heading,
+  .patip-documents-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .patip-documents-heading {
+    display: grid;
+    align-items: start;
+  }
+}
+
 .ley-info-banner {
   display: flex;
   align-items: center;
@@ -5906,6 +6023,209 @@ button {
   color: #444444;
   line-height: 1.6;
   margin-bottom: 1.5rem;
+}
+
+.ley5282-documents {
+  margin-top: 1.5rem;
+  padding: 1.8rem;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.ley5282-documents-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.ley5282-documents-heading h3 {
+  color: var(--primary-blue);
+  font-size: 1.2rem;
+  margin-top: 0.35rem;
+}
+
+.ley5282-documents-heading p {
+  max-width: 290px;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: right;
+}
+
+.ley5282-documents-groups {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ley5282-document-group {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.ley5282-document-group summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  color: var(--primary-blue);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ley5282-document-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.ley5282-document-group summary::before {
+  content: '+';
+  width: 1.25rem;
+  color: var(--accent-yellow);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.ley5282-document-group[open] summary::before {
+  content: '−';
+}
+
+.ley5282-document-group summary span {
+  flex: 1;
+}
+
+.ley5282-document-group summary small {
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ley5282-document-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  padding: 0 1rem 1rem;
+}
+
+.ley5282-document-button {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.8rem;
+  border: 0;
+  border-radius: 5px;
+  background: var(--bg-light);
+  color: var(--primary-blue);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ley5282-document-button span {
+  flex: 1;
+}
+
+.ley5282-document-button:hover,
+.ley5282-document-button:focus-visible {
+  background: var(--primary-blue);
+  color: #ffffff;
+  outline: none;
+}
+
+.ley5282-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.ley5189-documents-heading {
+  display: block;
+}
+
+.ley5189-documents-heading .ley5189-incisos-lead {
+  max-width: none;
+  margin-top: 0.55rem;
+  text-align: left;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.ley5189-subgroups {
+  display: grid;
+  gap: 1.15rem;
+  padding: 0 1rem 1rem;
+}
+
+.ley5189-subgroup-title {
+  margin: 0 0 0.65rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--primary-blue);
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.ley5189-subgroups .ley5282-document-list {
+  padding: 0;
+}
+
+.ley5189-document-list-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.ley5189-document-disabled,
+.ley5189-document-disabled:hover {
+  background: var(--bg-light);
+  color: var(--text-muted);
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+.ley5189-empty-note {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+@media (max-width: 900px) {
+  .ley5189-document-list-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ley5282-documents {
+    padding: 1.2rem;
+  }
+
+  .ley5282-documents-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .ley5282-documents-heading p {
+    max-width: none;
+    text-align: left;
+  }
+
+  .ley5282-document-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 .ley7089-content-box {

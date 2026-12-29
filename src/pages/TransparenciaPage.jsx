@@ -26,6 +26,366 @@ import {
   ArrowLeft,
 } from 'lucide-react';
 
+const ley5282DocumentGroups = [
+  {
+    id: 'a',
+    title: 'a) Su estructura orgánica',
+    documents: [
+      ['- Manual de funciones y organigrama [ Ver PDF ]', './ley-5282/MANUAL-DE-FUNCIONES.pdf'],
+    ],
+  },
+  {
+    id: 'b',
+    title: 'b) Las facultades, deberes, funciones y/o atribuciones de sus órganos y dependencias internas',
+    documents: [
+      ['- Manual de Funciones [ Ver PDF ]', './ley-5282/02-Manual-de-Funciones-V3-2022.pdf'],
+    ],
+  },
+  {
+    id: 'c',
+    title: 'c) Todo el marco normativo que rija su funcionamiento y las normas constitucionales, legales de alcance nacional o local y reglamentario cuya aplicación esté a su cargo.',
+    documents: [
+      ['- Constitución Nacional [ Ver PDF ]', './ley-5282/constitucion_nacional.pdf'],
+      ['- Ley orgánica municipal [ Ver PDF ]', './ley-5282/ley_organica_municipal.pdf'],
+      ['- Ordenanza municipal', '#ordenanzas-municipales', 'ordenanzas'],
+      ['- Reglamento Interno de los Servidores Públicos de la Municipalidad de Luque [ Ver PDF ]', './ley-5282/REGLAM1.pdf'],
+      ['- Resoluciones municipales', '#resoluciones-municipales', 'resoluciones'],
+    ],
+  },
+  {
+    id: 'd',
+    title: 'd) Una descripción general de como funciona y cual es el proceso de tomas de decisiones',
+    documents: [],
+  },
+  {
+    id: 'e',
+    title: 'e) El listado actualizado de todas las personas que cumplan una función pública o sean funcionarios públicos, con indicación de sus números de cédula de identidad civil, las funciones que realizan, los salarios u honorarios que perciben en forma mensual, incluyendo todos los adicionales, prestaciones complementarias y/o viáticos.',
+    documents: [
+      ['- Planilla [ Ver PDF ]', './ley-5282/PLANILLA.pdf'],
+    ],
+  },
+  {
+    id: 'f',
+    title: 'f) Descripción de la política institucional y de los planes de acción',
+    documents: [
+      ['- Plan Operativo Institucional [ Ver PDF ]', './ley-5282/PLAN-OPERATIVO-INSTITUCIONAL.pdf'],
+      ['- RESOLUCION Nº 425-2022 [ Ver PDF ]', './ley-5282/RESOLUCION-No-425-2022.pdf'],
+    ],
+  },
+  {
+    id: 'g',
+    title: 'g) Descripción de los programas institucionales en ejecución, con la definición de metas, el grado de ejecución de las mismas y presupuesto aplicado a dichos programas, publicando trimestralmente informes de avance de resultados.',
+    documents: [
+      ['- Plan Estratégico Institucional [ Ver PDF ]', './ley-5282/PLAN-ESTRATEGICO-INSTITUCIONAL-DE-LA-MUNI_opt.pdf'],
+      ['- Plan Operativo Institucional [ Ver PDF ]', './ley-5282/PLAN-OPERATIVO-INSTITUCIONAL_optimize.pdf'],
+    ],
+  },
+  {
+    id: 'h',
+    title: 'h) Informes de Auditoría',
+    documents: [
+      ['- Dictamen Tercer Cuatrimestre [ Ver PDF ]', './ley-5282/DICTAMEN-AUDITORIA-INTERNA-TERCER-CUATRIMESTRE.pdf'],
+      ['- Dictamen Primer y Segundo Trimestre 2.026 [ Ver PDF ]', './ley-5282/CamScanner-16-11-2026-12.05.pdf'],
+      ['- Dictamen Primer y Segundo Trimestre 2.026 [ Ver PDF ]', './ley-5282/CamScanner-16-11-2026-12.11.pdf'],
+    ],
+  },
+  {
+    id: 'i',
+    title: 'i) Informes de los viajes oficiales realizados dentro del territorio de la República o al extranjero.',
+    subgroups: [
+      {
+        title: 'AÑO 2024',
+        columns: 4,
+        documents: Array.from({ length: 12 }, (_, index) => [
+          `- Rendición ${index + 1} [ Ver PDF ]`,
+          `./ley-5282/Rendicion-Mensual-${index + 1}_2024.pdf`,
+        ]),
+      },
+      {
+        title: 'AÑO 2025',
+        columns: 4,
+        documents: [
+          ['- Rendición 1 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-1.pdf'],
+          ['- Rendición 2 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-2.pdf'],
+          ['- Rendición 3 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-3-2025.pdf'],
+          ['- Rendición 4 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-4-2025.pdf'],
+          ...Array.from({ length: 8 }, (_, index) => [
+            `- Rendición ${index + 5} [ Ver PDF ]`,
+            `./ley-5282/Rendicion-Mensual-${index + 5}-1.pdf`,
+          ]),
+        ],
+      },
+      {
+        title: 'AÑO 2026',
+        columns: 4,
+        documents: Array.from({ length: 10 }, (_, index) => [
+          `- Rendición ${index + 1} [ Ver PDF ]`,
+          `./ley-5282/Rendicion-Mensual-${index + 1}${index < 2 ? '-1' : ''}.pdf`,
+        ]),
+      },
+    ],
+  },
+  {
+    id: 'j',
+    title: 'j) Convenios y contratos celebrados, fecha de celebración, objeto, monto total de la contratación, plazos de ejecución, mecanismos de control y rendición de cuentas y, en su caso, estudios de impacto ambiental y/o planes de gestión ambiental.',
+    documents: [
+      ['- Dirección de Gestión Ambiental [ Ver PDF ]', './ley-5282/DIRECCION-DE-GESTION-AMBIENTAL.pdf'],
+    ],
+  },
+  {
+    id: 'k',
+    title: 'k) Cartas oficiales',
+    documents: [],
+  },
+  {
+    id: 'l',
+    title: 'I) Informes finales de consultores',
+    documents: [
+      ['- 266 CONSULTORIA, ASESORIAS E INVESTIGACIONES [ Ver PDF ]', './ley-5282/266-CONSULTORIA-ASESORIAS-E-INVESTIGACIONES.pdf'],
+      ['- INFORME FINAL DE CONS. 2022 [ Ver PDF ]', './ley-5282/INFORME-FINAL-DE-CONS.2022_optimize.pdf'],
+    ],
+  },
+  {
+    id: 'm',
+    title: 'm) Cuadros de Resultados',
+    documents: [
+      ['- ESTADO DE RESULTADO DESDE HASTA 2024 [ Ver PDF ]', './ley-5282/ER_20241231.pdf'],
+      ['- ESTADO DE RESULTADO DESDE HASTA 2025 [ Ver PDF ]', './ley-5282/ER_20251231.pdf'],
+    ],
+  },
+  {
+    id: 'n',
+    title: 'n) Lista de poderes vigentes otorgados a abogados',
+    documents: [
+      ['- DIRECION ASUNTOS JURIDICO [ Ver PDF ]', './ley-5282/DIRECION-ASUNTOS-JURIDICO.pdf'],
+    ],
+  },
+  {
+    id: 'o',
+    title: 'o) Sistema de mantenimiento, clasificación e índice de los documentos',
+    documents: [],
+  },
+  {
+    id: 'p',
+    title: 'p) Descripción de los procedimientos previstos para que las personas interesadas puedan acceder a los documentos que obren en su poder, incluyendo el lugar en donde estan archivados y el nombre del funcionario responsable.',
+    documents: [],
+  },
+  {
+    id: 'q',
+    title: 'q) Mecanismos de participación ciudadana',
+    documents: [
+      ['- INFORME DE GESTION 2023 - 2024 [ Ver PDF ]', './ley-5282/INFORME-DE-GESTION-2023-2024.pdf'],
+    ],
+  },
+];
+
+const presupuestoDocumentGroups = [
+  {
+    id: '2026',
+    title: 'PERIODO 2026',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2026 Primer Cuatrimestre', './presupuesto/2026/1C_EPI-COMPLETO.pdf'],
+          ['Gastos 2026 Primer Cuatrimestre', './presupuesto/2026/1C_EPG-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2026 Segundo Cuatrimestre', './presupuesto/2026/2C-EPI_COMPLETO.pdf'],
+          ['Gastos 2026 Segundo Cuatrimestre', './presupuesto/2026/2C-EPG_COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'PRESUPUESTO GENERAL',
+        documents: [
+          ['Presupuesto General 2026', './presupuesto/2026/Presupuesto-2026.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2025',
+    title: 'PERIODO 2025',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2025 Primer Cuatrimestre', './presupuesto/2025/1C_EPI_COMPLETO.pdf'],
+          ['Gastos 2025 Primer Cuatrimestre', './presupuesto/2025/1C_EPG_COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2025 Segundo Cuatrimestre', './presupuesto/2025/2C-2025_EPI_-COMPLETO.pdf'],
+          ['Gastos 2025 Segundo Cuatrimestre', './presupuesto/2025/2C-2025_EPG_COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2025 Tercer Cuatrimestre', './presupuesto/2025/3C_EPI-COMPLETO.pdf'],
+          ['Gastos 2025 Tercer Cuatrimestre', './presupuesto/2025/3C_EPG-COMPLETO.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2024',
+    title: 'PERIODO 2024',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2024 Primer Cuatrimestre', './presupuesto/2024/Ejecucion-de-Ingresos-Primer-Cuatrimestre.pdf'],
+          ['Gastos 2024 Primer Cuatrimestre', './presupuesto/2024/Ejecucion-de-Gastos-Primer-Cuatrimestre.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2024 Segundo Cuatrimestre', './presupuesto/2024/EPI_COMPLETO_2C.pdf'],
+          ['Gastos 2024 Segundo Cuatrimestre', './presupuesto/2024/EPG_COMPLETO_2C.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRISMESTRE',
+        documents: [
+          ['Ingresos 2024 Tercer Cuatrimestre', './presupuesto/2024/3C_EPI_COMPLETO_.pdf'],
+          ['Gastos 2024 Tercer Cuatrimestre', './presupuesto/2024/3C_EPG_COMPLETO_.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2023',
+    title: 'PERIODO 2023',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2023 Primer Cuatrimestre', './presupuesto/2023/1C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-COMPLETO.pdf'],
+          ['Gastos 2023 Primer Cuatrimestre', './presupuesto/2023/1C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2023 Segundo Cuatrimestre', './presupuesto/2023/2C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-COMPLETO.pdf'],
+          ['Gastos 2023 Segundo Cuatrimestre', './presupuesto/2023/2C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2023 Tercer Cuatrimestre', './presupuesto/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-INGRESOS-COMPLETO.pdf'],
+          ['Gastos 2023 Tercer Cuatrimestre', './presupuesto/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-GASTOS-COMPLETO.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2022',
+    title: 'PERIODO 2022',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2022 Primer Cuatrimestre', './presupuesto/2022/1C_EJECUCION-DE-INGRESO-CUATRIMESTRAL-COMPLETO.pdf'],
+          ['Gastos 2022 Primer Cuatrimestre', './presupuesto/2022/1C_EJECUCION-DE-GASTO-CUATRIMESTRAL-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2022 Segundo Cuatrimestre', './presupuesto/2022/2C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO.pdf'],
+          ['Gastos 2022 Segundo Cuatrimestre', './presupuesto/2022/2C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2022 Tercer Cuatrimestre', './presupuesto/2022/3C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO.pdf'],
+          ['Gastos 2022 Tercer Cuatrimestre', './presupuesto/2022/3C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2021',
+    title: 'PERIODO 2021',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2021 Primer Cuatrimestre', './presupuesto/2021/1C_EJECUCION-DE-INGRESO-CUATRIMESTRAL-COMPLETO-1.pdf'],
+          ['Gastos 2021 Primer Cuatrimestre', './presupuesto/2021/1C_EJECUCION-DE-GASTO-CUATRIMESTRAL-COMPLETO-1.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2021 Segundo Cuatrimestre', './presupuesto/2021/2C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO-1.pdf'],
+          ['Gastos 2021 Segundo Cuatrimestre', './presupuesto/2021/2C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO-1.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2021 Tercer Cuatrimestre', './presupuesto/2021/3C_EJECUCION-PRESUPUESTARIA-DE-INGRESO-COMPLETO-1.pdf'],
+          ['Gastos 2021 Tercer Cuatrimestre', './presupuesto/2021/3C_EJECUCION-PRESUPUESTARIA-DE-GASTO-COMPLETO-1.pdf'],
+        ],
+      },
+      {
+        title: 'PRESUPUESTO GENERAL',
+        documents: [
+          ['Presupuesto General 2021', './presupuesto/2021/presupuesto-gral.-2021_optimize.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: '2020',
+    title: 'PERIODO 2020',
+    subgroups: [
+      {
+        title: 'PRIMER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2020 Primer Cuatrimestre', './presupuesto/2020/Ingresos2020-Primer-Cuatrimestre.pdf'],
+          ['Gastos 2020 Primer Cuatrimestre', './presupuesto/2020/Gastos-2020-Primer-Cuatrimestre.pdf'],
+        ],
+      },
+      {
+        title: 'SEGUNDO CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2020 Segundo Cuatrimestre', './presupuesto/2020/Ingresos-2020-Segundo-Cuatrimestre.pdf'],
+          ['Gastos 2020 Segundo Cuatrimestre', './presupuesto/2020/Gastos-2020-Segundo-Cuatrimestre.pdf'],
+        ],
+      },
+      {
+        title: 'TERCER CUATRIMESTRE',
+        documents: [
+          ['Ingresos 2020 Tercer Cuatrimestre', './presupuesto/2020/Ingresos-2020-Tercer-Cuatrimestre.pdf'],
+          ['Gastos 2020 Tercer Cuatrimestre', './presupuesto/2020/Gastos-2020-Tercer-Cuatrimestre.pdf'],
+        ],
+      },
+    ],
+  },
+];
+
+const emptyComplaintForm = {
+  nombre: '',
+  cedula: '',
+  telefono: '',
+  email: '',
+  tipo: '',
+  barrio: '',
+  detalle: '',
+};
+
 const fonacideReports = [
   {
     year: '2024',
@@ -33,30 +393,30 @@ const fonacideReports = [
       {
         name: 'Primer Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2024/Ejecucion-de-Ingreso-Primer-Cuatrimestre.pdf'],
-          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2024/Ejecucion-de-Gastos-Primer-Cuatrimestre-1.pdf'],
-          ['ANEXO B 01-08 al 30/04/2024', '/fonacide/2024/ANEXO.pdf'],
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', './fonacide/2024/Ejecucion-de-Ingreso-Primer-Cuatrimestre.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', './fonacide/2024/Ejecucion-de-Gastos-Primer-Cuatrimestre-1.pdf'],
+          ['ANEXO B 01-08 al 30/04/2024', './fonacide/2024/ANEXO.pdf'],
         ],
       },
       {
         name: 'Segundo Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Segundo Cuatrimestre – FONAE', '/fonacide/2024/EPI_FONAE_2C.pdf'],
-          ['Ejecuciones de Ingreso Segundo Cuatrimestre – FONACIDE', '/fonacide/2024/EPI_FONACIDE_2C.pdf'],
-          ['Ejecución de Gastos Segundo Cuatrimestre – FONAE', '/fonacide/2024/EPG_FONAE_2C.pdf'],
-          ['Ejecución de Gastos Segundo Cuatrimestre – FONACIDE', '/fonacide/2024/EPG_FONACIDE_2C.pdf'],
-          ['ANEXO B 01-08 al 31/08/2024', '/fonacide/2024/LUQUE_SEGUNDO_CUATRIMESTRE_2024_B_01_08.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre – FONAE', './fonacide/2024/EPI_FONAE_2C.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre – FONACIDE', './fonacide/2024/EPI_FONACIDE_2C.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre – FONAE', './fonacide/2024/EPG_FONAE_2C.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre – FONACIDE', './fonacide/2024/EPG_FONACIDE_2C.pdf'],
+          ['ANEXO B 01-08 al 31/08/2024', './fonacide/2024/LUQUE_SEGUNDO_CUATRIMESTRE_2024_B_01_08.pdf'],
         ],
       },
       {
         name: 'Tercer Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Tercer Cuatrimestre – FONAE', '/fonacide/2024/3C_EPI_FONAE.pdf'],
-          ['Ejecuciones de Ingreso Tercer Cuatrimestre – FONACIDE', '/fonacide/2024/3C_EPI_FONACIDE.pdf'],
-          ['Ejecución de Gastos Tercer Cuatrimestre – FONAE', '/fonacide/2024/3C_EPG_FONAE.pdf'],
-          ['Ejecución de Gastos Tercer Cuatrimestre – FONACIDE', '/fonacide/2024/3C_EPG_FONACIDE.pdf'],
-          ['ANEXO B 01-08 al 31/12/2024 FONAE', '/fonacide/2024/FONAE-LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
-          ['ANEXO B 01-08 al 31/12/2024 FONACIDE', '/fonacide/2024/LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre – FONAE', './fonacide/2024/3C_EPI_FONAE.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre – FONACIDE', './fonacide/2024/3C_EPI_FONACIDE.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre – FONAE', './fonacide/2024/3C_EPG_FONAE.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre – FONACIDE', './fonacide/2024/3C_EPG_FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/12/2024 FONAE', './fonacide/2024/FONAE-LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
+          ['ANEXO B 01-08 al 31/12/2024 FONACIDE', './fonacide/2024/LUQUE_TERCER_CUATRIMESTRE_2024_B_01_08.pdf'],
         ],
       },
     ],
@@ -67,25 +427,25 @@ const fonacideReports = [
       {
         name: 'Primer Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2023/1C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
-          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2023/1C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
-          ['ANEXO B 01-08 al 30/04/2023', '/fonacide/2023/FON_LUQUE_PRIMER_CUATRIMESTRE_2023_B_01_08_.pdf'],
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', './fonacide/2023/1C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', './fonacide/2023/1C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 30/04/2023', './fonacide/2023/FON_LUQUE_PRIMER_CUATRIMESTRE_2023_B_01_08_.pdf'],
         ],
       },
       {
         name: 'Segundo Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2023/2C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
-          ['Ejecución de Gastos Segundo Cuatrimestre', '/fonacide/2023/2C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
-          ['ANEXO B 01-08 al 31/08/2023', '/fonacide/2023/2-FON_LUQUE_SEGUNDO_CUATRIMESTRE_2023_B_01_08_.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', './fonacide/2023/2C-EJECUCION-PRESUPUESTARIA-DE-INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre', './fonacide/2023/2C-EJECUCION-PRESUPUESTARIA-DE-GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/08/2023', './fonacide/2023/2-FON_LUQUE_SEGUNDO_CUATRIMESTRE_2023_B_01_08_.pdf'],
         ],
       },
       {
         name: 'Tercer Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-INGRESOS-FONACIDE.pdf'],
-          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-GASTOS-FONACIDE.pdf'],
-          ['ANEXO B 01-08 al 31/12/2023', '/fonacide/2023/3-FON_LUQUE_TERCER_CUATRIMESTRE_2023_B_01_08_.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', './fonacide/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre', './fonacide/2023/3C_EJECUCIONES-PRESUPUESTARIAS-DE-GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/12/2023', './fonacide/2023/3-FON_LUQUE_TERCER_CUATRIMESTRE_2023_B_01_08_.pdf'],
         ],
       },
     ],
@@ -96,25 +456,25 @@ const fonacideReports = [
       {
         name: 'Primer Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2022/INGRESOS-FONACIDE.pdf'],
-          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2022/GASTOS-FONACIDE.pdf'],
-          ['ANEXO B 01-08 al 30/04/2022', '/fonacide/2022/LUQUE_-PRIMER_CUATRIMESTRAL-_2022_B_01_08-FONACIDE.pdf'],
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', './fonacide/2022/INGRESOS-FONACIDE.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', './fonacide/2022/GASTOS-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 30/04/2022', './fonacide/2022/LUQUE_-PRIMER_CUATRIMESTRAL-_2022_B_01_08-FONACIDE.pdf'],
         ],
       },
       {
         name: 'Segundo Cuatrimestre',
         documents: [
-          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2022/EJECUCION-DE-INGRESO-SEGUNDO-CUATRIMESTRE-FONACIDE.pdf'],
-          ['Ejecución de Gastos Segundo Cuatrimestre', '/fonacide/2022/EJECUCION-DE-GASTOS-SEGUNDO-CUATRIMESTRE-FONACIDE.pdf'],
-          ['ANEXO B 01-08 al 31/08/2022', '/fonacide/2022/LUQUE_SEGUNDO_CUATRIMESTRE_2022_B_01_08_FONACIDE.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', './fonacide/2022/EJECUCION-DE-INGRESO-SEGUNDO-CUATRIMESTRE-FONACIDE.pdf'],
+          ['Ejecución de Gastos Segundo Cuatrimestre', './fonacide/2022/EJECUCION-DE-GASTOS-SEGUNDO-CUATRIMESTRE-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/08/2022', './fonacide/2022/LUQUE_SEGUNDO_CUATRIMESTRE_2022_B_01_08_FONACIDE.pdf'],
         ],
       },
       {
         name: 'Tercer Cuatrimestre',
         documents: [
-          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2022/3C_EJECUCION-DE-GASTO-CUATRIMESTRAL-FONACIDE.pdf'],
-          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2022/3C_EJECUCION-DE-INGRESO-CUATRIMESTRAL-FONACIDE.pdf'],
-          ['ANEXO B 01-08 al 31/12/2022', '/fonacide/2022/LUQUE_TERCER_CUATRIMESTRE_B_01_08.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre', './fonacide/2022/3C_EJECUCION-DE-GASTO-CUATRIMESTRAL-FONACIDE.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', './fonacide/2022/3C_EJECUCION-DE-INGRESO-CUATRIMESTRAL-FONACIDE.pdf'],
+          ['ANEXO B 01-08 al 31/12/2022', './fonacide/2022/LUQUE_TERCER_CUATRIMESTRE_B_01_08.pdf'],
         ],
       },
     ],
@@ -125,25 +485,25 @@ const fonacideReports = [
       {
         name: 'Primer Cuatrimestre',
         documents: [
-          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE-FIRMAR-1erCuatrimestre.pdf'],
-          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE-FIRMAR-1erCuatrimestre.pdf'],
-          ['Anexo B-01-08 al 30/04/2021', '/fonacide/2021/2-ANEXO-B-01-08-FONACIDE.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', './fonacide/2021/INGRESOS-FONACIDE-FIRMAR-1erCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', './fonacide/2021/INGRESOS-FONACIDE-FIRMAR-1erCuatrimestre.pdf'],
+          ['Anexo B-01-08 al 30/04/2021', './fonacide/2021/2-ANEXO-B-01-08-FONACIDE.pdf'],
         ],
       },
       {
         name: 'Segundo Cuatrimestre',
         documents: [
-          ['Ejecuciones de Gastos Segundo Cuatrimestre', '/fonacide/2021/EGRESOS-FONACIDE_2doCuatrimestre.pdf'],
-          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE_2doCuatrimestre.pdf'],
-          ['ANEXO B 01-08 al 31/08/2021', '/fonacide/2021/ANEXO-B-01-08-SegundoCuatrimestre.pdf'],
+          ['Ejecuciones de Gastos Segundo Cuatrimestre', './fonacide/2021/EGRESOS-FONACIDE_2doCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', './fonacide/2021/INGRESOS-FONACIDE_2doCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/08/2021', './fonacide/2021/ANEXO-B-01-08-SegundoCuatrimestre.pdf'],
         ],
       },
       {
         name: 'Tercer Cuatrimestre',
         documents: [
-          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2021/GASTOS-FONACIDE_TercerCuatrimestre.pdf'],
-          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2021/INGRESOS-FONACIDE_TercerCuatrimestre.pdf'],
-          ['ANEXO B 01-08 al 31/12/2021', '/fonacide/2021/ANEXO-B0108-TercerCuatrimestre.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre', './fonacide/2021/GASTOS-FONACIDE_TercerCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', './fonacide/2021/INGRESOS-FONACIDE_TercerCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/12/2021', './fonacide/2021/ANEXO-B0108-TercerCuatrimestre.pdf'],
         ],
       },
     ],
@@ -154,48 +514,393 @@ const fonacideReports = [
       {
         name: 'Primer Cuatrimestre',
         documents: [
-          ['Ejecución de Gastos Primer Cuatrimestre', '/fonacide/2020/Egresos-Fonacide_PrimerCuatrimestre.pdf'],
-          ['Ejecuciones de Ingreso Primer Cuatrimestre', '/fonacide/2020/Ingresos-Fonacide_PrimerCuatrimestre.pdf'],
-          ['Anexo B-01-08 al 30/04/2020', '/fonacide/2020/ANEXO-B-01-08-FONACIDE_PrimerCuatrimestre.pdf'],
+          ['Ejecución de Gastos Primer Cuatrimestre', './fonacide/2020/Egresos-Fonacide_PrimerCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Primer Cuatrimestre', './fonacide/2020/Ingresos-Fonacide_PrimerCuatrimestre.pdf'],
+          ['Anexo B-01-08 al 30/04/2020', './fonacide/2020/ANEXO-B-01-08-FONACIDE_PrimerCuatrimestre.pdf'],
         ],
       },
       {
         name: 'Segundo Cuatrimestre',
         documents: [
-          ['Ejecuciones de Gastos Segundo Cuatrimestre', '/fonacide/2020/EJECUCION-DE-GASTOS-FONACIDE_SegundoCuatrimestre.pdf'],
-          ['Ejecuciones de Ingreso Segundo Cuatrimestre', '/fonacide/2020/EJECUCION-DE-INGRESOS-FONACIDE_SegundoCuatrimestre.pdf'],
-          ['ANEXO B 01-08 al 31/08/2020', '/fonacide/2020/ANEXO-B-01-08-FONACIDE_SegundoCuatrimestre.pdf'],
+          ['Ejecuciones de Gastos Segundo Cuatrimestre', './fonacide/2020/EJECUCION-DE-GASTOS-FONACIDE_SegundoCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Segundo Cuatrimestre', './fonacide/2020/EJECUCION-DE-INGRESOS-FONACIDE_SegundoCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/08/2020', './fonacide/2020/ANEXO-B-01-08-FONACIDE_SegundoCuatrimestre.pdf'],
         ],
       },
       {
         name: 'Tercer Cuatrimestre',
         documents: [
-          ['Ejecución de Gastos Tercer Cuatrimestre', '/fonacide/2020/GASTOS-FONACIDE-1_TercerCuatrimestre.pdf'],
-          ['Ejecuciones de Ingreso Tercer Cuatrimestre', '/fonacide/2020/INGRESOS-FONACIDE-1_TercerCuatrimestre.pdf'],
-          ['ANEXO B 01-08 al 31/12/2020', '/fonacide/2020/formulario-anexo-b-01-08-FONACIDE-WEB_TercerCuatrimestre.pdf'],
+          ['Ejecución de Gastos Tercer Cuatrimestre', './fonacide/2020/GASTOS-FONACIDE-1_TercerCuatrimestre.pdf'],
+          ['Ejecuciones de Ingreso Tercer Cuatrimestre', './fonacide/2020/INGRESOS-FONACIDE-1_TercerCuatrimestre.pdf'],
+          ['ANEXO B 01-08 al 31/12/2020', './fonacide/2020/formulario-anexo-b-01-08-FONACIDE-WEB_TercerCuatrimestre.pdf'],
         ],
       },
     ],
   },
 ];
 
-export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFonacideView = false, onBackToHome }) {
+const nominaSalarialPeriods = [
+  {
+    period: 'PERIODO 2026',
+    subtitle: 'Planillas mensuales vigentes del ejercicio 2026 · Documentación PDF Oficial',
+    columns: [
+      {
+        name: 'Salarios de Funcionarios 2026',
+        year: '2026',
+        documents: [
+          ['Ley 5189/14 Enero 2026', './ley-5189/2026/PLANILLA-MES-DE-ENERO-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Febrero 2026', './ley-5189/2026/PLANILLA-MES-DE-FEBRERO-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Marzo 2026', './ley-5189/2026/PLANILLA-MES-DE-MARZO-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Abril 2026', './ley-5189/2026/PLANILLA-MES-DE-ABRIL-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Mayo 2026', './ley-5189/2026/PLANILLA-MES-DE-MAYO-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Junio 2026', './ley-5189/2026/PLANILLA-MES-DE-JUNIO-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Julio 2026', './ley-5189/2026/PLANILLA-MES-DE-JULIO-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Agosto 2026', './ley-5189/2026/PLANILLA-MES-DE-AGOSTO-2026-PRENSA-1.pdf'],
+          ['Ley 5189/14 Septiembre', './ley-5189/2026/PLANILLA-MES-DE-SEPTIEMBRE-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Octubre', './ley-5189/2026/PLANILLA-MES-DE-OCTUBRE-2026-PRENSA.pdf'],
+          ['Ley 5189/14 Noviembre', './ley-5189/2026/PLANILLA-MES-DE-NOVIEMBRE-2026-PRENSA.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    period: 'PERIODO 2024 - 2025',
+    subtitle: 'Resúmenes anuales y planillas mensuales · Documentación PDF Oficial',
+    columns: [
+      {
+        name: 'Salarios de Funcionarios 2025',
+        year: '2025',
+        documents: [
+          ['Ejercicio Fiscal 2025', './ley-5189/2025/RESUMEN-ANUAL-2025.pdf'],
+          ['Ley 5189/14 Diciembre 2025', './ley-5189/2025/PLANILLA-MES-DE-DICIEMBRE-2025-PRENSA-1.pdf'],
+          ['Ley 5189/14 Noviembre 2025', './ley-5189/2025/PLANILLA-MES-DE-NOVIEMBRE-2025-PRENSA.pdf'],
+          ['Ley 5189/14 Octubre 2025', './ley-5189/2025/PLANILLA-MES-DE-OCTUBRE-2025-PRENSA.pdf'],
+          ['Ley 5189/14 Setiembre 2025', './ley-5189/2025/PLANILLA-MES-DE-SEPTIEMBRE-2025-PRENSA-2.pdf'],
+          ['Ley 5189/14 Agosto 2025', './ley-5189/2025/PLANILLA-AGOSTO-2025-PRENSA.pdf'],
+          ['Ley 5189/14 Julio 2025', './ley-5189/2025/PLANILLA-JULIO-2025-PRENSA.pdf'],
+          ['Ley 5189/14 Junio 2025', './ley-5189/2025/PLANILLA-MES-DE-JUNIO-2025-PRENSA.pdf'],
+          ['Ley 5189/14 Mayo 2025', './ley-5189/2025/PLANILLA-MES-DE-MAYO-2025-PRENSA.pdf'],
+          ['Ley 5189/14 Abril 2025', './ley-5189/2025/PLANILLA_-2025_MES_DE_ABRIL.pdf'],
+          ['Ley 5189/14 Marzo 2025', './ley-5189/2025/PLANILLA-MES-DE-MARZO-2025-PRENSA.pdf'],
+          ['Ley 5189/14 Febrero 2025', './ley-5189/2025/PLANILLA-_2025_FEBRERO_PRENSA.pdf'],
+          ['Ley 5189/14 Enero 2025', './ley-5189/2025/PLANILLA-MES-DE-ENERO-2025.pdf'],
+        ],
+      },
+      {
+        name: 'Salarios de Funcionarios 2024',
+        year: '2024',
+        documents: [
+          ['Ejercicio Fiscal 2024', './ley-5189/2024/RESUMEN-ANUAL-2024.pdf'],
+          ['Ley 5189/14 Diciembre 2024', './ley-5189/2024/PLANILLA-2024-DICIEMBRE.pdf'],
+          ['Ley 5189/14 Noviembre 2024', './ley-5189/2024/PLANILLA-MES-DE-NOVIEMBRE-2024.pdf'],
+          ['Ley 5189/14 Octubre 2024', './ley-5189/2024/PLANILLA-MES-DE-OCTUBRE-2024-1.pdf'],
+          ['Ley 5189/14 Septiembre 2024', './ley-5189/2024/PLANILLA-MES-DE-SEPTIEMBRE-2024.pdf'],
+          ['Ley 5189/14 Agosto 2024', './ley-5189/2024/PLANILLA-MES-DE-AGOSTO-2024.pdf'],
+          ['Ley 5189/14 Julio 2024', './ley-5189/2024/PLANILLA-MES-DE-JULIO.pdf'],
+          ['Ley 5189/14 Junio 2024', './ley-5189/2024/PLANILLA-MES-DE-JUNIO-2024.pdf'],
+          ['Ley 5189/14 Mayo 2024', './ley-5189/2024/PLANILLA-MES-DE-MAYO.pdf'],
+          ['Ley 5189/14 Abril 2024', './ley-5189/2024/MES-DE-ABRIL-2024.pdf'],
+          ['Ley 5189/14 Marzo 2024', './ley-5189/2024/PLANILLA_MARZO_2024.pdf'],
+          ['Ley 5189/14 Febrero 2024', './ley-5189/2024/PLANILLA-MES-DE-FEBRERO-2024-PRENSA.pdf'],
+          ['Ley 5189/14 Enero 2024', './ley-5189/2024/PLANILLA-MES-DE-ENERO-2024-PRENSA.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    period: 'PERIODO 2022 - 2023',
+    subtitle: 'Resúmenes anuales y planillas mensuales · Documentación PDF Oficial',
+    columns: [
+      {
+        name: 'Salarios de Funcionarios 2023',
+        year: '2023',
+        documents: [
+          ['Ejercicio Fiscal 2023', './ley-5189/2023/RESUMEN-ANUAL-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Diciembre 2023', './ley-5189/2023/PLANILLA-MES-DE-DICIEMBRE-2023-PRENSA-1.pdf'],
+          ['Ley 5189/14 Noviembre 2023', './ley-5189/2023/PLANILLA-MES-DE-NOVIEMBRE-2023-PRENSA-1.pdf'],
+          ['Ley 5189/14 Octubre 2023', './ley-5189/2023/PLANILLA-MES-DE-OCTUBRE-2023-PRENSA-1.pdf'],
+          ['Ley 5189/14 Setiembre 2023', './ley-5189/2023/PLANILLA-MES-DE-SEPTIEMBRE-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Agosto 2023', './ley-5189/2023/PLANILLA-MES-DE-AGOSTO-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Julio 2023', './ley-5189/2023/PLANILLA-MES-DE-JULIO-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Junio 2023', './ley-5189/2023/PLANILLA-MES-DE-JUNIO-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Mayo 2023', './ley-5189/2023/PLANILLA-MES-DE-MAYO-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Abril 2023', './ley-5189/2023/PLANILLA-MES-DE-ABRIL-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Marzo 2023', './ley-5189/2023/PLANILLA-MES-DE-MARZO-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Febrero 2023', './ley-5189/2023/PLANILLA-MES-DE-FEBRERO-2023-PRENSA.pdf'],
+          ['Ley 5189/14 Enero 2023', './ley-5189/2023/PLANILLA-MES-DE-ENERO-2023-PRENSA.pdf'],
+        ],
+      },
+      {
+        name: 'Salarios de Funcionarios 2022',
+        year: '2022',
+        documents: [
+          ['Ejercicio Fiscal 2022', './ley-5189/2022/RESUMEN-ANUAL-EJERCICIO-FISCAL-2022.pdf'],
+          ['Ley 5189/14 Diciembre 2022', './ley-5189/2022/PLANILLA-MES-DE-Diciembre-2022-PRENSA.pdf'],
+          ['Ley 5189/14 Noviembre 2022', './ley-5189/2022/PLANILLA-MES-DE-NOVIEMBRE-2022-PRENSA.pdf'],
+          ['Ley 5189/14 Octubre 2022', './ley-5189/2022/PLANILLA-MES-DE-OCTUBRE-2022-PRENSA.pdf'],
+          ['Ley 5189/14 Setiembre 2022', './ley-5189/2022/PLANILLA-MES-DE-SEPTIEMBRE-2022-PRENSA.pdf'],
+          ['Ley 5189/14 Agosto 2022', './ley-5189/2022/PLANILLA-MES-DE-AGOSTO-2022-PRENSA.pdf'],
+          ['Ley 5189/14 Julio 2022', './ley-5189/2022/PLANILLA-MES-DE-JULIO-2022-Prensa.pdf'],
+          ['Ley 5189/14 Junio 2022', './ley-5189/2022/PLANILLA-MES-DE-JUNIO-2022.pdf'],
+          ['Ley 5189/14 Mayo 2022', './ley-5189/2022/PLANILLA-MES-DE-MAYO-2022-completo-.pdf'],
+          ['Ley 5189/14 Abril 2022', './ley-5189/2022/PLANILLA-MES-DE-ABRIL-2022-completo-.pdf'],
+          ['Ley 5189/14 Marzo 2022', './ley-5189/2022/PLANILLA-MES-DE-MARZO-2022-completo-.pdf'],
+          ['Ley 5189/14 Febrero 2022', './ley-5189/2022/PLANILLA-MES-DE-Febrero-2022-completo-1-2.pdf'],
+          ['Ley 5189/14 Enero 2022', './ley-5189/2022/PLANILLA-MES-DE-ENERO-2022-completo-1.pdf'],
+        ],
+      },
+    ],
+  },
+];
+
+const ley5189Incisos = [
+  {
+    id: 'a',
+    title: 'a) Estructura orgánica y funciones de cada una de las dependencias',
+    documents: [
+      ['- Manual de funciones y organigrama [ Ver PDF ]', './ley-5282/MANUAL-DE-FUNCIONES.pdf'],
+    ],
+  },
+  {
+    id: 'b',
+    title: 'b) Dirección y teléfono de la entidad y de todas las dependencias que la conforman',
+    documents: [],
+  },
+  {
+    id: 'c',
+    title: 'c) Nómina completa de los funcionarios permanentes, contratados y de elección popular, incluyendo número de cédula de identidad, año de ingreso, salarios.',
+    documents: [
+      ['Ley 5189/14 Enero 2026', './ley-5189/2026/PLANILLA-MES-DE-ENERO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Febrero 2026', './ley-5189/2026/PLANILLA-MES-DE-FEBRERO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Marzo 2026', './ley-5189/2026/PLANILLA-MES-DE-MARZO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Abril 2026', './ley-5189/2026/PLANILLA-MES-DE-ABRIL-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Mayo 2026', './ley-5189/2026/PLANILLA-MES-DE-MAYO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Junio 2026', './ley-5189/2026/PLANILLA-MES-DE-JUNIO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Julio 2026', './ley-5189/2026/PLANILLA-MES-DE-JULIO-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Agosto 2026', './ley-5189/2026/PLANILLA-MES-DE-AGOSTO-2026-PRENSA-1.pdf'],
+      ['Ley 5189/14 Septiembre', './ley-5189/2026/PLANILLA-MES-DE-SEPTIEMBRE-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Octubre', './ley-5189/2026/PLANILLA-MES-DE-OCTUBRE-2026-PRENSA.pdf'],
+      ['Ley 5189/14 Noviembre', './ley-5189/2026/PLANILLA-MES-DE-NOVIEMBRE-2026-PRENSA.pdf'],
+    ],
+  },
+  {
+    id: 'd',
+    title: 'd) Presupuesto de ingresos, gastos asignados y anexo personal para cada ejercicio fiscal con su ejecución mensual',
+    subgroups: [
+      {
+        title: 'AÑO 2025',
+        documents: [
+          ['- EPG ENERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250131_EPG.pdf'],
+          ['- EPI ENERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250131_EPI.pdf'],
+          ['- EPG FEBRERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250228_EPG.pdf'],
+          ['- EPI FEBRERO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250228_EPI.pdf'],
+          ['- EPG MARZO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250331_EPG.pdf'],
+          ['- EPI MARZO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250331_EPI.pdf'],
+          ['- EPG ABRIL 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250430_EPG.pdf'],
+          ['- EPI ABRIL 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250430_EPI.pdf'],
+          ['- EPG MAYO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250531_EPG.pdf'],
+          ['- EPI MAYO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250531_EPI.pdf'],
+          ['- EPG JUNIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250630_EPG.pdf'],
+          ['- EPI JUNIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250630_EPI.pdf'],
+          ['- EPG JULIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250731_EPG.pdf'],
+          ['- EPI JULIO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250731_EPI.pdf'],
+          ['- EPG AGOSTO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250831_EPG.pdf'],
+          ['- EPI AGOSTO 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250831_EPI.pdf'],
+          ['- EPG SETIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250930_EPG.pdf'],
+          ['- EPI SETIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/20250930_EPI.pdf'],
+          ['- EPG OCTUBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPG_20251031.pdf'],
+          ['- EPI OCTUBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPI_20251031.pdf'],
+          ['- EPG NOVIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPG_20251130.pdf'],
+          ['- EPI NOVIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPI_20251130.pdf'],
+          ['- EPG DICIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPG_20251231.pdf'],
+          ['- EPI DICIEMBRE 2025 [ Ver PDF ]', './ley-5189/presupuesto/2025/EPI_20251231.pdf'],
+        ],
+      },
+      {
+        title: 'AÑO 2026',
+        documents: [
+          ['- EPG ENERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260131.pdf'],
+          ['- EPI ENERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260131_EPI.pdf'],
+          ['- EPG FEBRERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260228.pdf'],
+          ['- EPI FEBRERO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260228_EPI.pdf'],
+          ['- EPG MARZO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260331.pdf'],
+          ['- EPI MARZO 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260331_EPI.pdf'],
+          ['- EPG ABRIL 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/EPG_20260430.pdf'],
+          ['- EPI ABRIL 2026 [ Ver PDF ]', './ley-5189/presupuesto/2026/20260430_EPI.pdf'],
+          ['- EPG MAYO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260531-1.pdf'],
+          ['- EPI MAYO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260531.pdf'],
+          ['- EPG JUNIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260630-1.pdf'],
+          ['- EPI JUNIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260630.pdf'],
+          ['- EPG JULIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260731-1.pdf'],
+          ['- EPI JULIO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260731.pdf'],
+          ['- EPG AGOSTO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260831.pdf'],
+          ['- EPI AGOSTO 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260831.pdf'],
+          ['- EPG SEPTIEMBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20260930.pdf'],
+          ['- EPI SETIEMBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20260930.pdf'],
+          ['- EPG OCTUBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPG_20261031.pdf'],
+          ['- EPI OCTUBRE 2026 [Ver PDF]', './ley-5189/presupuesto/2026/EPI_20261031.pdf'],
+        ],
+      },
+    ],
+  },
+  {
+    id: 'e',
+    title: 'e) Detalles de viajes nacionales e internacionales, que sean financiados con fondo públicos, incluyendo beneficiarios, destino objetivos del viaje',
+    subgroups: [
+      {
+        title: 'AÑO 2024',
+        columns: 4,
+        documents: Array.from({ length: 12 }, (_, index) => [
+          `- Rendición ${index + 1} [ Ver PDF ]`,
+          `./ley-5282/Rendicion-Mensual-${index + 1}_2024.pdf`,
+        ]),
+      },
+      {
+        title: 'AÑO 2025',
+        columns: 4,
+        documents: [
+          ['- Rendición 1 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-1.pdf'],
+          ['- Rendición 2 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-2.pdf'],
+          ['- Rendición 3 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-3-2025.pdf'],
+          ['- Rendición 4 [ Ver PDF ]', './ley-5282/Rendicion-Mensual-4-2025.pdf'],
+          ...Array.from({ length: 8 }, (_, index) => [
+            `- Rendición ${index + 5} [ Ver PDF ]`,
+            `./ley-5282/Rendicion-Mensual-${index + 5}-1.pdf`,
+          ]),
+        ],
+      },
+      {
+        title: 'AÑO 2026',
+        columns: 4,
+        documents: Array.from({ length: 10 }, (_, index) => [
+          `- Rendición ${index + 1} [ Ver PDF ]`,
+          `./ley-5282/Rendicion-Mensual-${index + 1}${index < 2 ? '-1' : ''}.pdf`,
+        ]),
+      },
+    ],
+  },
+  {
+    id: 'f',
+    title: 'f) Inventario de bienes muebles, inmuebles y vehículos con que cuenta la institución',
+    documents: [
+      ['- 2024 INVENTARIO DE BIENES DE USO FC 03', null],
+      ['-2025 FC 03 INVENTARIO DE BIENES DE USO', './ley-5189/inventario/FC-03-INVENTARIO-DE-BIENES-DE-USO_optimize.pdf'],
+    ],
+  },
+  {
+    id: 'g',
+    title: 'g) Listado completo de funcionarios comisionados a prestar servicios en otras instituciones, periodo de comisión y entidad de destino',
+    documents: [],
+  },
+  {
+    id: 'h',
+    title: 'h) Listado completo de funcionarios comisionados de otras instituciones, fecha de inicio y finalización de la comisión , entidad de origen y funciones que desempeñan.',
+    documents: [],
+  },
+  {
+    id: 'i',
+    title: 'i) Cualquier otra información que la entidad considere necesaria para dar a conocer',
+    documents: [],
+  },
+];
+
+const patipDocuments = [
+  { title: 'Nota a la Contraloría General de la República', url: './patip/1-NOTA-CGR.pdf' },
+  { title: 'Nota a la Contraloría General de la República 2026', url: './patip/NOTA-UTA-02-REMISION-A-CONTRALORIA-P-CATRIMESTRES.pdf' },
+  { title: 'Seguimiento PATIP Componente 1 Departamento de Transparencia', url: './patip/2-SEGUIMIENTO_PATIP-COMPONENTE-1-DEPARTAMENTO-DE-TRANSPARENCIA.pdf' },
+  { title: 'Seguimiento PATIP Componente 2 Departamento de Transparencia', url: './patip/3-SEGUIMIENTO_PATIP-COMPONENTE-2-DEPARTAMENTO-DE-TRANSPARENCIA.pdf' },
+  { title: 'Seguimiento PATIP Componente 3: Gestión de riesgos que puedan comprometer la Integridad Pública', url: './patip/4-SEGUIMIENTO-PATIP-COMPONENTE-3-DEL-PATIP-Gestion-de-riesgos-que-puedan-comprometer-la-Integridad-Publica.pdf' },
+  { title: 'Seguimiento PATIP Componente 4: Integridad y Ética Pública', url: './patip/5-SEGUIMIENTO-PATIP-COMPONENTE-4-DEL-PATIP-INTEGRIDAD-Y-ETICA-PUBLICA.pdf' },
+  { title: 'Seguimiento PATIP Componente 5: Iniciativas Adicionales en Integridad', url: './patip/SEGUIMIENTO-PATIP-COMPONENTE-5-DEL-PATIP-Iniciativas-Adicionales-en-Integridad.pdf' },
+  { title: 'Seguimiento PATIP Componente 1 Departamento de Transparencia 2026', url: './patip/COMPONENTE-1.pdf' },
+  { title: 'Seguimiento PATIP Componente 2 Departamento de Transparencia 2026', url: './patip/COMPONENTE-2.pdf' },
+  { title: 'Remisión del Primer Informe Cuatrimestral de Seguimiento', url: './patip/Remision-del-Primer-Informe-cuatrimestral-de-Seguimiento.pdf' },
+  { title: 'Campaña de Concienciación Setiembre 2025', url: './patip/CAMPANA-DE-CONCIENCIACION-09-09-25.pdf' },
+  { title: 'Campaña de Concienciación Diciembre 2025', url: './patip/campana-de-concienciacion-10-12-25.pdf' },
+  { title: 'Campaña de Concienciación Marzo 2026', url: './patip/CAMPANA-DE-CONCIENCIACION-21-03-26.pdf' },
+  { title: 'Campaña Luque Transparente Marzo 2026', url: './patip/CAMPANA-LUQUE-TRANSPARENTE-28-03-26.pdf' },
+  { title: 'Capacitación Ética Pública', url: './patip/CAPACITACION-EN-ETICA-PUBLICA.pdf' },
+  { title: 'Canal Digital de Participación Ciudadana', url: './patip/CANAL-DIGITAL-DE-PARTICIPACION-CIUDADANA.pdf' },
+  { title: 'Capacitación Ciudadana Enero 2026', url: './patip/CAPACITACION-CIUDADANA-24-01-26.pdf' },
+  { title: 'Capacitación Ciudadana Marzo 2026', url: './patip/CAPACITACION-CIUDADANA-07-03-26.pdf' },
+  { title: 'Componente 1: Atención de solicitudes de acceso a información', url: './patip/COMPONENTE-1-DEL-PATIP-Atencion-de-solicitudes-de-acceso-a-informacion.pdf' },
+  { title: 'Componente 1: Actualización del portal de transparencia', url: './patip/COMPONENTE-1-DEL-PATIP-Actualizacion-del-portal-de-transparencia.pdf' },
+  { title: 'Componente 1: Capacitación del Personal Municipal', url: './patip/COMPONENTE-1-DEL-PATIP-Capacitacion-del-personal-municipal.pdf' },
+  { title: 'Componente 1: Reporte del portal 20-12-2025', url: './patip/COMPONENTE-1-DEL-PATIP-REPORTE-DEL-PORTAL-20-12-2025.pdf' },
+  { title: 'Componentes 1 y 2: Promoción Derecho Ciudadano 08-08-25', url: './patip/COMPONENTE-1-Y-2-DEL-PATIP-PROMOCION-DEL-DERECHO-CUIDADANO-08-08-25.pdf' },
+  { title: 'Componentes 1 y 2: Promoción Derecho Ciudadano 17-12-25', url: './patip/COMPONENTE-1-Y-2-DEL-PATIP-PROMOCION-DERECHO-CIUDADANO-17-12-25.pdf' },
+  { title: 'Componentes 1 y 2: Promoción Derecho Ciudadano 13-10-25', url: './patip/COMPONENTE-1-Y-2DEL-PATIP-promocion-del-derecho-ciudadano-13-10-25.pdf' },
+  { title: 'Componente 2: Canal de Participación Ciudadana', url: './patip/COMPONENTE-2-DEL-PATIP-CANAL-DE-PARTICIPACION-CIUDADADNA-DE-LA-MUNICIPALIDA-DE-LUQUE.pdf' },
+  { title: 'Material para Capacitación de Funcionario: Derecho a la Información', url: './patip/MATERIAL-PARA-CAPACITACION-DE-FUNCIONARIO-DERECHO-A-LA-INFORMACION.pdf' },
+  { title: 'Material Compromiso Ciudadano', url: './patip/MATERIAL-TRIPTICO-ENTREGADO.pdf' },
+  { title: 'Memos a la Dirección de Administración y Finanzas: Convenios y Marcos', url: './patip/Memos-a-finanzas-convenios-marcos.pdf' },
+  { title: 'Respuesta de la Dirección de Administración y Finanzas: Convenios y Marcos', url: './patip/Resp.-de-finanzas-convenio-marco.pdf' },
+  { title: 'Reporte del Portal Unificado de Información Pública', url: './patip/REPORTE-DEL-PORTAL-UNIFICADO-DE-INFORMACION-PUBLICA.pdf' },
+];
+
+const mecipSections = [
+  { title: 'Ambiente de Control', files: ['ACTA-DE-COMPROMISO-1.pdf', 'RES.-IM-N%C2%B02343-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-CONTROL-INTERNO-1.pdf', 'RES.-IM-N%C2%B02379-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-ETICA-2.pdf', 'RES.-IM-N%C2%B02552-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-PTH.pdf', 'RES.-IM-N%C2%B02580-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-DEL-BUEN-GOBIERNO.pdf', 'RES.-IM.-N%C2%B0537-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-DE-MISION-Y-VISION.pdf', 'RESOLUCION-IM-N%C2%B03601-25-APROBACION-DE-PCI-V5.0-CON-ANEXO-1.pdf', 'RES.-IM-N%C2%B02379-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-ETICA-1.pdf', 'RES.-IM-N%C2%B03356-2025-APROBACION-DE-CODIGO-DE-ETICA-V5.0-CON-ANEXO.pdf', 'RES.-IM-N%C2%B03357-2025-ACUERDOS-Y-COMPROMISOS-ETICOS-VERSION-2.0-CON-ANEXO-1.pdf', 'RES.-IM-N%C2%B02580-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-DEL-BUEN-GOBIERNO-1.pdf', 'RES.-IM-N%C2%B03355-2025-APROBACION-DE-PBG-V4.0-CON-ANEXO.pdf', 'RES.-IM-N%C2%B02552-2024-POR-LA-CUAL-SE-ACTUALIZA-LA-CONFORMACION-DEL-COMITE-PTH-2.pdf', 'RES.-IM-N%C2%B03354-2025-APROBACION-DE-PTH-V3.0-CON-ANEXO.pdf'] },
+  { title: 'Control de la Planificación', files: ['PLAN-ESTRATEGICO-INSTITUCIONAL-DE-LA-MUNICIPALIDAD-DE-LUQUE-1.pdf', 'RESOLUCION-IM-N%C2%B0-415-2022-SOBRE-ACTUALIZACION-DEL-PEI-1.pdf', 'RES.-IM.-N%C2%B0425-2022-POR-LA-CUAL-SE-APRUEBA-EL-POI-CON-ANEXO.pdf', 'RES-IM-6338-3-21-POR-LA-CUAL-SE-ESTABLECE-LA-MISION-Y-VISION-INSTITUCIONAL.pdf', 'RES.-IM-N%C2%B02555-2025-APROBACION-DE-LA-CADENA-DE-VALOR-2.0.pdf', 'RES.-IM-N%C2%B02556-2025-APROBACION-DE-MAPA-DE-PROCESOS-V4.0-CON-ANEXO.pdf', 'RES.-IM-N%C2%B03473-2025-APROBACION-FORMATO-56-ORGANIGRAMA-ORIENTADO-A-LA-NRM-CON-ANEXO.pdf', 'RESOLUCION-I.M-N%C2%B0-3366-2024.pdf', 'RES.-IM-N%C2%B03366-2024-POR-LA-CUAL-SE-APRUEBA-EL-MANUAL-DE-FUNCIONES-CON-PERFILES-DE-CARGO-VERSION-5.0-Y-EL-ORGANIGRAMA-ORGANIZACIONAL-VERSION-3.0.pdf', 'RES.-IM-N%C2%B02845-2024-POR-LA-CUAL-SE-APRUEBA-LA-POLITICA-DE-ADMINISTRACION-DE-RIESGOS-VERSION-2.0.pdf'] },
+  { title: 'Control de la Implementación', files: ['RES.-IM-N%C2%B0191-2022-Manual-de-Politicas-Operacionales-de-la-Municipalidad-de-Luque.pdf', 'RES.-IM-N%C2%B03354-2025-APROBACION-DE-PTH-V3.0-CON-ANEXO.pdf', 'RES.-IM-N%C2%B03496-2024-POR-LA-CUAL-SE-APRUEBA-EL-PROCEDIMIENTO-CONTROL-DE-INFORMACION-DOCUMENTADA-VERSION-1.0.pdf', 'RES.-IM-N%C2%B0580-2025-POR-LA-CUAL-SE-APRUEBA-LA-POLITICA-DE-COMUNICACION-VERSION-3.0.pdf', 'RES.-IM.-N%C2%B04353-2024-QUE-APRUEBA-EL-TABLERO-DE-INDICADORES-VERSION-1.0.pdf'] },
+  { title: 'Control de la Evaluación', files: ['MATRIZ-DE-EVALUACION-CON-INFORME-DE-SCI-MECIP-ML-2025.pdf', 'NRM-2024_Municipalidad-de-Luque.pdf', 'NRM-2025_Municipalidad-de-Luque.pdf'] },
+  { title: 'Control para la Mejora', files: ['RES.-IM.-N%C2%B04847-2025-ANALISIS-CRITICO-DEL-SCI-CORRESPONDIENTE-AL-PERIODO-2025.pdf', 'NRM-2025_Municipalidad-de-Luque.pdf'] },
+];
+
+const formatMecipTitle = (file) => decodeURIComponent(file)
+  .replace(/\.pdf$/i, '')
+  .replaceAll('-', ' ')
+  .replaceAll('_', ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+
+export default function TransparenciaPage({
+  defaultTab = 'ordenanzas',
+  defaultFonacideView = false,
+  defaultNominaView = false,
+  defaultMecipView = false,
+  onBackToHome,
+}) {
   const [activeTab, setActiveTab] = useState(defaultTab);
   const [showFonacidePortal, setShowFonacidePortal] = useState(defaultFonacideView);
   const [fonacideYear, setFonacideYear] = useState('2024');
   const [selectedFonacideDoc, setSelectedFonacideDoc] = useState(null);
+  const [showNominaPortal, setShowNominaPortal] = useState(defaultNominaView);
+  const [nominaPeriodFilter, setNominaPeriodFilter] = useState('Todos');
+  const [selectedNominaDoc, setSelectedNominaDoc] = useState(null);
+  const [selectedLocalDoc, setSelectedLocalDoc] = useState(null);
+  const [showMecipPortal, setShowMecipPortal] = useState(defaultMecipView);
 
   useEffect(() => {
     setActiveTab(defaultTab);
+    setSelectedLocalDoc(null);
   }, [defaultTab]);
 
   useEffect(() => {
     setShowFonacidePortal(defaultFonacideView);
   }, [defaultFonacideView]);
 
+  useEffect(() => {
+    setShowNominaPortal(defaultNominaView);
+  }, [defaultNominaView]);
+
+  useEffect(() => {
+    setShowMecipPortal(defaultMecipView);
+  }, [defaultMecipView]);
+
   const handleTabChange = (tab) => {
     setActiveTab(tab);
+    setSelectedLocalDoc(null);
     setShowFonacidePortal(false);
+    setShowMecipPortal(false);
+    // La Ley 5189/14 abre directamente la nómina salarial, manteniendo
+    // visibles las botoneras principales de Transparencia.
+    const opensNominaPortal = tab === 'ley5189';
+    setShowNominaPortal(opensNominaPortal);
+    if (opensNominaPortal) {
+      setSelectedNominaDoc(null);
+      window.location.hash = '#ley-5189/nomina-salarial-vigente';
+      return;
+    }
     const map = {
       denuncias: '#denuncias-consultas',
       ordenanzas: '#ordenanzas-municipales',
@@ -217,24 +922,18 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
     setShowFonacidePortal(true);
     window.location.hash = '#fonacide/plan-obras-priorizadas';
   };
+
   const [docSearch, setDocSearch] = useState('');
   const [ordCategory, setOrdCategory] = useState('Todas');
   const [resSearch, setResSearch] = useState('');
   const [resYearFilter, setResYearFilter] = useState('todas');
   const [resCategory, setResCategory] = useState('Todas');
+  const [selectedOrdModal, setSelectedOrdModal] = useState(null);
   const [selectedResModal, setSelectedResModal] = useState(null);
   const [formSubmitted, setFormSubmitted] = useState(false);
-  const [complaintForm, setComplaintForm] = useState({
-    nombre: '',
-    cedula: '',
-    telefono: '',
-    email: '',
-    tipo: 'Denuncia por Servicios',
-    barrio: 'Centro',
-    detalle: '',
-  });
+  const [complaintForm, setComplaintForm] = useState(emptyComplaintForm);
 
-  // Las 16 Ordenanzas Oficiales de la Municipalidad de Luque extraídas del portal institucional
+  // Las 16 Ordenanzas Oficiales de la Municipalidad de Luque almacenadas localmente en el repositorio
   const ordenanzas = [
     {
       id: 'ord-09-2025',
@@ -244,8 +943,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'POR LA CUAL SE ESTABLECE EL PLAN DE ORDENAMIENTO URBANO Y TERRITORIAL DEL MUNICIPIO DE LUQUE',
       categoria: 'Planificación Urbana y Obras',
       anio: '2025',
-      fileUrl: '/ordenanzas/ordenanza-09-2025-pout.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/ORD-09.2025-POUT.pdf',
+      fileUrl: './ordenanzas/ordenanza-09-2025-pout.pdf',
       fileType: 'PDF Oficial',
       fileSize: '42.4 MB',
       descripcion: 'Establece las directrices y normativas del Plan de Ordenamiento Urbano y Territorial (POUT) de Luque, zonificación urbana, coeficientes de edificabilidad y protección de áreas verdes.',
@@ -258,8 +956,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'LA CUAL APRUEBA EL REGLAMENTO GENERAL DE TRANSITO DE LA CIUDAD DE LUQUE',
       categoria: 'Tránsito y Transporte',
       anio: '2024',
-      fileUrl: '/ordenanzas/ordenanza-05-2024-reglamento-transito.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ORDENANZA-MUNICIPAL-N%C2%B0-5-2024.pdf',
+      fileUrl: './ordenanzas/ordenanza-05-2024-reglamento-transito.pdf',
       fileType: 'PDF Oficial',
       fileSize: '394 KB',
       descripcion: 'Aprueba el reglamento general de tránsito de la ciudad de Luque: circulación vial, señalización, estacionamiento medido, sentido de calles y régimen de sanciones.',
@@ -272,8 +969,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'POR LA CUAL SE REGLAMENTA LA CONSTITUCIÓN, FUNCIONAMIENTO Y DURACIÓN DE LAS COMISIONES VECINALES DENTRO DEL MUNICIPIO DE LUQUE',
       categoria: 'Participación Ciudadana',
       anio: '2024',
-      fileUrl: '/ordenanzas/ordenanza-06-2024-comisiones-vecinales.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/ordenanza-06_2024.pdf',
+      fileUrl: './ordenanzas/ordenanza-06-2024-comisiones-vecinales.pdf',
       fileType: 'PDF Oficial',
       fileSize: '8.5 MB',
       descripcion: 'Reglamenta los requisitos para la asamblea constitutiva, funcionamiento democrático, personería municipal, duración de mandatos y rendición de cuentas de las comisiones vecinales barriales.',
@@ -286,8 +982,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'QUE REGLAMENTA LA PLANTACIÓN Y GESTIÓN DE ÁRBOLES EN VEREDAS',
       categoria: 'Medio Ambiente',
       anio: '2023',
-      fileUrl: '/ordenanzas/ordenanza-11-2023-arbolado-veredas.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ordenanza-11-2023-Arbolado-en-Veredas.pdf',
+      fileUrl: './ordenanzas/ordenanza-11-2023-arbolado-veredas.pdf',
       fileType: 'PDF Oficial',
       fileSize: '1.8 MB',
       descripcion: 'Normativa ambiental que regula las especies nativas aptas para veredas, distancias mínimas a cordones e infraestructura eléctrica, prohibición de especies destructivas y régimen sancionatorio.',
@@ -300,8 +995,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'SOBRE REAJUSTE DE TARIFAS POR EL SERVICIO DE RECOLECCIÓN DE TRANSPORTE Y DISPOSICIÓN FINAL DE RESIDUOS SÓLIDOS URBANOS EN LA CIUDAD DE LUQUE',
       categoria: 'Servicios Urbanos',
       anio: '2022',
-      fileUrl: '/ordenanzas/ordenanza-21-2022-residuos-solidos.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/ORDENANZA-21-2022-PG1-1.pdf',
+      fileUrl: './ordenanzas/ordenanza-21-2022-residuos-solidos.pdf',
       fileType: 'PDF Oficial',
       fileSize: '1.2 MB',
       descripcion: 'Actualiza el esquema tarifario municipal por el servicio de recolección de residuos domiciliarios y comerciales, transporte y tratamiento en disposición final.',
@@ -314,8 +1008,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'POR LA CUAL SE REGULA LA EMISIÓN DE RUIDOS MOLESTOS Y VIBRACIONES EN LA CIUDAD DE LUQUE',
       categoria: 'Medio Ambiente',
       anio: '2022',
-      fileUrl: '/ordenanzas/ordenanza-11-2022-ruidos-molestos.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ordenanza-11-2022-pg1.pdf',
+      fileUrl: './ordenanzas/ordenanza-11-2022-ruidos-molestos.pdf',
       fileType: 'PDF Oficial',
       fileSize: '1.5 MB',
       descripcion: 'Fija los decibeles máximos permitidos en zonas residenciales, mixtas e industriales, control acústico nocturno y régimen de sanciones por polución sonora.',
@@ -328,8 +1021,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'POR LA CUAL SE REGLAMENTA EL SUMARIO ADMINISTRATIVO POR QUEMA IRREGULAR DE TODO TIPO DE BASURA',
       categoria: 'Medio Ambiente',
       anio: '2017',
-      fileUrl: '/ordenanzas/ordenanza-14-2017-quema-basura.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ord.-14-17-Quema-de-basura.pdf',
+      fileUrl: './ordenanzas/ordenanza-14-2017-quema-basura.pdf',
       fileType: 'PDF Oficial',
       fileSize: '893 KB',
       descripcion: 'Establece el procedimiento sumarial ante el Juzgado de Faltas y fuertes sanciones económicas contra personas y comercios que quemen basura a cielo abierto.',
@@ -342,8 +1034,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'MODIFICACIÓN PARCIAL Y AMPLIACIÓN DEL ART. 10 DE LA ORDENANZA 15/2013',
       categoria: 'Comercio y Seguridad',
       anio: '2017',
-      fileUrl: '/ordenanzas/ordenanza-03-2017-modificacion-combustibles.jpeg',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/WhatsApp-Image-2024-10-18-at-9.57.23-AM.jpeg',
+      fileUrl: './ordenanzas/ordenanza-03-2017-modificacion-combustibles.jpeg',
       fileType: 'Escaneo Oficial (JPG)',
       fileSize: '299 KB',
       descripcion: 'Modifica y amplía las distancias y condiciones técnicas de seguridad requeridas para la habilitación de nuevas estaciones de servicios y expendio de combustibles.',
@@ -356,8 +1047,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'PROTECCIÓN DEL ARBOLADO DEL MUNICIPIO DE LUQUE',
       categoria: 'Medio Ambiente',
       anio: '2016',
-      fileUrl: '/ordenanzas/ordenanza-20-2016-proteccion-arbolado.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ordenenza-20-2016-Tala-y-Poda-sin-permiso.pdf',
+      fileUrl: './ordenanzas/ordenanza-20-2016-proteccion-arbolado.pdf',
       fileType: 'PDF Oficial',
       fileSize: '2.5 MB',
       descripcion: 'Protege el patrimonio arbóreo del municipio de Luque, prohibiendo la tala, poda severa o eliminación de árboles en áreas públicas o privadas sin autorización previa.',
@@ -370,8 +1060,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'REGULACIÓN DE CONTAMINANTES ATRIBUIDOS A LAS DESCARGAS DE RESIDUOS LÍQUIDOS A CUERPOS DE AGUA SUPERFICIALES, RED DE ALCANTARILLADO E INFILTRACIÓN DE TERRENO',
       categoria: 'Medio Ambiente',
       anio: '2016',
-      fileUrl: '/ordenanzas/ordenanza-13-2016-residuos-liquidos-aguas.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/ORDENANZA-13-16-PG1.pdf',
+      fileUrl: './ordenanzas/ordenanza-13-2016-residuos-liquidos-aguas.pdf',
       fileType: 'PDF Oficial',
       fileSize: '1.6 MB',
       descripcion: 'Control de parámetros fisicoquímicos y prohibición de descarga de contaminantes a arroyos, cuencas hídricas del municipio, alcantarillado sanitario e infiltración.',
@@ -384,8 +1073,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'SISTEMA DE PREVENCIÓN Y ATENCIÓN DE EMERGENCIAS Y DESASTRES DE LA CIUDAD DE LUQUE',
       categoria: 'Gestión de Riesgos',
       anio: '2014',
-      fileUrl: '/ordenanzas/ordenanza-52-2014-sistema-emergencias.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/ORDENANZA-52-20014-SISTEMA-DE-PREVENSION-EMERGENCIA.pdf',
+      fileUrl: './ordenanzas/ordenanza-52-2014-sistema-emergencias.pdf',
       fileType: 'PDF Oficial',
       fileSize: '746 KB',
       descripcion: 'Marco institucional de contingencia, comités de emergencia barriales y coordinación comunal con Bomberos Voluntarios y Cruz Roja ante desastres naturales.',
@@ -398,8 +1086,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'SOBRE DESINFECCIÓN DE LOCALES COMERCIALES, INDUSTRIALES, PROFESIONALES, VEHICULOS DE SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS Y LOCALES DE ESPECTACULOS PÚBLICOS',
       categoria: 'Salubridad e Higiene',
       anio: '2013',
-      fileUrl: '/ordenanzas/ordenanza-28-2013-desinfeccion-locales.jpg',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/a316f8e5-0e27-45b0-a0a9-5a2a00b367b0.jpg',
+      fileUrl: './ordenanzas/ordenanza-28-2013-desinfeccion-locales.jpg',
       fileType: 'Escaneo Oficial (JPG)',
       fileSize: '320 KB',
       descripcion: 'Obligatoriedad de desinfección, fumigación y desratización periódica en locales comerciales, colectivos del transporte público y sitios de concurrencia masiva.',
@@ -412,8 +1099,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'FUNCIONAMIENTO DE LAS GOMERIAS EN LA CIUDAD DE LUQUE',
       categoria: 'Comercio y Seguridad',
       anio: '2013',
-      fileUrl: '/ordenanzas/ordenanza-20-2013-gomerias.jpg',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/625d77e3-f5ea-4c29-b915-7e007dea9d28.jpg',
+      fileUrl: './ordenanzas/ordenanza-20-2013-gomerias.jpg',
       fileType: 'Escaneo Oficial (JPG)',
       fileSize: '307 KB',
       descripcion: 'Normas sanitarias de acopio techado de cubiertas en gomerías para prevenir criaderos de vectores del dengue y condiciones de seguridad laboral en talleres.',
@@ -426,8 +1112,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'QUE REGLAMENTA LA IMPLANTACIÓN, INSTRALACIÓN Y HABILITACIÓN DE LOS LOCALES DESTINADOS A LA PROVISIÓN,MANIPULEO, ALMACENAMIENTO Y COMERCIALIZACIÓN DE COMBUSTIBLES LÍQUIDOS Y/O GASEOSOS, LUBRICANTES Y ADITIVOS',
       categoria: 'Comercio y Seguridad',
       anio: '2013',
-      fileUrl: '/ordenanzas/ordenanza-15-2013-estaciones-combustibles.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/IMG_5669.pdf',
+      fileUrl: './ordenanzas/ordenanza-15-2013-estaciones-combustibles.pdf',
       fileType: 'PDF Oficial',
       fileSize: '3.9 MB',
       descripcion: 'Reglamenta la localización, almacenamiento, medidas contra incendios y manipuleo de hidrocarburos, lubricantes y gases inflamables.',
@@ -440,8 +1125,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'POR LA CUAL SE REGLAMENTA LA CONCESIÓN,EXPLOTACIÓN, PRESTACIÓN DE SERVICIOS Y CANCELACIÓN DE ITINERARIOS DEL TRANSPORTE PÚBLICO DE PASAJERPS, EN LA JURISDICCIÓN DE LA CIUDAD DE LUQUE',
       categoria: 'Tránsito y Transporte',
       anio: '2003',
-      fileUrl: '/ordenanzas/ordenanza-17-2003-transporte-publico.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/CamScanner-31-10-2024-11.27.pdf',
+      fileUrl: './ordenanzas/ordenanza-17-2003-transporte-publico.pdf',
       fileType: 'PDF Oficial',
       fileSize: '8.8 MB',
       descripcion: 'Reglamentación del sistema de transporte colectivo de pasajeros dentro de la jurisdicción municipal: itinerarios, pliegos, inspección vehicular y sanciones.',
@@ -454,8 +1138,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       tituloCompleto: 'POR LA CUAL SE REGLAMENTA LA ACTIVIDAD EDILICIA DE LA CIUDAD DE LUQUE Y SE ESTABLECE NORMAS TÉCNICAS DE SEGURIDAD, CONFORT, FUNCIONALIDAD Y ESTÉTICA',
       categoria: 'Planificación Urbana y Obras',
       anio: '1993',
-      fileUrl: '/ordenanzas/ordenanza-08-1993-actividad-edilicia.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/1712245612_8_Ord.N8-93pag.1.pdf',
+      fileUrl: './ordenanzas/ordenanza-08-1993-actividad-edilicia.pdf',
       fileType: 'PDF Oficial',
       fileSize: '1.7 MB',
       descripcion: 'Código edilicio fundacional: normas técnicas de seguridad de estructuras, retiros de fachada, ventilación, prevención contra siniestros y condiciones de habitabilidad.',
@@ -505,8 +1188,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2026',
       anio: '2026',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/compendio-resoluciones-2026.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2026-RESOLUCIONES-LEY-7089-23.pdf',
+      fileUrl: './resoluciones/compendio-resoluciones-2026.pdf',
       fileType: 'PDF Oficial',
       fileSize: '3.2 MB',
       fecha: '15 de Enero de 2026',
@@ -523,8 +1205,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2026',
       anio: '2026',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/compendio-resoluciones-2026.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2026-RESOLUCIONES-LEY-7089-23.pdf',
+      fileUrl: './resoluciones/compendio-resoluciones-2026.pdf',
       fileType: 'PDF Oficial',
       fileSize: '3.2 MB',
       fecha: '28 de Enero de 2026',
@@ -541,8 +1222,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2026',
       anio: '2026',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/compendio-resoluciones-2026.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2026-RESOLUCIONES-LEY-7089-23.pdf',
+      fileUrl: './resoluciones/compendio-resoluciones-2026.pdf',
       fileType: 'PDF Oficial',
       fileSize: '3.2 MB',
       fecha: '10 de Enero de 2026',
@@ -559,8 +1239,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2026',
       anio: '2026',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/compendio-resoluciones-2026.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2026-RESOLUCIONES-LEY-7089-23.pdf',
+      fileUrl: './resoluciones/compendio-resoluciones-2026.pdf',
       fileType: 'PDF Oficial',
       fileSize: '3.2 MB',
       fecha: '05 de Enero de 2026',
@@ -577,8 +1256,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2026',
       anio: '2024–2026',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/resolucion-06-2024-administrador-contratos.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Resolucion-6-2024.pdf',
+      fileUrl: './resoluciones/resolucion-06-2024-administrador-contratos.pdf',
       fileType: 'PDF Oficial',
       fileSize: '674 KB',
       fecha: 'Vigencia Plurianual 2024-2026',
@@ -597,8 +1275,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/compendio-resoluciones-2025.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2025-RESOLUCIONES-LEY-7089-2023.pdf',
+      fileUrl: './resoluciones/compendio-resoluciones-2025.pdf',
       fileType: 'PDF Oficial',
       fileSize: '2.6 MB',
       fecha: '18 de Noviembre de 2025',
@@ -615,8 +1292,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/resolucion-03-2024-contrataciones.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Resolucion-3-24.pdf',
+      fileUrl: './resoluciones/resolucion-03-2024-contrataciones.pdf',
       fileType: 'PDF Oficial',
       fileSize: '8.6 MB',
       fecha: '24 de Septiembre de 2025',
@@ -633,8 +1309,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/compendio-resoluciones-2025.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2025-RESOLUCIONES-LEY-7089-2023.pdf',
+      fileUrl: './resoluciones/compendio-resoluciones-2025.pdf',
       fileType: 'PDF Oficial',
       fileSize: '2.6 MB',
       fecha: '12 de Agosto de 2025',
@@ -651,8 +1326,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/ejecucion-ingresos-cuatrimestre.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Ejecucion-de-Ingreso-Primer-Cuatrimestre.pdf',
+      fileUrl: './resoluciones/ejecucion-ingresos-cuatrimestre.pdf',
       fileType: 'PDF Oficial',
       fileSize: '211 KB',
       fecha: '15 de Julio de 2025',
@@ -669,8 +1343,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2024–2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/resolucion-04-2024-pac.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Resolucion-4-2024.pdf',
+      fileUrl: './resoluciones/resolucion-04-2024-pac.pdf',
       fileType: 'PDF Oficial',
       fileSize: '749 KB',
       fecha: 'Aprobación PAC Municipal',
@@ -687,8 +1360,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2024–2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/resolucion-02-2024-comision-suministros.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Resolucion-2-24.pdf',
+      fileUrl: './resoluciones/resolucion-02-2024-comision-suministros.pdf',
       fileType: 'PDF Oficial',
       fileSize: '1.08 MB',
       fecha: 'Conformación de Comisión',
@@ -705,8 +1377,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2024–2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/resolucion-03-2024-contrataciones.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Resolucion-3-24.pdf',
+      fileUrl: './resoluciones/resolucion-03-2024-contrataciones.pdf',
       fileType: 'PDF Oficial',
       fileSize: '8.59 MB',
       fecha: 'Reglamentación Normativa',
@@ -723,10 +1394,9 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2024–2025',
       tipo: 'Administrativa',
-      fileUrl: '/resoluciones/compendio-resoluciones-2025.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/Resolucion-331.pdf',
+      fileUrl: './resoluciones/resolucion-331-2024-las-residentas.pdf',
       fileType: 'PDF Oficial',
-      fileSize: '2.6 MB',
+      fileSize: '655 KB',
       fecha: 'Reconocimiento Comunal',
       dependencia: 'Dirección de Participación Ciudadana',
       descripcion: 'Otorga personería vecinal municipal para canalizar pedidos barriales, empedrados y plazas en la 1ª Compañía Campo Grande.',
@@ -743,8 +1413,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2026',
       anio: '2026',
       tipo: 'Especial',
-      fileUrl: '/resoluciones/altas-y-bajas-2026-ley-7089.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2026-RESOLUCIONES-LEY-7089-23.pdf',
+      fileUrl: './resoluciones/altas-y-bajas-2026-ley-7089.pdf',
       fileType: 'PDF Oficial Firmado',
       fileSize: '3.2 MB',
       fecha: 'Ejercicio Fiscal 2026',
@@ -761,8 +1430,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2025',
       tipo: 'Especial',
-      fileUrl: '/resoluciones/altas-y-bajas-2025-ley-7089.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2025-RESOLUCIONES-LEY-7089-2023.pdf',
+      fileUrl: './resoluciones/altas-y-bajas-2025-ley-7089.pdf',
       fileType: 'PDF Oficial Firmado',
       fileSize: '2.6 MB',
       fecha: 'Ejercicio Fiscal 2025',
@@ -779,10 +1447,9 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
       ejercicio: '2025',
       anio: '2024–2025',
       tipo: 'Especial',
-      fileUrl: '/resoluciones/altas-y-bajas-2025-ley-7089.pdf',
-      oficialUrl: 'https://www.luque.gov.py/wp-content/uploads/2019/09/RESOLUCION-I.M-N°-3366-2024.pdf',
+      fileUrl: './resoluciones/resolucion-3366-2024-organigrama.pdf',
       fileType: 'PDF Oficial',
-      fileSize: '4.2 MB',
+      fileSize: '782 KB',
       fecha: 'Estructura Vigente',
       dependencia: 'Gabinete Municipal',
       descripcion: 'Disposición fundamental que delimita las líneas jerárquicas, atribuciones y cargos de dirección y jefaturas del Gobierno Municipal de Luque.',
@@ -827,6 +1494,167 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
     e.preventDefault();
     setFormSubmitted(true);
   };
+
+  const startNewComplaint = () => {
+    setComplaintForm(emptyComplaintForm);
+    setFormSubmitted(false);
+  };
+
+  const renderIncisoItem = ([title, target, tabTarget], key, groupTitle) => {
+    if (tabTarget) {
+      return (
+        <a
+          key={key}
+          href={target}
+          className="ley5282-document-button"
+          onClick={() => handleTabChange(tabTarget)}
+        >
+          <FolderOpen size={18} aria-hidden="true" />
+          <span>{title}</span>
+          <ArrowLeft size={16} style={{ transform: 'rotate(180deg)' }} aria-hidden="true" />
+        </a>
+      );
+    }
+    if (!target) {
+      return (
+        <button
+          key={key}
+          type="button"
+          className="ley5282-document-button ley5189-document-disabled"
+          disabled
+          title="Documento aún no publicado en origen"
+        >
+          <FileText size={18} aria-hidden="true" />
+          <span>{title}</span>
+        </button>
+      );
+    }
+    return (
+      <button
+        key={key}
+        type="button"
+        className="ley5282-document-button"
+        onClick={() => setSelectedLocalDoc({ title, url: target, group: groupTitle })}
+      >
+        <FileText size={18} aria-hidden="true" />
+        <span>{title}</span>
+        <Eye size={17} aria-hidden="true" />
+      </button>
+    );
+  };
+
+  const renderIncisosSection = ({ titleId, eyebrow, heading, lead, items }) => (
+    <section className="ley5282-documents" aria-labelledby={titleId}>
+      <div className="ley5282-documents-heading ley5189-documents-heading">
+        <div>
+          <span className="eyebrow-accent">{eyebrow}</span>
+          <h3 id={titleId}>{heading}</h3>
+          <p className="ley5189-incisos-lead">{lead}</p>
+        </div>
+      </div>
+
+      <div className="ley5282-documents-groups">
+        {items.map((inciso) => {
+          const docCount = inciso.subgroups
+            ? inciso.subgroups.reduce((acc, sg) => acc + sg.documents.length, 0)
+            : (inciso.documents?.length || 0);
+
+          return (
+            <details key={inciso.id} className="ley5282-document-group">
+              <summary>
+                <span>{inciso.title}</span>
+                <small>
+                  {docCount > 0
+                    ? `${docCount} documento${docCount !== 1 ? 's' : ''}`
+                    : 'Sin archivos cargados'}
+                </small>
+              </summary>
+
+              {inciso.subgroups ? (
+                <div className="ley5189-subgroups">
+                  {inciso.subgroups.map((subgroup) => (
+                    <div key={`${inciso.id}-${subgroup.title}`} className="ley5189-subgroup">
+                      <h4 className="ley5189-subgroup-title">{subgroup.title}</h4>
+                      <div
+                        className={`ley5282-document-list${subgroup.columns === 4 ? ' ley5189-document-list-4' : ''}`}
+                      >
+                        {subgroup.documents.map((doc, idx) =>
+                          renderIncisoItem(
+                            doc,
+                            `${inciso.id}-${subgroup.title}-${idx}`,
+                            `${inciso.title} · ${subgroup.title}`,
+                          ),
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : inciso.documents && inciso.documents.length > 0 ? (
+                <div className="ley5282-document-list">
+                  {inciso.documents.map((doc, idx) =>
+                    renderIncisoItem(doc, `${inciso.id}-${idx}`, inciso.title),
+                  )}
+                </div>
+              ) : (
+                <p className="ley5189-empty-note">Sin documentos cargados en este inciso.</p>
+              )}
+            </details>
+          );
+        })}
+      </div>
+    </section>
+  );
+
+  const renderLocalPdfModal = (modalId) =>
+    selectedLocalDoc && (
+      <div
+        className="resolucion-modal-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby={modalId}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) setSelectedLocalDoc(null);
+        }}
+      >
+        <div className="resolucion-modal-container gestion-detail-modal">
+          <div className="resolucion-modal-header">
+            <div>
+              <span className="document-category-badge">{selectedLocalDoc.group}</span>
+              <h3 id={modalId}>{selectedLocalDoc.title}</h3>
+            </div>
+            <button
+              type="button"
+              className="resolucion-modal-close"
+              onClick={() => setSelectedLocalDoc(null)}
+              aria-label="Cerrar visor PDF"
+            >
+              <X size={20} />
+            </button>
+          </div>
+          <div className="gestion-pdf-viewer-frame">
+            <iframe
+              src={selectedLocalDoc.url}
+              title={selectedLocalDoc.title}
+              style={{ width: '100%', height: '500px', border: 0, display: 'block' }}
+            />
+          </div>
+          <div className="ley5282-modal-actions">
+            <button
+              type="button"
+              className="btn btn-outline-dark"
+              onClick={() => setSelectedLocalDoc(null)}
+            >
+              <ArrowLeft size={15} />
+              <span>Volver al listado</span>
+            </button>
+            <a href={selectedLocalDoc.url} download className="btn btn-navy">
+              <Download size={15} />
+              <span>Descargar PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    );
 
   return (
     <div className="subpage-view">
@@ -936,7 +1764,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                       Se ha generado tu número de expediente de seguimiento: <strong>#LUQ-2026-{Math.floor(1000 + Math.random() * 9000)}</strong>.
                       Un funcionario de la Unidad de Transparencia se comunicará contigo vía correo o teléfono en un plazo máximo de 48 horas hábiles.
                     </p>
-                    <button className="btn btn-navy" onClick={() => setFormSubmitted(false)}>
+                    <button className="btn btn-navy" onClick={startNewComplaint}>
                       Cargar otra consulta o denuncia
                     </button>
                   </div>
@@ -992,9 +1820,11 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                       <div className="form-group">
                         <label>Tipo de Requerimiento</label>
                         <select
+                          required
                           value={complaintForm.tipo}
                           onChange={(e) => setComplaintForm({ ...complaintForm, tipo: e.target.value })}
                         >
+                          <option value="" disabled>Seleccioná el tipo de requerimiento</option>
                           <option>Denuncia por Servicios Públicos (Baches, Basura)</option>
                           <option>Reclamo por Tránsito o Estacionamiento</option>
                           <option>Denuncia sobre Conducta Funcional / Ética</option>
@@ -1066,10 +1896,10 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     </div>
                   </div>
                   <div className="ord-stat-item">
-                    <ExternalLink size={22} className="ord-stat-icon" />
+                    <FolderOpen size={22} className="ord-stat-icon" />
                     <div>
-                      <strong>Acceso Directo y Fuente</strong>
-                      <span>Copias de descarga local y enlace a servidor oficial</span>
+                      <strong>Repositorio Local Directo</strong>
+                      <span>Visualización y descarga dentro del portal municipal</span>
                     </div>
                   </div>
                 </div>
@@ -1149,25 +1979,24 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                             </td>
                             <td>
                               <div className="ord-actions-stack">
+                                <button
+                                  type="button"
+                                  className="btn-download-doc"
+                                  style={{ background: '#0b2265', color: '#ffffff', border: 'none', cursor: 'pointer' }}
+                                  onClick={() => setSelectedOrdModal(ord)}
+                                  title={`Visualizar ${ord.numero} dentro del portal`}
+                                >
+                                  <Eye size={14} />
+                                  <span>Visualizar</span>
+                                </button>
                                 <a
                                   href={ord.fileUrl}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
+                                  download
                                   className="btn-download-doc"
-                                  title={`Abrir y descargar copia digitalizada de ${ord.numero}`}
+                                  title={`Descargar copia digitalizada de ${ord.numero}`}
                                 >
                                   <Download size={14} />
                                   <span>Descargar {ord.fileType.includes('PDF') ? 'PDF' : 'Doc'}</span>
-                                </a>
-                                <a
-                                  href={ord.oficialUrl}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="btn-source-doc"
-                                  title="Ver archivo original en servidor oficial luque.gov.py"
-                                >
-                                  <ExternalLink size={12} />
-                                  <span>Fuente Oficial</span>
                                 </a>
                               </div>
                             </td>
@@ -1192,6 +2021,106 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     >
                       Restablecer Filtros
                     </button>
+                  </div>
+                )}
+
+                {/* MODAL LOCAL DE VISUALIZACIÓN DE ORDENANZA */}
+                {selectedOrdModal && (
+                  <div
+                    className="resolucion-modal-backdrop"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="ordenanza-modal-title"
+                    onClick={(e) => {
+                      if (e.target === e.currentTarget) setSelectedOrdModal(null);
+                    }}
+                  >
+                    <div className="resolucion-modal-container gestion-detail-modal">
+                      <div className="resolucion-modal-header">
+                        <div>
+                          <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
+                            <span style={{ background: '#f5a623', color: '#0b2265', fontWeight: '800', fontSize: '0.75rem', padding: '3px 8px', borderRadius: '4px', textTransform: 'uppercase' }}>
+                              {selectedOrdModal.numero}
+                            </span>
+                            <span style={{ background: 'rgba(255,255,255,0.2)', color: '#ffffff', fontSize: '0.75rem', padding: '3px 8px', borderRadius: '4px' }}>
+                              {selectedOrdModal.categoria} · Año {selectedOrdModal.anio}
+                            </span>
+                          </div>
+                          <h3 id="ordenanza-modal-title">{selectedOrdModal.titulo}</h3>
+                        </div>
+                        <button
+                          type="button"
+                          className="resolucion-modal-close"
+                          onClick={() => setSelectedOrdModal(null)}
+                          aria-label="Cerrar modal"
+                        >
+                          <X size={20} />
+                        </button>
+                      </div>
+
+                      <div className="resolucion-modal-body">
+                        <div className="resolucion-decreto-box">
+                          <h4>Texto de Ordenanza</h4>
+                          <p>{selectedOrdModal.tituloCompleto}</p>
+                        </div>
+
+                        <p style={{ fontSize: '0.9rem', color: '#475569', lineHeight: 1.6, marginBottom: '1rem' }}>
+                          {selectedOrdModal.descripcion}
+                        </p>
+
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.75rem' }}>
+                          <h4 style={{ fontSize: '0.9rem', color: '#0b2265', fontWeight: '700', display: 'flex', alignItems: 'center', gap: '6px', margin: 0 }}>
+                            <FileText size={16} /> Visor Digital Local ({selectedOrdModal.fileType} · {selectedOrdModal.fileSize})
+                          </h4>
+                          <a
+                            href={selectedOrdModal.fileUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn-source-doc"
+                          >
+                            <Eye size={14} />
+                            <span>Abrir en pestaña</span>
+                          </a>
+                        </div>
+
+                        {selectedOrdModal.fileUrl.toLowerCase().endsWith('.pdf') ? (
+                          <div className="gestion-pdf-viewer-frame">
+                            <iframe
+                              src={selectedOrdModal.fileUrl}
+                              title={`Visor ${selectedOrdModal.numero}`}
+                              style={{ width: '100%', height: '480px', border: 0, display: 'block' }}
+                            />
+                          </div>
+                        ) : (
+                          <div className="gestion-pdf-viewer-frame" style={{ padding: '0.75rem', textAlign: 'center' }}>
+                            <img
+                              src={selectedOrdModal.fileUrl}
+                              alt={selectedOrdModal.titulo}
+                              style={{ maxWidth: '100%', maxHeight: '520px', margin: '0 auto', borderRadius: '6px' }}
+                            />
+                          </div>
+                        )}
+                      </div>
+
+                      <div className="resolucion-modal-footer">
+                        <a
+                          href={selectedOrdModal.fileUrl}
+                          download
+                          className="btn btn-gold"
+                          style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}
+                        >
+                          <Download size={16} />
+                          <span>Descargar Copia Digital ({selectedOrdModal.fileSize})</span>
+                        </a>
+                        <button
+                          type="button"
+                          className="btn btn-outline-navy"
+                          onClick={() => setSelectedOrdModal(null)}
+                        >
+                          Cerrar
+                        </button>
+                      </div>
+                    </div>
                   </div>
                 )}
               </div>
@@ -1226,10 +2155,10 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     </div>
                   </div>
                   <div className="ord-stat-item">
-                    <ExternalLink size={22} className="ord-stat-icon" />
+                    <FolderOpen size={22} className="ord-stat-icon" />
                     <div>
-                      <strong>Acceso y Servidor Oficial</strong>
-                      <span>Copias digitalizadas locales y servidor luque.gov.py</span>
+                      <strong>Repositorio Local Directo</strong>
+                      <span>Visualización y descarga dentro del portal municipal</span>
                     </div>
                   </div>
                 </div>
@@ -1259,7 +2188,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                         <span>Consultar Resoluciones 2026 ({resoluciones.filter((r) => r.ejercicio === '2026').length})</span>
                       </button>
                       <a
-                        href="/resoluciones/compendio-resoluciones-2026.pdf"
+                        href="./resoluciones/compendio-resoluciones-2026.pdf"
                         download="Compendio_Resoluciones_2026_Municipalidad_Luque.pdf"
                         className="btn-res-action secondary"
                       >
@@ -1267,13 +2196,13 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                         <span>Descargar Compendio 2026 (PDF)</span>
                       </a>
                       <a
-                        href="https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2026-RESOLUCIONES-LEY-7089-23.pdf"
+                        href="./resoluciones/altas-y-bajas-2026-ley-7089.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-res-action outline-gold"
                       >
-                        <ExternalLink size={14} />
-                        <span>Fuente Oficial</span>
+                        <Eye size={14} />
+                        <span>Abrir Altas y Bajas 2026 (PDF)</span>
                       </a>
                     </div>
                   </div>
@@ -1301,7 +2230,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                         <span>Consultar Resoluciones 2025 ({resoluciones.filter((r) => r.ejercicio === '2025').length})</span>
                       </button>
                       <a
-                        href="/resoluciones/compendio-resoluciones-2025.pdf"
+                        href="./resoluciones/compendio-resoluciones-2025.pdf"
                         download="Compendio_Resoluciones_2025_Municipalidad_Luque.pdf"
                         className="btn-res-action secondary"
                       >
@@ -1309,13 +2238,13 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                         <span>Descargar Compendio 2025 (PDF)</span>
                       </a>
                       <a
-                        href="https://www.luque.gov.py/wp-content/uploads/2026/03/ALTAS-Y-BAJAS-2025-RESOLUCIONES-LEY-7089-2023.pdf"
+                        href="./resoluciones/altas-y-bajas-2025-ley-7089.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-res-action outline-gold"
                       >
-                        <ExternalLink size={14} />
-                        <span>Fuente Oficial</span>
+                        <Eye size={14} />
+                        <span>Abrir Altas y Bajas 2025 (PDF)</span>
                       </a>
                     </div>
                   </div>
@@ -1333,20 +2262,16 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     </p>
                     <div className="resolucion-actions-stack">
                       <a
-                        href="/resoluciones/altas-y-bajas-2026-ley-7089.pdf"
+                        href="./resoluciones/altas-y-bajas-2026-ley-7089.pdf"
                         download="Altas_y_Bajas_2026_Ley_7089_Luque.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
                         className="btn-res-action accent"
                       >
                         <Download size={15} />
                         <span>Descargar Altas y Bajas 2026 (PDF • 3.2 MB)</span>
                       </a>
                       <a
-                        href="/resoluciones/altas-y-bajas-2025-ley-7089.pdf"
+                        href="./resoluciones/altas-y-bajas-2025-ley-7089.pdf"
                         download="Altas_y_Bajas_2025_Ley_7089_Luque.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
                         className="btn-res-action secondary"
                       >
                         <Download size={15} />
@@ -1506,16 +2431,6 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                                   <Download size={14} />
                                   <span>Descargar PDF</span>
                                 </a>
-                                <a
-                                  href={res.oficialUrl}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="btn-source-doc"
-                                  title="Ver archivo original en servidor oficial luque.gov.py"
-                                >
-                                  <ExternalLink size={12} />
-                                  <span>Fuente Oficial</span>
-                                </a>
                               </div>
                             </td>
                           </tr>
@@ -1639,14 +2554,14 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                       <span>Descargar Copia Digital ({selectedResModal.fileSize})</span>
                     </a>
                     <a
-                      href={selectedResModal.oficialUrl}
+                      href={selectedResModal.fileUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn btn-navy"
                       style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}
                     >
-                      <ExternalLink size={16} />
-                      <span>Fuente Oficial</span>
+                      <Eye size={16} />
+                      <span>Abrir PDF en pestaña</span>
                     </a>
                     <button
                       className="btn btn-outline-navy"
@@ -1692,7 +2607,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                       <small>Enviado a la Contraloría General de la República y Ministerio de Economía</small>
                     </div>
                     <a
-                      href="/resoluciones/ejecucion-gastos-cuatrimestre.pdf"
+                      href="./resoluciones/ejecucion-gastos-cuatrimestre.pdf"
                       download="Informe_Ejecucion_FONACIDE_Luque.pdf"
                       className="btn-download-doc"
                     >
@@ -1722,7 +2637,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                 <div className="fonacide-hero-banner">
                   <div className="fonacide-hero-brand">
                     <div className="fonacide-hero-logo-box">
-                      <img src="/fonacide/FONACIDE.png" alt="Consejo del FONACIDE Luque" />
+                      <img src="./fonacide/FONACIDE.png" alt="Consejo del FONACIDE Luque" />
                     </div>
                     <div className="fonacide-hero-text">
                       <span className="fonacide-hero-eyebrow">CONSEJO DEL FONACIDE · RENDICIÓN DE CUENTAS</span>
@@ -1951,11 +2866,21 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     <span>Descargar Balance General y Cuadro de Ejecución Anual (PDF)</span>
                   </a>
                 </div>
+
+                {renderIncisosSection({
+                  titleId: 'presupuesto-documents-title',
+                  eyebrow: 'DOCUMENTACIÓN LOCAL · INFORME DE INGRESOS Y GASTOS',
+                  heading: 'PRESUPUESTO GENERAL',
+                  lead: 'Informes cuatrimestrales de ingresos y gastos y presupuestos generales disponibles localmente por período (2020–2026), sin redirecciones externas.',
+                  items: presupuestoDocumentGroups,
+                })}
+
+                {renderLocalPdfModal('presupuesto-pdf-modal-title')}
               </div>
             )}
 
             {/* 6. PATIP (PLAN ANUAL DE TRANSPARENCIA) */}
-            {activeTab === 'patip' && (
+            {activeTab === 'patip' && !showMecipPortal && (
               <div className="trans-panel">
                 <div className="section-header-compact">
                   <span className="eyebrow-accent">INTEGRIDAD Y CONTROL INTERNO</span>
@@ -1968,35 +2893,77 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     <ShieldCheck size={28} className="patip-icon" />
                     <h3>Matriz de Cumplimiento PATIP</h3>
                     <p>Evaluación semestral de los 10 estándares de integridad pública, canales de denuncia y código de ética.</p>
-                    <a
-                      href="https://informacionpublica.paraguay.gov.py/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-link"
-                    >
-                      <span>Ver Matriz en Portal Nacional</span> →
-                    </a>
+                    <span className="patip-local-badge">{patipDocuments.length} documentos PDF disponibles localmente</span>
                   </div>
                   <div className="patip-detail-card">
                     <FolderOpen size={28} className="patip-icon" />
                     <h3>Control Interno Institucional MECIP</h3>
                     <p>Manuales de procedimientos, mapas de riesgos operativos y protocolos de auditoría interna continua.</p>
                     <a
-                      href="https://www.luque.gov.py/transparencia/"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="#patip/control-interno-mecip"
                       className="btn-link"
                     >
                       <span>Ver Informes en Portal Comunal</span> →
                     </a>
                   </div>
                 </div>
+
+                <div className="patip-documents-section">
+                  <div className="patip-documents-heading">
+                    <div>
+                      <span className="eyebrow-accent">DOCUMENTACIÓN OFICIAL</span>
+                      <h3>Documentos de Matriz de Cumplimiento PATIP</h3>
+                    </div>
+                    <span>{patipDocuments.length} archivos locales</span>
+                  </div>
+                  <div className="patip-documents-grid">
+                    {patipDocuments.map((document) => (
+                      <a
+                        key={document.url}
+                        href={document.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="patip-document-link"
+                      >
+                        <FileText size={18} />
+                        <span>{document.title}</span>
+                        <span className="gestion-pdf-tag">PDF</span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {activeTab === 'patip' && showMecipPortal && (
+              <div className="trans-panel mecip-portal-panel">
+                <div className="section-header-compact">
+                  <span className="eyebrow-accent">CONTROL INTERNO INSTITUCIONAL</span>
+                  <h2>Documentación MECIP</h2>
+                  <p>Políticas, resoluciones, planes y documentos oficiales del Sistema de Control Interno de la Municipalidad de Luque.</p>
+                </div>
+                <div className="mecip-sections">
+                  {mecipSections.map((section) => (
+                    <section className="mecip-section" key={section.title}>
+                      <h3>{section.title}</h3>
+                      <div className="patip-documents-grid">
+                        {section.files.map((file) => (
+                          <a key={`${section.title}-${file}`} href={`./mecip/${file}`} target="_blank" rel="noopener noreferrer" className="patip-document-link">
+                            <FileText size={18} />
+                            <span>{formatMecipTitle(file)}</span>
+                            <span className="gestion-pdf-tag">PDF</span>
+                          </a>
+                        ))}
+                      </div>
+                    </section>
+                  ))}
+                </div>
               </div>
             )}
 
             {/* 7. LEY 5189/14 (SALARIOS Y REMUNERACIONES) */}
             {activeTab === 'ley5189' && (
-              <div className="trans-panel">
+              <div className="trans-panel ley5189-intro-panel">
                 <div className="section-header-compact">
                   <span className="eyebrow-accent">TRANSPARENCIA RETRIBUTIVA</span>
                   <h2>Cumplimiento de la Ley 5189/2014</h2>
@@ -2013,12 +2980,10 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
 
                 <div className="salary-month-buttons">
                   <a
-                    href="https://www.luque.gov.py/ley-5189-14/"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="#ley-5189/nomina-salarial-vigente"
                     className="btn btn-outline-navy"
                   >
-                    <ExternalLink size={15} /> Nómina Salarial Vigente
+                    <Eye size={15} /> Nómina Salarial Vigente
                   </a>
                   <a
                     href="/resoluciones/altas-y-bajas-2026-ley-7089.pdf"
@@ -2028,7 +2993,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     <Download size={15} /> Estructura y Cuadro de Personal Directivo 2026 (PDF)
                   </a>
                   <a
-                    href="https://informacionpublica.paraguay.gov.py/"
+                    href="https://informacionpublica.paraguay.gov.py/#!/solicitud/list"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn btn-outline-navy"
@@ -2036,6 +3001,200 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     <ExternalLink size={15} /> Portal Unificado de Datos Abiertos
                   </a>
                 </div>
+
+                {renderIncisosSection({
+                  titleId: 'ley5189-incisos-title',
+                  eyebrow: 'DOCUMENTACIÓN LOCAL · ARTÍCULOS E INCISOS',
+                  heading: 'Información Pública Obligatoria — Ley 5189/2014',
+                  lead: 'Que establece la obligatoriedad de la provisión de informaciones en el uso de los recursos públicos sobre remuneraciones y otras retribuciones asignadas al servidor público de la República del Paraguay.',
+                  items: ley5189Incisos,
+                })}
+
+                {renderLocalPdfModal('ley5189-pdf-modal-title')}
+              </div>
+            )}
+
+            {activeTab === 'ley5189' && showNominaPortal && (
+              <div className="trans-panel fonacide-portal-panel">
+                <div className="fonacide-hero-banner">
+                  <div className="fonacide-hero-brand">
+                    <div className="fonacide-hero-logo-box">
+                      <img src="./Logo_nuevo_muni_.png" alt="Municipalidad de Luque - Ley 5189/2014" />
+                    </div>
+                    <div className="fonacide-hero-text">
+                      <span className="fonacide-hero-eyebrow">CUMPLIMIENTO DE LA LEY 5189/2014 · TRANSPARENCIA RETRIBUTIVA</span>
+                      <h2>Nómina Salarial Vigente</h2>
+                      <p>
+                        Planillas mensuales y resúmenes anuales de salarios de funcionarios disponibles directamente
+                        dentro de nuestro portal municipal (Períodos 2022–2026).
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="fonacide-year-tabs" role="tablist" aria-label="Seleccionar período de Nómina Salarial">
+                  <button
+                    type="button"
+                    className={nominaPeriodFilter === 'Todos' ? 'active' : ''}
+                    onClick={() => setNominaPeriodFilter('Todos')}
+                    role="tab"
+                    aria-selected={nominaPeriodFilter === 'Todos'}
+                  >
+                    Todos los Períodos
+                  </button>
+                  {nominaSalarialPeriods.map(({ period }) => (
+                    <button
+                      type="button"
+                      key={period}
+                      className={nominaPeriodFilter === period ? 'active' : ''}
+                      onClick={() => setNominaPeriodFilter(period)}
+                      role="tab"
+                      aria-selected={nominaPeriodFilter === period}
+                    >
+                      {period}
+                    </button>
+                  ))}
+                </div>
+
+                {nominaSalarialPeriods
+                  .filter(({ period }) => nominaPeriodFilter === 'Todos' || period === nominaPeriodFilter)
+                  .map(({ period, subtitle, columns }) => (
+                    <div className="fonacide-year-section" key={period}>
+                      <div className="fonacide-year-heading">
+                        <h3>{period}</h3>
+                        <span>{subtitle}</span>
+                      </div>
+                      <div className="ley5282-documents-groups">
+                        {columns.map((col) => (
+                          <details className="ley5282-document-group" key={col.name}>
+                            <summary>
+                              <span>{col.name}</span>
+                              <small>
+                                {col.documents.length} documento{col.documents.length !== 1 ? 's' : ''}
+                              </small>
+                            </summary>
+                            <div className="ley5282-document-list">
+                              {col.documents.map(([title, url], idx) => (
+                                <button
+                                  key={`${period}-${col.year}-${idx}`}
+                                  type="button"
+                                  className="ley5282-document-button"
+                                  onClick={() =>
+                                    setSelectedNominaDoc({
+                                      period,
+                                      year: col.year,
+                                      columnName: col.name,
+                                      title,
+                                      url,
+                                    })
+                                  }
+                                >
+                                  <FileText size={18} aria-hidden="true" />
+                                  <span>{title}</span>
+                                  <Eye size={17} aria-hidden="true" />
+                                </button>
+                              ))}
+                            </div>
+                          </details>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+
+                <div className="fonacide-portal-note">
+                  <Info size={18} />
+                  <p>
+                    Todas las planillas de Nómina Salarial Vigente de la Ley 5189/2014 están alojadas localmente dentro
+                    de este portal para consulta directa en línea y descarga sin redireccionar a enlaces externos.
+                  </p>
+                </div>
+
+                {/* MODAL LOCAL DE VISUALIZACIÓN PDF NÓMINA SALARIAL */}
+                {selectedNominaDoc && (
+                  <div
+                    className="resolucion-modal-backdrop"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="nomina-pdf-modal-title"
+                    onClick={(e) => {
+                      if (e.target === e.currentTarget) setSelectedNominaDoc(null);
+                    }}
+                  >
+                    <div className="resolucion-modal-container gestion-detail-modal">
+                      <div className="resolucion-modal-header">
+                        <div>
+                          <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
+                            <span style={{ background: '#f5a623', color: '#0b2265', fontWeight: '800', fontSize: '0.74rem', padding: '3px 9px', borderRadius: '4px', textTransform: 'uppercase' }}>
+                              {selectedNominaDoc.period}
+                            </span>
+                            <span style={{ background: 'rgba(255,255,255,0.18)', color: '#ffffff', fontSize: '0.74rem', padding: '3px 9px', borderRadius: '4px', fontWeight: '600' }}>
+                              {selectedNominaDoc.columnName}
+                            </span>
+                          </div>
+                          <h3 id="nomina-pdf-modal-title">{selectedNominaDoc.title}</h3>
+                        </div>
+                        <button
+                          type="button"
+                          className="resolucion-modal-close"
+                          onClick={() => setSelectedNominaDoc(null)}
+                          aria-label="Cerrar visor PDF"
+                        >
+                          <X size={20} />
+                        </button>
+                      </div>
+
+                      <div className="resolucion-modal-body">
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.85rem' }}>
+                          <span style={{ fontSize: '0.86rem', color: '#475569', fontWeight: 600 }}>
+                            Nómina Salarial Vigente · Ley 5189/2014 — Municipalidad de Luque
+                          </span>
+                          <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+                            <a
+                              href={selectedNominaDoc.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="btn-source-doc"
+                            >
+                              <Eye size={14} />
+                              <span>Abrir PDF en pestaña</span>
+                            </a>
+                            <a
+                              href={selectedNominaDoc.url}
+                              download
+                              className="btn-download-doc"
+                            >
+                              <Download size={14} />
+                              <span>Descargar PDF</span>
+                            </a>
+                          </div>
+                        </div>
+
+                        <div className="gestion-pdf-viewer-frame">
+                          <iframe
+                            src={selectedNominaDoc.url}
+                            title={`${selectedNominaDoc.title} (${selectedNominaDoc.year})`}
+                            style={{ width: '100%', height: '500px', border: 0, display: 'block' }}
+                          />
+                        </div>
+                      </div>
+
+                      <div className="modal-footer" style={{ padding: '1rem 1.5rem', background: '#f8fafc', borderTop: '1px solid #e2e8f0', marginTop: 0 }}>
+                        <button
+                          type="button"
+                          className="btn btn-outline-dark"
+                          onClick={() => setSelectedNominaDoc(null)}
+                        >
+                          <ArrowLeft size={15} />
+                          <span>Volver a Nómina Salarial</span>
+                        </button>
+                        <a href={selectedNominaDoc.url} download className="btn btn-navy">
+                          <Download size={15} />
+                          <span>Descargar PDF Oficial</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                )}
               </div>
             )}
 
@@ -2057,7 +3216,7 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     <li>El trámite es completamente gratuito en formato digital (PDF / Datos Abiertos).</li>
                   </ol>
                   <a
-                    href="https://informacionpublica.paraguay.gov.py/"
+                    href="https://informacionpublica.paraguay.gov.py/#!/solicitud/list"
                     target="_blank"
                     rel="noreferrer"
                     className="btn btn-navy"
@@ -2066,6 +3225,16 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                     <ExternalLink size={16} />
                   </a>
                 </div>
+
+                {renderIncisosSection({
+                  titleId: 'ley5282-documents-title',
+                  eyebrow: 'DOCUMENTACIÓN LOCAL',
+                  heading: 'Información pública disponible',
+                  lead: 'Articulo 8° Regla general. Las fuentes públicas deben mantener actualizadas y a disposición del público en forma constante, como mínimo, las siguientes informaciones:',
+                  items: ley5282DocumentGroups,
+                })}
+
+                {renderLocalPdfModal('ley5282-pdf-modal-title')}
               </div>
             )}
 
@@ -2089,20 +3258,16 @@ export default function TransparenciaPage({ defaultTab = 'ordenanzas', defaultFo
                   </div>
                   <div className="ley7089-actions">
                     <a
-                      href="/resoluciones/altas-y-bajas-2026-ley-7089.pdf"
+                      href="./resoluciones/altas-y-bajas-2026-ley-7089.pdf"
                       download="Altas_y_Bajas_2026_Ley_7089_Luque.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
                       className="btn btn-navy"
                     >
                       <Download size={15} />
                       <span>Descargar Altas y Bajas 2026 (PDF Oficial • 3.2 MB)</span>
                     </a>
                     <a
-                      href="/resoluciones/altas-y-bajas-2025-ley-7089.pdf"
+                      href="./resoluciones/altas-y-bajas-2025-ley-7089.pdf"
                       download="Altas_y_Bajas_2025_Ley_7089_Luque.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
                       className="btn btn-outline-navy"
                     >
                       <Download size={15} />
