@@ -21,7 +21,7 @@ const directDocuments = [
   { title: 'Ordenanzas Municipales', href: '#ordenanzas-municipales', type: 'Normativa municipal', keywords: 'transito ordenamiento territorial tributos leyes' },
   { title: 'Consejo del FONACIDE', href: '#fonacide/plan-obras-priorizadas', type: 'Transparencia y Fondos' },
   { title: 'Presupuesto General', href: '#presupuesto-general', type: 'Finanzas públicas', keywords: 'presupuesto ingresos gastos ejecucion financiera' },
-  { title: 'Denuncias o Consultas', href: '#denuncias-consultas', type: 'Transparencia y ciudadanía', keywords: 'reclamo formulario consulta queja' },
+  { title: 'Denuncias o Consultas', href: '#denuncias-consultas', type: 'Transparencia y ciudadanía', keywords: 'reclamo formulario consulta queja codeni maltrato abuso ninos' },
   { title: 'Normativas Legales Vigentes', href: '#ordenanzas-municipales', type: 'Marco legal municipal', keywords: 'leyes resoluciones ordenanzas reglamentos' },
   { title: 'PATIP - Matriz de Seguimiento', href: '#patip', type: 'Plan Anual de Transparencia', keywords: 'integridad participacion informacion publica' },
   { title: 'Ley 5189/14 - Salarios de Funcionarios', href: '#ley-5189', type: 'Nómina y remuneraciones', keywords: 'sueldos planilla funcionarios viaticos' },

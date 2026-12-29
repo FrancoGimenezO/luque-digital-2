@@ -1,6 +1,8 @@
 import { useState, useEffect, useMemo } from 'react';
 import PageHero from './PageHero.jsx';
 import {
+  MapPin,
+  Phone,
   ShieldCheck,
   FileText,
   Search,
@@ -13,7 +15,6 @@ import {
   Building,
   DollarSign,
   Scale,
-  Send,
   Users,
   Eye,
   FileCheck,
@@ -375,16 +376,6 @@ const presupuestoDocumentGroups = [
     ],
   },
 ];
-
-const emptyComplaintForm = {
-  nombre: '',
-  cedula: '',
-  telefono: '',
-  email: '',
-  tipo: '',
-  barrio: '',
-  detalle: '',
-};
 
 const fonacideReports = [
   {
@@ -930,8 +921,6 @@ export default function TransparenciaPage({
   const [resCategory, setResCategory] = useState('Todas');
   const [selectedOrdModal, setSelectedOrdModal] = useState(null);
   const [selectedResModal, setSelectedResModal] = useState(null);
-  const [formSubmitted, setFormSubmitted] = useState(false);
-  const [complaintForm, setComplaintForm] = useState(emptyComplaintForm);
 
   // Las 16 Ordenanzas Oficiales de la Municipalidad de Luque almacenadas localmente en el repositorio
   const ordenanzas = [
@@ -1490,16 +1479,6 @@ export default function TransparenciaPage({
     });
   }, [resoluciones, resYearFilter, resCategory, resSearch]);
 
-  const handleFormSubmit = (e) => {
-    e.preventDefault();
-    setFormSubmitted(true);
-  };
-
-  const startNewComplaint = () => {
-    setComplaintForm(emptyComplaintForm);
-    setFormSubmitted(false);
-  };
-
   const renderIncisoItem = ([title, target, tabTarget], key, groupTitle) => {
     if (tabTarget) {
       return (
@@ -1747,122 +1726,64 @@ export default function TransparenciaPage({
 
           {/* CONTENIDO SEGÚN PESTAÑA */}
           <div className="trans-content-area">
-            {/* 1. DENUNCIAS O CONSULTAS */}
+            {/* 1. DENUNCIAS O CONSULTAS
+                El formulario web se retiró porque no enviaba los datos a ningún lado.
+                Volver a agregarlo solo cuando tenga un destino real. */}
             {activeTab === 'denuncias' && (
               <div className="trans-panel">
                 <div className="section-header-compact">
                   <span className="eyebrow-accent">CANAL CIUDADANO DIRECTO</span>
-                  <h2>Formulario Oficial de Denuncias, Reclamos y Consultas</h2>
-                  <p>Tu reporte es recibido y procesado por la Unidad de Transparencia y Auditoría Interna de la Municipalidad.</p>
+                  <h2>Denuncias, Reclamos y Consultas</h2>
+                  <p>El formulario en línea todavía no está habilitado. Por ahora, comunicate por estos medios:</p>
                 </div>
 
-                {formSubmitted ? (
-                  <div className="success-submission-card">
-                    <CheckCircle size={48} className="success-icon" />
-                    <h3>¡Tu comunicación ha sido registrada con éxito!</h3>
-                    <p>
-                      Se ha generado tu número de expediente de seguimiento: <strong>#LUQ-2026-{Math.floor(1000 + Math.random() * 9000)}</strong>.
-                      Un funcionario de la Unidad de Transparencia se comunicará contigo vía correo o teléfono en un plazo máximo de 48 horas hábiles.
-                    </p>
-                    <button className="btn btn-navy" onClick={startNewComplaint}>
-                      Cargar otra consulta o denuncia
-                    </button>
+                <div className="contact-boxes-grid">
+                  <a href="tel:+59521642215" className="contact-box contact-box-link">
+                    <div className="contact-box-icon"><Phone size={22} /></div>
+                    <div className="contact-box-content">
+                      <b>Por teléfono</b>
+                      <small>+59521 642-215 int. 161</small>
+                      <small>Lunes a viernes de 07:00 a 13:00 hs | Sábados de 07:00 a 11:00 hs</small>
+                      <span className="contact-link-action">Llamar a la central ↗</span>
+                    </div>
+                  </a>
+
+                  <div className="contact-box">
+                    <div className="contact-box-icon"><MapPin size={22} /></div>
+                    <div className="contact-box-content">
+                      <b>En persona</b>
+                      <small>Avda. Guillermo Leoz esq. Pasaje Santa Catalina, Luque</small>
+                    </div>
                   </div>
-                ) : (
-                  <form className="complaint-form-box" onSubmit={handleFormSubmit}>
-                    <div className="form-grid-2">
-                      <div className="form-group">
-                        <label>Nombre y Apellidos (*)</label>
-                        <input
-                          type="text"
-                          required
-                          value={complaintForm.nombre}
-                          onChange={(e) => setComplaintForm({ ...complaintForm, nombre: e.target.value })}
-                          placeholder="Tu nombre completo"
-                        />
-                      </div>
-                      <div className="form-group">
-                        <label>N° Cédula de Identidad (*)</label>
-                        <input
-                          type="text"
-                          required
-                          value={complaintForm.cedula}
-                          onChange={(e) => setComplaintForm({ ...complaintForm, cedula: e.target.value })}
-                          placeholder="Ej. 3.456.789"
-                        />
-                      </div>
-                    </div>
 
-                    <div className="form-grid-2">
-                      <div className="form-group">
-                        <label>Teléfono o Celular (*)</label>
-                        <input
-                          type="tel"
-                          required
-                          value={complaintForm.telefono}
-                          onChange={(e) => setComplaintForm({ ...complaintForm, telefono: e.target.value })}
-                          placeholder="0981 123 456"
-                        />
-                      </div>
-                      <div className="form-group">
-                        <label>Correo Electrónico (*)</label>
-                        <input
-                          type="email"
-                          required
-                          value={complaintForm.email}
-                          onChange={(e) => setComplaintForm({ ...complaintForm, email: e.target.value })}
-                          placeholder="tucorreo@ejemplo.com"
-                        />
-                      </div>
+                  <a
+                    href="https://informacionpublica.paraguay.gov.py/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-box contact-box-link"
+                  >
+                    <div className="contact-box-icon"><FileText size={22} /></div>
+                    <div className="contact-box-content">
+                      <b>Solicitud de información pública</b>
+                      <small>Portal Unificado de Información Pública (Ley 5282/2014)</small>
+                      <span className="contact-link-action">Ir al portal ↗</span>
                     </div>
+                  </a>
 
-                    <div className="form-grid-2">
-                      <div className="form-group">
-                        <label>Tipo de Requerimiento</label>
-                        <select
-                          required
-                          value={complaintForm.tipo}
-                          onChange={(e) => setComplaintForm({ ...complaintForm, tipo: e.target.value })}
-                        >
-                          <option value="" disabled>Seleccioná el tipo de requerimiento</option>
-                          <option>Denuncia por Servicios Públicos (Baches, Basura)</option>
-                          <option>Reclamo por Tránsito o Estacionamiento</option>
-                          <option>Denuncia sobre Conducta Funcional / Ética</option>
-                          <option>Solicitud de Información Pública (Ley 5282)</option>
-                          <option>Consulta General de Tasas o Trámites</option>
-                        </select>
-                      </div>
-                      <div className="form-group">
-                        <label>Barrio o Compañía de Luque</label>
-                        <input
-                          type="text"
-                          value={complaintForm.barrio}
-                          onChange={(e) => setComplaintForm({ ...complaintForm, barrio: e.target.value })}
-                          placeholder="Ej. Cuarto Barrio, Isla Bogado..."
-                        />
-                      </div>
+                  <a
+                    href="https://www.luque.gov.py/denuncia-codeni/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-box contact-box-link"
+                  >
+                    <div className="contact-box-icon"><AlertCircle size={22} /></div>
+                    <div className="contact-box-content">
+                      <b>Denuncias a la CODENI</b>
+                      <small>Abuso, acoso, maltrato o bullying contra niños, niñas y adolescentes</small>
+                      <span className="contact-link-action">Abrir formulario de CODENI ↗</span>
                     </div>
-
-                    <div className="form-group">
-                      <label>Descripción Detallada del Reclamo o Denuncia (*)</label>
-                      <textarea
-                        rows="5"
-                        required
-                        value={complaintForm.detalle}
-                        onChange={(e) => setComplaintForm({ ...complaintForm, detalle: e.target.value })}
-                        placeholder="Indicá con la mayor precisión posible la ubicación, fecha, funcionarios intervinientes o situación ocurrida..."
-                      ></textarea>
-                    </div>
-
-                    <div className="form-actions-row">
-                      <button type="submit" className="btn btn-navy">
-                        <Send size={16} />
-                        <span>Enviar Formulario Seguro</span>
-                      </button>
-                      <span className="privacy-note">🔒 Tus datos son resguardados bajo estricta reserva institucional.</span>
-                    </div>
-                  </form>
-                )}
+                  </a>
+                </div>
               </div>
             )}
 
